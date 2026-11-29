@@ -1,0 +1,9 @@
+# Factorial decimal suffixes through 100,000,000
+
+The target `OMA.R_mo_393993_R1.H1` states that every factorial with index from 50,041 through 100,000,000 has a zero among its last 256 decimal digits after removal of all trailing zeros. The parent reduction by @connoranderson reports an independent search of this range and proves the earlier finite range. The infinite tail is a separate problem.
+
+Lean has checked the complete recurrence and the 1,400,000 consecutive indices from 50,041 through 1,450,040. The resulting theorem, `OMA.Factorial393.prefix_1450040`, uses only the standard axioms `propext`, `Classical.choice` and `Quot.sound`. This receipt covers the first 28 numerical blocks. To reproduce this individual result run `python3 replay.py <project> --jobs 4 --interim`.
+
+`Factorial393/Arithmetic.lean` proves a recurrence modulo `5^256` for the stripped factorial divided by `2^256`. It reconstructs the decimal suffix and proves the correctness of a three-digit lookup for a zero. `Factorial393/Code.lean` supplies 2,000 checkpoints. Each of the 1,999 blocks recomputes each intervening residue, checks its suffix, and proves agreement with the next checkpoint. The initial checkpoint is linked to the factorial recurrence starting at zero. `Factorial393/Solution.lean` states the original finite target.
+
+With the merged parent reduction installed in the pinned formal-conjectures project, run `python3 replay.py <project> --jobs 4`. The script regenerates the independent segment modules, checks all 504 Lean source files against `SHA256SUMS`, compiles them with the Lean kernel and audits the final theorem. Each worker can use several gigabytes of memory. The supplied source hashes were generated using Lean 4.33.1 and formal-conjectures commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`.
