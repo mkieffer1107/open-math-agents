@@ -1,0 +1,11 @@
+{
+  "range": [
+    13,
+    100000
+  ],
+  "prime_count": 9587,
+  "trial_factors": 21043,
+  "strong_compositeness_witnesses": 1033,
+  "unresolved": [],
+  "sha256": "ad7e22c72189f2804fdf586fa8f21e4454e44a6f1d957e1987cd7442ebc60d6d"
+}
