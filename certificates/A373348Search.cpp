@@ -82,11 +82,43 @@ static bool strong_witness(unsigned a, const mpz_class& q) {
     return true;
 }
 
+// For very large exponents, a product gcd tests many trial factors together.
+// A short Pollard p-1 stage can then find factors before modular exponentiation
+// to the full candidate length. Any returned divisor is checked exactly.
+static mpz_class medium_factor(const mpz_class& q) {
+    static const mpz_class primorial=[] {
+        mpz_class product;
+        mpz_primorial_ui(product.get_mpz_t(),10000000);
+        return product;
+    }();
+    mpz_class factor;
+    mpz_gcd(factor.get_mpz_t(),q.get_mpz_t(),primorial.get_mpz_t());
+    if (factor>1 && factor<q) return factor;
+    static const mpz_class exponent=[] {
+        mpz_class value=1;
+        for (unsigned ell: prime_list(4096)) {
+            unsigned power=ell;
+            while (power<=4096/ell) power*=ell;
+            value*=power;
+        }
+        return value;
+    }();
+    mpz_class power, two=2;
+    mpz_powm(power.get_mpz_t(),two.get_mpz_t(),exponent.get_mpz_t(),q.get_mpz_t());
+    --power;
+    mpz_gcd(factor.get_mpz_t(),q.get_mpz_t(),power.get_mpz_t());
+    return factor>1 && factor<q ? factor : mpz_class(1);
+}
+
 static std::string classify(unsigned p, long d, const mpz_class& base, const std::vector<unsigned>& primes) {
     mpz_class q=base+d;
     for (unsigned ell: primes) {
         if ((static_cast<long>(ten_power_mod(p,ell))+d)%static_cast<long>(ell)==0 && q>ell)
             return "factor="+std::to_string(ell);
+    }
+    if (p>60000) {
+        auto factor=medium_factor(q);
+        if (factor>1) return "factor="+factor.get_str();
     }
     for (auto a: {2u,3u,5u,7u,11u,13u,17u,19u,23u})
         if (strong_witness(a,q)) return "MR="+std::to_string(a);
