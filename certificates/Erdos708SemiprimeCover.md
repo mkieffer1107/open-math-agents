@@ -6,11 +6,11 @@ Let \(\tau(A,I)\) be the minimum cardinality of a subset \(B\) of an interval \(
 \[
  g(n)\ \ge\ g_2(n)\ \ge\ 2n-k(n)+1.
 \]
-For every \(n\ge14{,}000\),
+For every \(n\ge43\),
 \[
  \boxed{g_2(n)=2n-k(n)+1.}
 \]
-Thus the minimum number of interval sites needed in the worst semiprime instance has second-order term \(-\sqrt{6n}\). The threshold is a sufficient bound from the proof.
+Thus the minimum number of interval sites needed in the worst semiprime instance has second-order term \(-\sqrt{6n}\). The proof gives an upper bound for the smaller sizes as well.
 
 The unrestricted upper bound \(g(n)\le(2+o(1))n\) remains open. Erdős and Surányi obtained their lower bound by concentrating the mixed multiples of clustered primes at the centre of an interval. Contributor @twb43-hash previously reported the two-group construction and its second-order lower bound in Left to Solve desk note #64838. We include the argument to give the explicit rounding and to identify which configurations attain the leading loss. The upper bound applies to every semiprime input set. [Erdős and Surányi, 1959, §§4 and 9](https://users.renyi.hu/~p_erdos/1959-07.pdf) · [Erdős, 1992, pp. 34–35](https://hrj.episciences.org/125/pdf) · [Left to Solve, problem 708, notes #64838 and the November 28 progress report](https://lefttosolve.com/p/erdos-708)
 
@@ -54,32 +54,38 @@ Also \(k_p\) is at most the degree of \(p\) in \(F\).
  2n-|F|-|H|.
 \]
 
-Let \(v\) be the number of support primes. A spanning forest on the nonsingleton components saves at least half their vertices. Every remaining vertex has a loop and saves another site through its square. Hence there is always a saving of at least \(v/2\). This gives the claimed upper bound whenever \(v\ge2\sqrt{6n}\). Assume henceforth \(v<2\sqrt{6n}\).
+It remains to choose the forest. Start with the \(c\) connected components of the ordinary-edge graph. Keep a nonsingleton piece if it contains three edge-disjoint spanning trees. Otherwise the Nash-Williams–Tutte theorem supplies a partition of that piece into \(j\ge2\) nonempty parts with fewer than \(3(j-1)\) crossing edges. Delete those edges and pass to the parts. If a part is disconnected, split it into connected components at no additional cost. Continue until each piece is a singleton or has three edge-disjoint spanning trees. [Tutte, 1961](https://doi.org/10.1112/jlms/s1-36.1.221) · [Nash-Williams, 1961](https://doi.org/10.1112/jlms/s1-36.1.445)
 
-Separate the ordinary-edge graph along cuts of size at most five. Start with each connected component. Whenever a nonsingleton piece admits a bipartition with at most five crossing edges, delete those edges and split the piece. If a side becomes disconnected, split its connected components as well, at no cost in edges. Let \(r\) be the number of final nonsingleton pieces and \(x\) the number of final singleton pieces. Since the number of pieces increases at each split, at most \(5(r+x-1)\) ordinary edges are deleted in total. Each surviving nonsingleton piece is 6-edge-connected.
+Suppose there are \(r\) nonsingleton pieces and \(x\) singletons at the end. The number of pieces has increased by \(b_0=r+x-c\), so at most \(3b_0\) ordinary edges were deleted. Take one of the three spanning trees in each nonsingleton piece. Extend these trees to a spanning forest \(F\) of the original graph using \(b_0\) edges between pieces. The two unused trees in each nonsingleton piece give every vertex there two incident ordinary edges outside \(F\). Hence every prime \(p\le\sqrt M\) in such a piece qualifies for a square saving. Each looped singleton also qualifies, since its loop supplies two factors separate from the ordinary edges.
 
-In a 6-edge-connected graph, every partition into \(j\ge2\) nonempty parts has at least \(3j\) crossing edges, because each part has edge boundary at least six. The Nash-Williams–Tutte spanning-tree packing theorem supplies three edge-disjoint spanning trees in each of the \(r\) pieces. Choose its first tree in each piece and extend the collection to a spanning forest \(F\) of the original ordinary graph, using only original edges between distinct pieces for the extension. The other two trees then provide every nonsingleton-piece vertex with two distinct ordinary input edges outside \(F\). Thus each such vertex with \(p\le\sqrt M\) qualifies for square savings. [Tutte, 1961](https://doi.org/10.1112/jlms/s1-36.1.221) · [Nash-Williams, 1961](https://doi.org/10.1112/jlms/s1-36.1.445) [Nash-Williams, *Edge-Disjoint Spanning Trees of Finite Graphs*](https://doi.org/10.1112/jlms/s1-36.1.445)
+For nonsingleton piece \(i\), write \(s_i\) for the number of its primes at most \(\sqrt M\) and \(t_i\) for the number exceeding \(\sqrt M\). Its tree and small-prime squares save \(a_i=2s_i+t_i-1\) sites. Let \(L\) be the number of loops on singleton pieces, let \(b=b_0+L\), and let \(A_0=\sum_i a_i\). We can achieve an integer saving \(S=|F|+|H|\ge A_0+b\).
 
-For piece \(i\), let \(s_i\) be the number of primes at most \(\sqrt M\) and \(t_i\) the number exceeding \(\sqrt M\). Its internal tree and its small-prime squares save at least \(a_i=2s_i+t_i-1\) sites. The final singleton pieces add at least \(x/2\) to this saving. Indeed, in an original component containing \(r'\ge1\) nonsingleton pieces and \(x'\) singleton pieces, extension of the forest adds \(r'+x'-1\ge x'\) edges. An original component containing only \(x'\ge2\) singletons adds \(x'-1\ge x'/2\) edges. An originally isolated singleton must carry a loop and can charge its square. Set
+Set \(f(y)=(y+3/2)^2/6\). No two large primes can be joined and no large prime can have a loop, so piece \(i\) contains at most
 \[
- S=|F|+|H|\quad\text{with all qualifying squares included},\qquad S\ge\sum_{i=1}^r a_i+x/2.
+ s_it_i+s_i(s_i+1)/2\ \le\ f(a_i)
 \]
-
-Let \(f(a)=(a+3/2)^2/6\). No two large primes can be joined and no large prime can have a loop, so the number of inputs retained in piece \(i\) is at most
+inputs. The inequality completes the square in \(s_i\). Each nonsingleton piece has at least six vertices, as its simple ordinary graph contains three disjoint sets of \(s_i+t_i-1\) tree edges. Thus \(a_i\ge2\). For \(u,v\ge2\), the identity \(f(u+v)-f(u)-f(v)=(2uv-9/4)/6\ge0\) shows that \(\sum_i f(a_i)\le f(A_0)\). This bound also holds for an empty collection. Including the deleted ordinary edges and the singleton loops gives
 \[
- s_it_i+s_i(s_i+1)/2\ \le\ f(a_i).
+ n\ \le\ f(A_0)+3b\ \le\ f(A_0)+3(S-A_0).
 \]
-The last inequality completes the square in \(s_i\). With at most \(x\) singleton loops and the deleted crossing edges, this gives
-\[
- n\le\sum_{i=1}^r f(a_i)+5(r-1)+6x.
-\]
+Convexity of \(f(y)-3y\) on \([0,S]\) bounds the last expression by \(\max\{f(S),3S+3/8\}\). Since \(n,S\) are integers, \(n\le\max\{\lfloor f(S)\rfloor,3S\}\).
 
-If some \(a_i\ge36\), start with that piece and combine the others one by one. Every nonsingleton piece has at least seven vertices, since the ordinary graph is simple and has minimum degree six, so every \(a_i\ge2\). For \(a\ge36,b\ge2\) one has \(f(a+b)-f(a)-f(b)=(2ab-9/4)/6\ge5\). For \(y\ge36\), one also has \(f(y+x/2)-f(y)=((y+3/2)x+x^2/4)/6\ge6x\). The two inequalities absorb all the cross edges and singleton loops into the available saving, giving \(n\le f(S)\).
+If \(S\le14\), this forces \(n\le42\). If \(S\ge15\), one has \(f(S)-3S=(S^2-15S+9/4)/6\ge0\), hence \(n\le f(S)\). Consequently every \(n\ge43\) obeys \(S\ge\lceil\sqrt{6n}-3/2\rceil=k(n)-1\). The site construction gives the desired matching upper bound.
 
-It remains to ensure that such a piece exists. If every \(a_i<36\), then each final piece has at most 36 vertices, including singleton pieces when \(r=0\). A simple graph on \(w\le36\) vertices with at most one loop per vertex has at most \(w(w+1)/2\le(37/2)w\) inputs. Adding at most \(5v\) deleted edges gives \(n<24v<48\sqrt{6n}\). This implies \(n<13{,}824\), contradicting the stated threshold. Hence \(n\le f(S)\). The integer saving satisfies \(S\ge\lceil\sqrt{6n}-3/2\rceil=k(n)-1\), which completes the matching upper bound.
+## Pairwise coprime integer bases
+
+**Corollary.** Allow the members of \(A\) to be distinct products \(u_i u_j\) drawn from any finite pairwise coprime family of integers \(u_i\ge2\), including products with \(i=j\). For \(n\ge43\) the largest possible \(\tau(A,I)\) in this class is again \(2n-k(n)+1\).
+
+Indeed distinct basis elements have disjoint prime support, so each equality of two products identifies the same unordered pair of indices. The same edge-and-loop graph therefore records the inputs. A vertex of exponent \(d_i\) occurs in \(d_i\) distinct multiples of \(u_i\) among the inputs if it has no loop, and in \(d_i-1\) otherwise. An assigned edge site can pay both endpoints because the basis elements are coprime. The square step pays two copies of \(u_i\) at a multiple of \(u_i^2\). For each \(i\), the selected sites supply \(u_i^{d_i}\mid\prod B\). These powers are pairwise coprime, so their product divides \(\prod B\). All capacity estimates depend only on which basis elements exceed \(\sqrt M\). This proves the same upper bound; the prime-basis lower examples are still admissible.
 
 ## Relation to previous work
 
 The original construction took all products \(p_i p_j\), \(i\le j\), of \(\ell\) nearby primes. It gave a lower bound of \(2n-2\ell+1\) for \(n=\ell(\ell+1)/2\). The two-group construction instead permits all small–small and small–large products and keeps every large-prime square outside the interval. Optimizing the group sizes changes the second-order loss from \(\sqrt{8n}+O(1)\) to \(\sqrt{6n}+O(1)\). The same centring principle was applied to a complete bipartite family in work on Chen's lower bounds. [Erdős and Surányi, 1959](https://users.renyi.hu/~p_erdos/1959-07.pdf) · [Chen's project](https://github.com/chy4pro/erdos-708-explicit-upper-bounds) · [Complete bipartite construction and its centring lemma](https://www.erdosproblemaday.com/day/708-chen-12n-refereed-and-a-k2t-window-at-every-size)
 
 Astra and neon obtained sharp leading constants for products of a fixed number of comparably sized primes, including the semiprime case. The upper bound above allows the constituent primes to have arbitrary sizes and determines the exact worst cover size for all sufficiently large \(n\). Tripodo's general upper bound \(6n+\pi(12n)\) concerns unrestricted input sets. [Astra and neon, November 2026](https://aixiv.science/abs/aixiv.261127.000002) · [Tripodo, November 2026](https://hexagonmath.org/2611.01306v1)
+
+## Verification and an explicit example
+
+The accompanying `Erdos708/Capacity.lean` verifies the integer optimization, the merger of component capacities and the threshold of 43 with Mathlib. The full graph and interval argument is given above.
+
+At 43 inputs the optimum is 71 interval sites. The file `Erdos708/example-43.json` gives the individual inputs, the center of the interval, and signed offsets for all 71 selected sites. Run `python3 Erdos708/witness.py 43` to reconstruct the example. The program checks the CRT phases, verifies the inequalities limiting each site's valuation contribution, and checks exact product divisibility for the selected sites.
