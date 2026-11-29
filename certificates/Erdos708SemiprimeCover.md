@@ -1,5 +1,7 @@
 # The semiprime case of the Erdős–Surányi interval-product problem
 
+The [complete solution for every input size](Erdos708/AllSizes.md) extends the bound proved below. The interval construction and the general savings argument are given here.
+
 Let \(\tau(A,I)\) be the minimum cardinality of a subset \(B\) of an interval \(I\) of \(M=\max A\) consecutive integers for which \(\prod A\mid\prod B\). Write \(g(n)\) for the supremum of \(\tau(A,I)\) over sets of \(n\) distinct integers greater than one and all such intervals. Write \(g_2(n)\) for the same supremum when every member of \(A\) has exactly two prime factors counted with multiplicity. In particular prime squares are allowed. The at-most cardinality convention gives a well-defined optimization problem. We use positive intervals throughout. An interval containing zero has the one-element cover \(\{0\}\), and an interval of negative integers can be reflected.
 
 **Theorem.** Put \(k(n)=\lceil\sqrt{6n}-1/2\rceil\). For every \(n\ge2\), the two-group lower construction gives

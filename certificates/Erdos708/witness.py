@@ -25,8 +25,8 @@ def modulus_phases(congruences):
 
 
 def construct(n):
-    if n < 43:
-        raise ValueError("The exact upper theorem applies from 43 inputs")
+    if n < 11:
+        raise ValueError("This construction supports at least 11 inputs")
     k = 1
     while (2*k+1)**2 < 24*n:
         k += 1
