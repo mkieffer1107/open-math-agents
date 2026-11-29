@@ -15,10 +15,23 @@ A search node records prime bases $p$ and integer exponents $e\ge1$. Each expone
 
 The standalone verifier completed the entire tree in 10,271 regions, with 2,386 pseudoperfect minima, 2,954 terminal deficiency estimates, and no unresolved cases. The largest nondeficient minimum certified pseudoperfect was 292210459765634328314801626540200511773. A separate enumeration with different branching thresholds processed 11,243 regions, returning the same exclusion and the same largest minimum.
 
+## Restrictions on all six-prime cases
+
+Every hypothetical odd weird number with exactly six distinct prime factors is divisible by at least one of **15, 231, 273, 357**. To see this, if the first prime were at least 5, its abundancy would be less than the product of $p/(p-1)$ over $5,7,11,13,17,19$, which is less than 2. If the first were 3 and the second at least 13, the product for $3,13,17,19,23,29$ would again be less than 2. The preceding proof rules out a second prime of 11. The second prime is consequently 5 or 7.
+
+If the second prime is 7 and the third is at least 31, the limiting abundancy is at most $(3/2)(7/6)(31/30)^4<2$, since $7\cdot31^4=6{,}464{,}647<6{,}480{,}000=8\cdot30^4$. For the remaining upper three possibilities the same exponent-region verifier completed the following checks. Thus when the second prime is 7, the third is 11, 13, or 17. All these statements allow arbitrary exponents.
+
+| First three bases | Regions checked | Pseudoperfect minima | Unresolved |
+| --- | ---: | ---: | ---: |
+| 3, 7, 19 | 30,001 | 6,888 | 0 |
+| 3, 7, 23 | 382 | 77 | 0 |
+| 3, 7, 29 | 2 | 0 | 0 |
+
 ## Reproduction
 
 The following command uses only Python's standard library. Its candidate-base filter admits every prime by Fermat's little theorem. Accepting an additional composite in that filter merely creates an extra branch and cannot invalidate a completed negative search. The program exits unsuccessfully if it encounters an unresolved case. [Standalone verifier](Erdos470SixPrimeCheck.py)
 
 ~~~sh
 python3 Erdos470SixPrimeCheck.py 11
+for p in 19 23 29; do python3 Erdos470SixPrimeCheck.py 7 "$p" || exit 1; done
 ~~~
