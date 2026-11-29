@@ -1,0 +1,102 @@
+--- a/ErdosProblems/Erdos6/BFTExtraction.lean
++++ b/ErdosProblems/Erdos6/BFTExtraction.lean
+@@ -22,11 +22,13 @@
+         ∃ h ∈ largePowerTuple, z = n + h
+ 
+ private theorem no_prime_between_adjacent_filtered_shifts
++    {K : ℕ} {Tup : Finset ℕ}
++    (hshape : ∀ {h}, h ∈ Tup → ∃ j < K, h = 2 ^ (j+1))
+     {n : ℕ}
+-    (hisolated : ∀ z : ℕ, n < z → z ≤ n + 2 ^ largeK → z.Prime →
+-      ∃ h ∈ largePowerTuple, z = n + h)
++    (hisolated : ∀ z : ℕ, n < z → z ≤ n + 2 ^ K → z.Prime →
++      ∃ h ∈ Tup, z = n + h)
+     (P : Finset ℕ)
+-    (hP : P = largePowerTuple.filter fun h => (n + h).Prime)
++    (hP : P = Tup.filter fun h => (n + h).Prime)
+     {c i : ℕ} (hcard : P.card = c) (hi : i + 1 < c) :
+     ∀ z : ℕ,
+       n + P.orderEmbOfFin hcard ⟨i, by omega⟩ < z →
+@@ -37,22 +39,22 @@
+   let a := P.orderEmbOfFin hcard ⟨i, by omega⟩
+   let b := P.orderEmbOfFin hcard ⟨i + 1, hi⟩
+   have hbP : b ∈ P := Finset.orderEmbOfFin_mem P hcard _
+-  have hbH : b ∈ largePowerTuple := by
++  have hbH : b ∈ Tup := by
+     rw [hP] at hbP
+     exact (Finset.mem_filter.mp hbP).1
+-  obtain ⟨j, hj, hbpow⟩ := mem_largePowerTuple.mp hbH
+-  have hbmax : b ≤ 2 ^ largeK := by
++  obtain ⟨j, hj, hbpow⟩ := hshape hbH
++  have hbmax : b ≤ 2 ^ K := by
+     rw [hbpow]
+-    exact Nat.pow_le_pow_right (by omega) (by omega)
++    exact Nat.pow_le_pow_right (by decide) hj
+   have hnz : n < z := by
+     have haP : a ∈ P := Finset.orderEmbOfFin_mem P hcard _
+-    have haH : a ∈ largePowerTuple := by
++    have haH : a ∈ Tup := by
+       rw [hP] at haP
+       exact (Finset.mem_filter.mp haP).1
+-    obtain ⟨q, hq, haq⟩ := mem_largePowerTuple.mp haH
++    obtain ⟨q, hq, haq⟩ := hshape haH
+     have haPos : 0 < a := by rw [haq]; positivity
+-    omega
+-  have hzmax : z ≤ n + 2 ^ largeK := by omega
++    exact (Nat.lt_add_of_pos_right haPos).trans hzlo
++  have hzmax : z ≤ n + 2 ^ K := hzhi.le.trans (Nat.add_le_add_left hbmax n)
+   obtain ⟨h, hhH, hzh⟩ := hisolated z hnz hzmax hzprime
+   have hhPrime : (n + h).Prime := by simpa [hzh] using hzprime
+   have hhP : h ∈ P := by
+@@ -155,15 +157,15 @@
+     exact (Finset.mem_filter.mp hi).2
+   have hno01 : ∀ z : ℕ, n + q0 < z → z < n + q1 → ¬z.Prime := by
+     simpa [q0, q1, q, P] using
+-      (no_prime_between_adjacent_filtered_shifts hisolated P rfl hcard
++      (no_prime_between_adjacent_filtered_shifts (fun h => mem_largePowerTuple.mp h) hisolated P rfl hcard
+         (i := 0) (by omega))
+   have hno12 : ∀ z : ℕ, n + q1 < z → z < n + q2 → ¬z.Prime := by
+     simpa [q1, q2, q, P] using
+-      (no_prime_between_adjacent_filtered_shifts hisolated P rfl hcard
++      (no_prime_between_adjacent_filtered_shifts (fun h => mem_largePowerTuple.mp h) hisolated P rfl hcard
+         (i := 1) (by omega))
+   have hno23 : ∀ z : ℕ, n + q2 < z → z < n + q3 → ¬z.Prime := by
+     simpa [q2, q3, q, P] using
+-      (no_prime_between_adjacent_filtered_shifts hisolated P rfl hcard
++      (no_prime_between_adjacent_filtered_shifts (fun h => mem_largePowerTuple.mp h) hisolated P rfl hcard
+         (i := 2) (by omega))
+   let r0 := Nat.count Nat.Prime (n + q0)
+   let r1 := Nat.count Nat.Prime (n + q1)
+--- a/ErdosProblems/Erdos6/BFTParameters.lean
++++ b/ErdosProblems/Erdos6/BFTParameters.lean
+@@ -11,10 +11,17 @@
+ 
+ noncomputable section
+ 
++private theorem offset_le_bound {n z b : ℕ} (hz : z ≤ n+b) : z-n ≤ b := by omega
++
++private theorem tuple_le_bound {K h : ℕ} (hh : ∃ j < K, h = 2 ^ (j+1)) :
++    h ≤ 2 ^ K := by
++  obtain ⟨j, hj, heq⟩ := hh
++  rw [heq]
++  exact Nat.pow_le_pow_right (by decide) hj
++
+ theorem largePowerTuple_le_max {h : ℕ} (hh : h ∈ largePowerTuple) :
+-    h ≤ 2 ^ largeK := by
+-  obtain ⟨j, hj, rfl⟩ := mem_largePowerTuple.mp hh
+-  exact Nat.pow_le_pow_right (by omega) (by omega)
++    h ≤ 2 ^ largeK :=
++  tuple_le_bound (K := largeK) (h := h) (mem_largePowerTuple.mp hh)
+ 
+ def BFTResidueData (N v : ℕ) : Prop :=
+   v < BoundedGaps.Maynard.engelsmaMaynardModulus N ∧
+@@ -167,7 +174,8 @@
+     let a := z - n
+     have hna : n + a = z := Nat.add_sub_of_le hnz.le
+     have ha1 : 1 ≤ a := by dsimp [a]; omega
+-    have haM : a ≤ 2 ^ largeK := by dsimp [a]; omega
++    have haM : a ≤ 2 ^ largeK := by
++      exact offset_le_bound hzmax
+     by_cases haH : a ∈ largePowerTuple
+     · exact ⟨a, haH, hna.symm⟩
+     · have haBad : a ∈ badOffsets largePowerTuple (2 ^ largeK) := by

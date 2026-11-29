@@ -1,0 +1,2624 @@
+{
+  "plby": "8822f7ddef30fadbd92e1c6ab4ed897af356af5e",
+  "formalpantheon": "ffbb65c21afc8a36ace67720f1b0df1c63d26bd1",
+  "patch_order": [
+    "formalpantheon-v4.33.0.patch",
+    "formalpantheon-v4.33.0-s2.patch",
+    "boundedgaps-linter-v4.33.0.patch",
+    "symbolic-prime-tuple.patch"
+  ],
+  "modules": {
+    "A244349Linked": {
+      "raw_sha256": "181b2e2755fcbf10a5639487e5d8f6118ce82068e4c50d5c7cfd8d0fd71dd720",
+      "build_sha256": "181b2e2755fcbf10a5639487e5d8f6118ce82068e4c50d5c7cfd8d0fd71dd720"
+    },
+    "A244349PracticalGaps": {
+      "raw_sha256": "2924f6f5238b0dc6c0f0a502b65e1a4b25ae765099001b72680665fa588bd655",
+      "build_sha256": "2924f6f5238b0dc6c0f0a502b65e1a4b25ae765099001b72680665fa588bd655"
+    },
+    "BoundedGaps.Arithmetic.ReciprocalTotientPrefix": {
+      "raw_sha256": "5a666e4cae08f3e1fb9059017218b9a63653ce647efd8e90fc0e6b9fa3559b06",
+      "build_sha256": "5a666e4cae08f3e1fb9059017218b9a63653ce647efd8e90fc0e6b9fa3559b06"
+    },
+    "BoundedGaps.Arithmetic.SquarefreeReciprocalCoefficient": {
+      "raw_sha256": "1d17332df346bdf655b839eea44ef35dff2e86e8adffe1a55337f48c7e90533c",
+      "build_sha256": "1d17332df346bdf655b839eea44ef35dff2e86e8adffe1a55337f48c7e90533c"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.AdditiveLargeSieve": {
+      "raw_sha256": "45f59948c0dd06bb4750dce5c578ae91e9c11eede2c3853e80760ad5a3a10317",
+      "build_sha256": "45f59948c0dd06bb4750dce5c578ae91e9c11eede2c3853e80760ad5a3a10317"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.AdditiveLargeSieve.CharacterLargeSieve": {
+      "raw_sha256": "5bfb2cdff08153d465292d420f49a10285063f343dd74fda9ae5afc5db8e69bb",
+      "build_sha256": "5bfb2cdff08153d465292d420f49a10285063f343dd74fda9ae5afc5db8e69bb"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.AdditiveLargeSieve.ConsecutiveInterval": {
+      "raw_sha256": "8d558ec5f0ec56d55b6acc434e7e3f2544ec69c14d06eedaf90fcd1023bec191",
+      "build_sha256": "8d558ec5f0ec56d55b6acc434e7e3f2544ec69c14d06eedaf90fcd1023bec191"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.AdditiveLargeSieve.ConsecutiveIntervalKernel": {
+      "raw_sha256": "8a396d8071fab536c01e2cb5ddc48e8908e97aa098bc07f589e881403eda517c",
+      "build_sha256": "dda5db9030a0f4617bc649f75faf73e8ff5c64f5c35e3fb300d7c7dab37e05e2"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.AdditiveLargeSieve.FiniteDuality": {
+      "raw_sha256": "8b5b300f6f435bcc2b7d34681bbdaaf0cbe3d2c4e1d2e5b4a0e3be6ad659b2ff",
+      "build_sha256": "8b5b300f6f435bcc2b7d34681bbdaaf0cbe3d2c4e1d2e5b4a0e3be6ad659b2ff"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.AdditiveLargeSieve.ReducedFractionLargeSieve": {
+      "raw_sha256": "7a821137faa0bb8f5ba8398561b6061245f677dd8e230041703d5395c9545be9",
+      "build_sha256": "7a821137faa0bb8f5ba8398561b6061245f677dd8e230041703d5395c9545be9"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.AllModulusConductorSplit": {
+      "raw_sha256": "896b4e745640e1984f21b44a8b3cde148eaf61e38dca80b849976b2b6654eecf",
+      "build_sha256": "896b4e745640e1984f21b44a8b3cde148eaf61e38dca80b849976b2b6654eecf"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.BelowCutoffLogSaving": {
+      "raw_sha256": "f1faa61c136fde4230be50ce05f8c6f240971408e2a98b5a20b235ee3271b715",
+      "build_sha256": "f1faa61c136fde4230be50ce05f8c6f240971408e2a98b5a20b235ee3271b715"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.BilinearLargeSieve": {
+      "raw_sha256": "071fe8bf08e42cfe3e8cbe1d1aa974b492d81200ec65f184362529919e10ba9a",
+      "build_sha256": "071fe8bf08e42cfe3e8cbe1d1aa974b492d81200ec65f184362529919e10ba9a"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.BilinearPerronAggregate": {
+      "raw_sha256": "1fb3ddfe61afd5f40cbf225df3f37a3a1f8f3e56955f6cf06801f1145fbea9b3",
+      "build_sha256": "1fb3ddfe61afd5f40cbf225df3f37a3a1f8f3e56955f6cf06801f1145fbea9b3"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.BilinearProductCutoffMaximum": {
+      "raw_sha256": "3529a477d96631f3a3000916091303b7f608c19b0d599d921cadd379b035b77f",
+      "build_sha256": "3529a477d96631f3a3000916091303b7f608c19b0d599d921cadd379b035b77f"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.CenteredCharacterReduction": {
+      "raw_sha256": "2378f0d9d7c7cf639ba8003c461aaee4deabd7ae309b0769b6b9872b9dab9497",
+      "build_sha256": "f76af525365e907f71079783c5b972a8e72e0061b6fc057554d8c9c2db894b7f"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.CenteredPrimeAbel": {
+      "raw_sha256": "614bded477ad13487e35c5c5efe29b24bb89a40759cb8ae5d195cfeaa3229f16",
+      "build_sha256": "614bded477ad13487e35c5c5efe29b24bb89a40759cb8ae5d195cfeaa3229f16"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.CenteredPrimeCountingComposition": {
+      "raw_sha256": "98f65e11d43615e640a0f473ca1a96aea370d4c37f788dafc619c571aad7eea1",
+      "build_sha256": "98f65e11d43615e640a0f473ca1a96aea370d4c37f788dafc619c571aad7eea1"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.CenteredPrimePowerRemoval": {
+      "raw_sha256": "7f5106be8d19ddef65de3267d7365652cfcd4f6c5794743d6cac1ba031e2e772",
+      "build_sha256": "2516bfe0c1372c60f22993d72972595181664801f2229ffdd022bf78489b6164"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.CenteredPrimitiveMaxima": {
+      "raw_sha256": "b3dd47234de517e650b89222f825c4d375e95e51c803bb272a8c4dfdd5698035",
+      "build_sha256": "daafc95752aa55615d910273a5f3fea44a24d94eb65020c1f81271972bb23247"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.CenteredProgressionCorrection": {
+      "raw_sha256": "54840ec25c31fa1cc29d0ce0fa83f0c1865b7fe761bec7131d6977dee069ec61",
+      "build_sha256": "9510710358a5a6afcdf2d4b654b667fbb6e24ab81803bd5ab9e8d872278a1c48"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.CharacterOrthogonality": {
+      "raw_sha256": "c919b0d77376e86b9845cf51b0d58c3d1982cc964021e23fe96c73a9ca5046fa",
+      "build_sha256": "c919b0d77376e86b9845cf51b0d58c3d1982cc964021e23fe96c73a9ca5046fa"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.CharacterPartialSummation": {
+      "raw_sha256": "a2e2aa5ea3db93d2a7dd8445a70fc020af86fc212bba6984b6490146ba59027c",
+      "build_sha256": "a2e2aa5ea3db93d2a7dd8445a70fc020af86fc212bba6984b6490146ba59027c"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.CircleReciprocalSquarePacking": {
+      "raw_sha256": "72f3f029d0bc6139457593b825892bd8c6d4463f23a1d866bac62f8ff5a8eead",
+      "build_sha256": "72f3f029d0bc6139457593b825892bd8c6d4463f23a1d866bac62f8ff5a8eead"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.CosecantHilbert": {
+      "raw_sha256": "9857edea1f471478f05e71fd23e73584a471458d5c551ef8b4290537ee026d02",
+      "build_sha256": "9857edea1f471478f05e71fd23e73584a471458d5c551ef8b4290537ee026d02"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.CosecantHilbert.AnalyticEstimate": {
+      "raw_sha256": "0b59528b5ed6ec675aabca0dbd6c5617080ba3933cd6142bff819045cda89487",
+      "build_sha256": "0b59528b5ed6ec675aabca0dbd6c5617080ba3933cd6142bff819045cda89487"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.CosecantHilbert.Basic": {
+      "raw_sha256": "4192028c6749768cd8c4f32cb1804541dc3dce63f8fa449ddbb1c59f4f51ff91",
+      "build_sha256": "4192028c6749768cd8c4f32cb1804541dc3dce63f8fa449ddbb1c59f4f51ff91"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.CosecantHilbert.EigenvectorCancellation": {
+      "raw_sha256": "809dedd3a0b94eb32014b985ba75c46caf749dbcf5ac92dc1589a32213efd485",
+      "build_sha256": "809dedd3a0b94eb32014b985ba75c46caf749dbcf5ac92dc1589a32213efd485"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.CosecantHilbert.FiniteCancellation": {
+      "raw_sha256": "3e99cd3bf25c5ffcf8038b880bb7cf9ef78a6f8f3bb30d9254332034a2b145b0",
+      "build_sha256": "3e99cd3bf25c5ffcf8038b880bb7cf9ef78a6f8f3bb30d9254332034a2b145b0"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.CosecantHilbert.FiniteExpansion": {
+      "raw_sha256": "08baefeaa7b408ba81eaf2ab088ca12043269019930579c9707ebba56aa8c48a",
+      "build_sha256": "08baefeaa7b408ba81eaf2ab088ca12043269019930579c9707ebba56aa8c48a"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.CosecantHilbert.Spectral": {
+      "raw_sha256": "c449fb610795bf1e4ca986ddfb1fe700505f6de4966a6241080b95ed62f94285",
+      "build_sha256": "c449fb610795bf1e4ca986ddfb1fe700505f6de4966a6241080b95ed62f94285"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.CosecantHilbert.TrigonometricIdentity": {
+      "raw_sha256": "7c75249a14dddcc351d45d643684896c95352c9e1a63b1a986bdd8f047449699",
+      "build_sha256": "7c75249a14dddcc351d45d643684896c95352c9e1a63b1a986bdd8f047449699"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.CosecantPointwise": {
+      "raw_sha256": "71a92798a4146873dd52ff7f948cd4ef6ed4c58a82a49b491d126a3a0d7c7305",
+      "build_sha256": "71a92798a4146873dd52ff7f948cd4ef6ed4c58a82a49b491d126a3a0d7c7305"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.CrossCharacterPositivity": {
+      "raw_sha256": "6f7e81f2deccdc903890c684498ac82fc8fc0b3c7e92d3261e068cdd7091f0fb",
+      "build_sha256": "6f7e81f2deccdc903890c684498ac82fc8fc0b3c7e92d3261e068cdd7091f0fb"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletExceptionalZeroKernel": {
+      "raw_sha256": "fa5187fdbf0df6026dd7ff935cbc188a4aeb4031327fc5bd1a39b208b71a8754",
+      "build_sha256": "fa5187fdbf0df6026dd7ff935cbc188a4aeb4031327fc5bd1a39b208b71a8754"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletExplicitFormula": {
+      "raw_sha256": "c8b9a11dd8eb5889a06e95a427676b92dfb8da714baa77a0e16487e1017e4659",
+      "build_sha256": "c8b9a11dd8eb5889a06e95a427676b92dfb8da714baa77a0e16487e1017e4659"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletExplicitFormulaCandidateCircleContribution": {
+      "raw_sha256": "ae382e4daef1f253ee18a63a291ed1e15905b16b908c39454593b2ef3763bd05",
+      "build_sha256": "ae382e4daef1f253ee18a63a291ed1e15905b16b908c39454593b2ef3763bd05"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletExplicitFormulaCandidateCircleSum": {
+      "raw_sha256": "12b97c91ed9ed888350e87aade305ecd07f756d06f83d06647084ee8d2e15e5c",
+      "build_sha256": "12b97c91ed9ed888350e87aade305ecd07f756d06f83d06647084ee8d2e15e5c"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletExplicitFormulaCandidateInterior": {
+      "raw_sha256": "6932d1a904dbe60de76cbc5b036a8a87d42f31de5a1ef281f5994ec2da1a49cc",
+      "build_sha256": "6932d1a904dbe60de76cbc5b036a8a87d42f31de5a1ef281f5994ec2da1a49cc"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletExplicitFormulaCandidateSingularities": {
+      "raw_sha256": "9589af795bc7873a7a55a2b06bd619e6270038ba536e5b147fecdf7da4f4ce2c",
+      "build_sha256": "15415d6d9355013a8c458a8a4123ab67a824fb761c9f30a6ec610a7e5bdabc87"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletExplicitFormulaContourEdges": {
+      "raw_sha256": "349d265c8980f560efc041033ebfd45608fb2f50eb594ee8b329d1209619a37f",
+      "build_sha256": "349d265c8980f560efc041033ebfd45608fb2f50eb594ee8b329d1209619a37f"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletExplicitFormulaHorizontalKernel": {
+      "raw_sha256": "5461f55a04f456495d44ccdf605da768d2cac3bfd38a7f73f43bfc56fc48adb6",
+      "build_sha256": "5461f55a04f456495d44ccdf605da768d2cac3bfd38a7f73f43bfc56fc48adb6"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletExplicitFormulaKernel": {
+      "raw_sha256": "55dbf640e198338a0cf612ab74755d7b61aa033edc02045518a8c6b22d86b45b",
+      "build_sha256": "55dbf640e198338a0cf612ab74755d7b61aa033edc02045518a8c6b22d86b45b"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletExplicitFormulaLeftKernel": {
+      "raw_sha256": "b95cfab4f9330ca81e8e6b7303fb3fc27ebbe13654b0c36ba1e9c62c8a8f98ab",
+      "build_sha256": "b95cfab4f9330ca81e8e6b7303fb3fc27ebbe13654b0c36ba1e9c62c8a8f98ab"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletExplicitFormulaPerforatedRegularity": {
+      "raw_sha256": "7f2ba09493d13fd3ab3cd139ab6dfab6f2325c85857e3fe4115a41182d07eb07",
+      "build_sha256": "7f2ba09493d13fd3ab3cd139ab6dfab6f2325c85857e3fe4115a41182d07eb07"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletExplicitFormulaPrimitiveShallowCandidates": {
+      "raw_sha256": "8f3b8b4f36cbc8a45e80c9e3d4d6cad53a48ab400430d48de3e699d3d5a3d919",
+      "build_sha256": "8f3b8b4f36cbc8a45e80c9e3d4d6cad53a48ab400430d48de3e699d3d5a3d919"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletExplicitFormulaPrincipalCircleIntegral": {
+      "raw_sha256": "9f8e77855f0c9b2d84a58b42442069ea52312dbb3b3f206274165d71383333d8",
+      "build_sha256": "9f8e77855f0c9b2d84a58b42442069ea52312dbb3b3f206274165d71383333d8"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletExplicitFormulaPrincipalPoleResidue": {
+      "raw_sha256": "68192ac2c93bbdf29514fe1d214f3d060b0daecbf1b9a0dc35247a416917f847",
+      "build_sha256": "68192ac2c93bbdf29514fe1d214f3d060b0daecbf1b9a0dc35247a416917f847"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletExplicitFormulaPrincipalZeroCircleIntegral": {
+      "raw_sha256": "ea803ed1fc7f7933414d7ccc940933b1a7a1909a2531532e84ad34a764e5ef16",
+      "build_sha256": "ea803ed1fc7f7933414d7ccc940933b1a7a1909a2531532e84ad34a764e5ef16"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletExplicitFormulaRectangleBoundary": {
+      "raw_sha256": "dfb3e92521b92af75b990315f0e3410240fe49d4b4b64ec2f723fe376bb4283c",
+      "build_sha256": "dfb3e92521b92af75b990315f0e3410240fe49d4b4b64ec2f723fe376bb4283c"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletExplicitFormulaRemovableRemainder": {
+      "raw_sha256": "7f199679251e8f1d246f56f6f7ced307f302b14bb453fa5a06caa6d3e8d7b5b8",
+      "build_sha256": "7f199679251e8f1d246f56f6f7ced307f302b14bb453fa5a06caa6d3e8d7b5b8"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletExplicitFormulaSelectedContour": {
+      "raw_sha256": "a4f83f358ab67e9aa703c204366d6e79892e362f3a96de156f74baf5757d60d6",
+      "build_sha256": "a4f83f358ab67e9aa703c204366d6e79892e362f3a96de156f74baf5757d60d6"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletExplicitFormulaSelectedHeight": {
+      "raw_sha256": "e22363b75ee0cb4b4e1e15b267e46bb38b4ed47f69faa68a3389c3d84c1c563f",
+      "build_sha256": "e22363b75ee0cb4b4e1e15b267e46bb38b4ed47f69faa68a3389c3d84c1c563f"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletExplicitFormulaShallowCorrection": {
+      "raw_sha256": "f561bfd76d2d72ea430b2e48bcc2bf2aeba3b12db1e29a69718206d75f635c1d",
+      "build_sha256": "f561bfd76d2d72ea430b2e48bcc2bf2aeba3b12db1e29a69718206d75f635c1d"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletExplicitFormulaVerticalEdges": {
+      "raw_sha256": "79d521c7d2a7054c58e9899373eeaceff97112267dffafb82fca8ca5315b1ff0",
+      "build_sha256": "79d521c7d2a7054c58e9899373eeaceff97112267dffafb82fca8ca5315b1ff0"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletExplicitFormulaZeroCircleIntegral": {
+      "raw_sha256": "fb74e741853a80a8867b256668c7744998d8740a3216ca594614d68ee876c792",
+      "build_sha256": "fb74e741853a80a8867b256668c7744998d8740a3216ca594614d68ee876c792"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletExplicitFormulaZeroResidue": {
+      "raw_sha256": "e0b17ff3b7eabf5e08de6b7c4fc7dedd34cae252e7670cb090f691706c889f77",
+      "build_sha256": "e0b17ff3b7eabf5e08de6b7c4fc7dedd34cae252e7670cb090f691706c889f77"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletExplicitFormulaZeroShell": {
+      "raw_sha256": "8a99e22d0d611794a7296d341fab7b65cecbdae7ca46317efdccb82c55684549",
+      "build_sha256": "8a99e22d0d611794a7296d341fab7b65cecbdae7ca46317efdccb82c55684549"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletGoodHeightSelector": {
+      "raw_sha256": "206985187e6119bfe5ae22d75934e2f9a91c1be354338f8443b81cb7cc8bb261",
+      "build_sha256": "a95d6e8c87e762518a51b762e2b0ba7dd3e1649c70b3a765017939255a79429b"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletGoodHeightZeroCoverage": {
+      "raw_sha256": "07c167b8ed2c56998a8ccad8aca8d31fd983b6568d7758b7737920f4128ba61d",
+      "build_sha256": "804a3a557719b563cedfeaebc16aca6bc9295fac00300f520f93e893ee68e7ca"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletLFunctionAbelContinuation": {
+      "raw_sha256": "9db39eeed45597b98c5470546b1b353a1b9782790ac2d6a0745a289301dd98e9",
+      "build_sha256": "9db39eeed45597b98c5470546b1b353a1b9782790ac2d6a0745a289301dd98e9"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletLFunctionClosedStripGrowth": {
+      "raw_sha256": "cc08d889817f2d7d8155ab8cf028bea8ac6cc3308527c7a9b260650ebfd56c0b",
+      "build_sha256": "78cb457e184432d9f3b6b67b77cdd5b07a565f361d70453f9cb1105990414a1f"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletLFunctionConjugation": {
+      "raw_sha256": "e1ba926bb2e276ba6b8c62079f24320159e825fd07b0f42c06545b8d9d38796b",
+      "build_sha256": "e1ba926bb2e276ba6b8c62079f24320159e825fd07b0f42c06545b8d9d38796b"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletLZeroDivisor": {
+      "raw_sha256": "146721963dcf19ef909ef7db9f531f25bea33dbaf31dc753e3ea11f4a7d4b796",
+      "build_sha256": "239f2ede02feb419498ef6c195f64dfd81865e2bc8b0995d54eb9e1fb9f91c9c"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletLocalDivisorMass": {
+      "raw_sha256": "64360653827ce227ff6a6c7089ae2527da7d0e834615db88735d8eb6940f7282",
+      "build_sha256": "64360653827ce227ff6a6c7089ae2527da7d0e834615db88735d8eb6940f7282"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletLocalDivisorSupport": {
+      "raw_sha256": "743591514b1efb67f3005de04069eb58672bd514a8bb6eaf792c985c16a31f43",
+      "build_sha256": "743591514b1efb67f3005de04069eb58672bd514a8bb6eaf792c985c16a31f43"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletModifiedPerron": {
+      "raw_sha256": "40b09d3cc09b9db4a62b30752f7a7e9f578401961c1aae417dcacfd5038540bc",
+      "build_sha256": "40b09d3cc09b9db4a62b30752f7a7e9f578401961c1aae417dcacfd5038540bc"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletNonexceptionalZeroKernel": {
+      "raw_sha256": "a0e2802d891fdefe4e5d2ac60950412e2dc9c1d468c763e73c521b7d6c45c1d0",
+      "build_sha256": "a0e2802d891fdefe4e5d2ac60950412e2dc9c1d468c763e73c521b7d6c45c1d0"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletNonexceptionalZeroSum": {
+      "raw_sha256": "0b0c8d2f385a4f8a4c599c13fd96f187b05d9d71b8a1892e8f5f234634ebe938",
+      "build_sha256": "0b0c8d2f385a4f8a4c599c13fd96f187b05d9d71b8a1892e8f5f234634ebe938"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletNontrivialZeroTransport": {
+      "raw_sha256": "08dd429a5c7c4a50b528ee5bff8b9edfeb9ae00514203c42e0ce53f01f96a7ed",
+      "build_sha256": "08dd429a5c7c4a50b528ee5bff8b9edfeb9ae00514203c42e0ce53f01f96a7ed"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletPerronCentral": {
+      "raw_sha256": "ebc2ea4ff966cce47296b71b7c87eaae234b282b0c78dccdec91a88a6e5dfb9a",
+      "build_sha256": "ebc2ea4ff966cce47296b71b7c87eaae234b282b0c78dccdec91a88a6e5dfb9a"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletPerronCentralNatural": {
+      "raw_sha256": "d8d3127b2572808275656cffb75aac06c803f70c62014363147d6ae284b13d61",
+      "build_sha256": "d8d3127b2572808275656cffb75aac06c803f70c62014363147d6ae284b13d61"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletPerronHighBase": {
+      "raw_sha256": "be1dc8acc389007ec62aa5d02d7a4465c2e2f2f3bfe7ef0942ecf0a0713a0cec",
+      "build_sha256": "be1dc8acc389007ec62aa5d02d7a4465c2e2f2f3bfe7ef0942ecf0a0713a0cec"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletPerronKernel": {
+      "raw_sha256": "8d14a72a4602be83753d3bca21d56d196166cb285aa36b6b130b32eb75402953",
+      "build_sha256": "8d14a72a4602be83753d3bca21d56d196166cb285aa36b6b130b32eb75402953"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletPerronLowBase": {
+      "raw_sha256": "d4a9c047192ba5a41c2d031f774dae8031c08d1dfff9326f07ebd0a08e48a9be",
+      "build_sha256": "d4a9c047192ba5a41c2d031f774dae8031c08d1dfff9326f07ebd0a08e48a9be"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletPerronOneTerm": {
+      "raw_sha256": "42017a616f7319d0bdc62363ec3f3a5d7b7399d984338a77f15ab31b777d2e40",
+      "build_sha256": "42017a616f7319d0bdc62363ec3f3a5d7b7399d984338a77f15ab31b777d2e40"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletPerronSeries": {
+      "raw_sha256": "075be33fc3ff6c2d157c6f5f84e430c8d0bc7e0ddec47943b7740b2139333849",
+      "build_sha256": "075be33fc3ff6c2d157c6f5f84e430c8d0bc7e0ddec47943b7740b2139333849"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletPerronVonMangoldt": {
+      "raw_sha256": "a05d512b1bc62f02caafbeef4d9d140d9b16e36e0a74857a35c225637b3fb014",
+      "build_sha256": "a05d512b1bc62f02caafbeef4d9d140d9b16e36e0a74857a35c225637b3fb014"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletPrimitiveExplicitFormula": {
+      "raw_sha256": "71d9ecf554f4be28adfe0ffe877ce581ce51bad187901ec8e3071de45979d35c",
+      "build_sha256": "71d9ecf554f4be28adfe0ffe877ce581ce51bad187901ec8e3071de45979d35c"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletPrimitiveShallowZeros": {
+      "raw_sha256": "242ddbbd0db5fc92265bc8205b9cd265933dfe1d0f71fd8f75bf9ad2af894203",
+      "build_sha256": "242ddbbd0db5fc92265bc8205b9cd265933dfe1d0f71fd8f75bf9ad2af894203"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletSineRemainder": {
+      "raw_sha256": "8e1f157b6d35097cca247c46e178b5d77f534481039a5df9869e946a07e09a1f",
+      "build_sha256": "8e1f157b6d35097cca247c46e178b5d77f534481039a5df9869e946a07e09a1f"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletTwoSidedBadHeights": {
+      "raw_sha256": "1d81faa9f8d535182dccd3b852e94fe90dfab964f8d21a48d041a325cbcf2ed4",
+      "build_sha256": "063b35381013de5f6272b42f7cc0fe645ac4075db10398efb6d8bc6059fc94b5"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletZeroReciprocalSum": {
+      "raw_sha256": "4ab6d770ea8ce8ada4a9cc36a7760126ba78ad6c68b1227de049a68320c4c311",
+      "build_sha256": "4ab6d770ea8ce8ada4a9cc36a7760126ba78ad6c68b1227de049a68320c4c311"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DirichletZeroWindowMultiplicity": {
+      "raw_sha256": "d5f89a5a2f9053c4009d4d88412af5993a0042cd0afb6f3783cea9f1248684d2",
+      "build_sha256": "d5f89a5a2f9053c4009d4d88412af5993a0042cd0afb6f3783cea9f1248684d2"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.DivisorSupportCardinality": {
+      "raw_sha256": "f5d76722e034bbb5c6ec7a9216ed0c19e859f345ef108a224a41a38f3e891404",
+      "build_sha256": "f5d76722e034bbb5c6ec7a9216ed0c19e859f345ef108a224a41a38f3e891404"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.Dyadic": {
+      "raw_sha256": "c3b414c96b2392c60f60c8a3ebe68f89d7e93b1864162b1ee0aa6189ba26d6ab",
+      "build_sha256": "c3b414c96b2392c60f60c8a3ebe68f89d7e93b1864162b1ee0aa6189ba26d6ab"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.ElementaryCorrectionAbsorption": {
+      "raw_sha256": "8255ed84627782147d217aff7764a471854be8ebfdcc446c0899105b396ab99d",
+      "build_sha256": "8255ed84627782147d217aff7764a471854be8ebfdcc446c0899105b396ab99d"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.ExceptionalZeroAbsorption": {
+      "raw_sha256": "e929cae26df22770b61e3d4031c151cd311fb580e4071581ffa1b4772c424912",
+      "build_sha256": "e929cae26df22770b61e3d4031c151cd311fb580e4071581ffa1b4772c424912"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.ExceptionalZeroDenominator": {
+      "raw_sha256": "9ed25a4cce886649bc071fd182ba9f79092db1c638d192ac9479934a58a2048e",
+      "build_sha256": "9ed25a4cce886649bc071fd182ba9f79092db1c638d192ac9479934a58a2048e"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.FarRightLFunctionCenter": {
+      "raw_sha256": "79f7bedcf9eb75a72bb11a42e143ec297abd421801aeb503101055b1e7befca6",
+      "build_sha256": "79f7bedcf9eb75a72bb11a42e143ec297abd421801aeb503101055b1e7befca6"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.FarRightLogDerivative": {
+      "raw_sha256": "101aadbf5c4f142ece972091959887a61a5c6f1c4988d166f6470deb4cf15361",
+      "build_sha256": "101aadbf5c4f142ece972091959887a61a5c6f1c4988d166f6470deb4cf15361"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.FiniteBilinearPerron": {
+      "raw_sha256": "dca53d6b89b85c30ec59d61f5b048d9797b9453c1e21bd256e405baea71b5a94",
+      "build_sha256": "dca53d6b89b85c30ec59d61f5b048d9797b9453c1e21bd256e405baea71b5a94"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.FiniteDivisorReciprocalBound": {
+      "raw_sha256": "dcb10a510461ab2397bdf6075027c332c7ed6ebbc05aad16a862ffbbb6af5033",
+      "build_sha256": "dcb10a510461ab2397bdf6075027c332c7ed6ebbc05aad16a862ffbbb6af5033"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.FiniteDivisorSubmassBound": {
+      "raw_sha256": "6eb36c5404e68d6d0cb57a070df4c6e2e190bee9ebb14b15d465b67216a178d3",
+      "build_sha256": "6eb36c5404e68d6d0cb57a070df4c6e2e190bee9ebb14b15d465b67216a178d3"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.FixedDiskLogDerivative": {
+      "raw_sha256": "f57987e32d2e04163d79ee57257504a03f8834b54501044cfc598ea7cee7015f",
+      "build_sha256": "904e7b3e1a9ea069f4093f1b41cdad4ac567468125b89891e2f7df199bd42542"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.FixedStripGammaRatio": {
+      "raw_sha256": "8522bd546ba4bd3f0b0125ab32ffa82917b661b746d67252bba57d127c341439",
+      "build_sha256": "8522bd546ba4bd3f0b0125ab32ffa82917b661b746d67252bba57d127c341439"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.GoldfeldCoefficient": {
+      "raw_sha256": "d425ca283e746547ae0e4c04b6bfa6fbc946f7fa6b483ccb8de7cfb13c0cf686",
+      "build_sha256": "f23169f7433928bab9e81fd08abbc48909e7b339b31382dd26710a56bfef8c3f"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.GoldfeldContourLimit": {
+      "raw_sha256": "d432ff1cc2dea89c1c9b9927d17897bc2dbcea7abdf404ecc22ec2701bb327bd",
+      "build_sha256": "d432ff1cc2dea89c1c9b9927d17897bc2dbcea7abdf404ecc22ec2701bb327bd"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.GoldfeldContourRectangle": {
+      "raw_sha256": "1c9fc90295aca10edace5ee94d7e91df3052da22d4e0b75b3e7127d1774ac347",
+      "build_sha256": "1c9fc90295aca10edace5ee94d7e91df3052da22d4e0b75b3e7127d1774ac347"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.GoldfeldCrossLevelCharacters": {
+      "raw_sha256": "0449c7b4d0c203ecf3bd8094535ad363faa12a6dc9d2d840c7995a61c011ab7c",
+      "build_sha256": "cf7a79f97da032a300068b52ac2ca46ed637482cf9f67babb6829b7563091a61"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.GoldfeldDistinctLValueLower": {
+      "raw_sha256": "013056205cba58d4b1785e2dc3bbf413f918600c87857cbd107b0a2af187d37f",
+      "build_sha256": "013056205cba58d4b1785e2dc3bbf413f918600c87857cbd107b0a2af187d37f"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.GoldfeldExceptionalCharacter": {
+      "raw_sha256": "25df9e723bbfea4948d05e864adac3c2c98ab907596e56d8e5b761387c7a34e5",
+      "build_sha256": "e862bf742127a2ca4310655a45b249b0a51ca17ee33c74b750d670f9824975db"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.GoldfeldFourFactorClosedStrip": {
+      "raw_sha256": "2da76f6a642187b1048f78d4bbef21b676f47915778ef803be65bccfe9d90c60",
+      "build_sha256": "df3791c0698fcf0e1a9fa56837a5ea481fa108f865401096347db8b955f60173"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.GoldfeldHorizontalEdge": {
+      "raw_sha256": "1b99843eaa65eddca1cc97467bf5c2a0e62d6d989e99be489d3c1b71281c1bdd",
+      "build_sha256": "1b99843eaa65eddca1cc97467bf5c2a0e62d6d989e99be489d3c1b71281c1bdd"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.GoldfeldHorizontalEdgeLimit": {
+      "raw_sha256": "98b8c3cd93213293d03ce93e954c0355121b4531a3445c173eb7474360f0a7c6",
+      "build_sha256": "98b8c3cd93213293d03ce93e954c0355121b4531a3445c173eb7474360f0a7c6"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.GoldfeldLValueUpper": {
+      "raw_sha256": "3efff264ef1a288e41c60917b41d096a92f549eb3b96219baca325588a6ce4b6",
+      "build_sha256": "3efff264ef1a288e41c60917b41d096a92f549eb3b96219baca325588a6ce4b6"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.GoldfeldLeftLineBounds": {
+      "raw_sha256": "1c124a64fb20dca1252549c09913b0d3ac2fb401a209416e14478ea0a360b632",
+      "build_sha256": "4f6d04d14f0a595cb7e84a686de337956bb862cdd09edaac729dce4a84b7d963"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.GoldfeldLeftLineIntegral": {
+      "raw_sha256": "5bd062f00e4acb08b13ff01ece3e060006801a3a0ddc9703f9b29456f012eb24",
+      "build_sha256": "5bd062f00e4acb08b13ff01ece3e060006801a3a0ddc9703f9b29456f012eb24"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.GoldfeldLocalCancellation": {
+      "raw_sha256": "b133c2509ccf84e988f4da82c5c8f0398d4dc38907f531d607e3c7512d3bc7fc",
+      "build_sha256": "b133c2509ccf84e988f4da82c5c8f0398d4dc38907f531d607e3c7512d3bc7fc"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.GoldfeldMellinInversion": {
+      "raw_sha256": "47fa6d56d2ce04393e3733eced8849212f224f9425975acd2b422d2eaac0d1cd",
+      "build_sha256": "47fa6d56d2ce04393e3733eced8849212f224f9425975acd2b422d2eaac0d1cd"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.GoldfeldMellinPositiveBound": {
+      "raw_sha256": "25d29b1d8213d643b277761d88ccc72767fe3c6db856952914c0b0a71768943e",
+      "build_sha256": "25d29b1d8213d643b277761d88ccc72767fe3c6db856952914c0b0a71768943e"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.GoldfeldMellinPositiveLine": {
+      "raw_sha256": "8e3e2613ca7250d09f8629c2b13f16762a973afb00683fd44bb1b0e77a2d6a12",
+      "build_sha256": "8e3e2613ca7250d09f8629c2b13f16762a973afb00683fd44bb1b0e77a2d6a12"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.GoldfeldMellinStripDecay": {
+      "raw_sha256": "dbae8637b8d9d8d0798275d534a1e7d809c7c8cff8dfe76ee6d54b7f1690f007",
+      "build_sha256": "dbae8637b8d9d8d0798275d534a1e7d809c7c8cff8dfe76ee6d54b7f1690f007"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.GoldfeldPlateauMellin": {
+      "raw_sha256": "65cca443a4eb65aba910f6b0b9cd9f9fc597b71f48005a08ce141ce46b7fe843",
+      "build_sha256": "65cca443a4eb65aba910f6b0b9cd9f9fc597b71f48005a08ce141ce46b7fe843"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.GoldfeldPlateauMellinDecay": {
+      "raw_sha256": "164040653c3e8baa790473e4f77bdc6755d4c3743800b57b4ebca80102231845",
+      "build_sha256": "164040653c3e8baa790473e4f77bdc6755d4c3743800b57b4ebca80102231845"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.GoldfeldQuantitativeResidue": {
+      "raw_sha256": "9fb84222428190237c45a1c0bf0db5226944f60ff3f8fcf84f7cd8c024748fc9",
+      "build_sha256": "0426eb4e6de228e6306803915fcfca2a115adfcdc513033f9e5dcc2988d9de86"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.GoldfeldSmoothedSum": {
+      "raw_sha256": "5e1be3df1f8a34c0a4b9483e9baecec4fbe20c7af2c3e8c8d0a2ed121522550b",
+      "build_sha256": "5e1be3df1f8a34c0a4b9483e9baecec4fbe20c7af2c3e8c8d0a2ed121522550b"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.GoldfeldSmoothedSumLowerBound": {
+      "raw_sha256": "9061e64e7adf22419fe96a0db36e352b9c1112a698a56e30d495d84ef640aff1",
+      "build_sha256": "9061e64e7adf22419fe96a0db36e352b9c1112a698a56e30d495d84ef640aff1"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.GranvilleRamareCoprimeMoebius": {
+      "raw_sha256": "3f5c95f2ef5b622742cd92ffecb7b9a2c06d462a3ed23bcb5e73577405363976",
+      "build_sha256": "3f5c95f2ef5b622742cd92ffecb7b9a2c06d462a3ed23bcb5e73577405363976"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.GranvilleRamareLcmMain": {
+      "raw_sha256": "a8a4160044633690aff70f88edea49b6ca354659de1e2369ec09adba31d7e4bc",
+      "build_sha256": "a8a4160044633690aff70f88edea49b6ca354659de1e2369ec09adba31d7e4bc"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.GranvilleRamareMoments": {
+      "raw_sha256": "8538ccb195732735842f10e6d70c0468b4eb7bd8f865550085c90ee086e62610",
+      "build_sha256": "8538ccb195732735842f10e6d70c0468b4eb7bd8f865550085c90ee086e62610"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.GranvilleRamarePairMass": {
+      "raw_sha256": "cf9da4ef6a39062cdeee2a541daee9eba9c4fcea20bc76a9e35141f729045767",
+      "build_sha256": "cf9da4ef6a39062cdeee2a541daee9eba9c4fcea20bc76a9e35141f729045767"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.GranvilleRamarePrefix": {
+      "raw_sha256": "cf50a78982eb32c59cac4a427cc1b11c91469e8c9665f570e47639fc7e17a668",
+      "build_sha256": "cf50a78982eb32c59cac4a427cc1b11c91469e8c9665f570e47639fc7e17a668"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.GranvilleRamareProposition": {
+      "raw_sha256": "f02bf1ce40100a6be302c295304dbfe9e7a8e07170b43fb09f3c60fa3a817703",
+      "build_sha256": "f02bf1ce40100a6be302c295304dbfe9e7a8e07170b43fb09f3c60fa3a817703"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.HalfIntegerPerronKernel": {
+      "raw_sha256": "c8de7844c4588a9ac1d991b7210cb69fbfc3eca9e73712fa817c6fa33eaa4e0a",
+      "build_sha256": "c8de7844c4588a9ac1d991b7210cb69fbfc3eca9e73712fa817c6fa33eaa4e0a"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.ImprimitiveLFunctionTransport": {
+      "raw_sha256": "bb6aa052f4908b3408e7133318f28eb10cdc9edce2edb27e92beb2cbeec2fd70",
+      "build_sha256": "bb6aa052f4908b3408e7133318f28eb10cdc9edce2edb27e92beb2cbeec2fd70"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.ImprimitivePolyaVinogradovPrefix": {
+      "raw_sha256": "359d7ae2401bd3ebfeb4b72170f2a7aba03b68113b789dfd7529dd81082a9cc2",
+      "build_sha256": "eb0f56dd867c82d7c6e2ad616a272bbfd642c89cf8f86e787e1bcd77189eceff"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.InducingEulerProduct": {
+      "raw_sha256": "1b45f6071f4dea997329aaf5ecab8c7cf689db7c71ce054fe2b815a9bf16a990",
+      "build_sha256": "1b45f6071f4dea997329aaf5ecab8c7cf689db7c71ce054fe2b815a9bf16a990"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.InducingEulerProductLocalDivisorMass": {
+      "raw_sha256": "90e5dc743b5200ed167c1acd6ce92843a7d34667b0298618007cb90da784956d",
+      "build_sha256": "90e5dc743b5200ed167c1acd6ce92843a7d34667b0298618007cb90da784956d"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.InducingEulerProductLocalDivisorSupport": {
+      "raw_sha256": "961811db2d5970c3d1ee55ae33269c88d91aa695cf932e78f18278ee7e5cd5b4",
+      "build_sha256": "961811db2d5970c3d1ee55ae33269c88d91aa695cf932e78f18278ee7e5cd5b4"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.InducingEulerProductZeroGeometry": {
+      "raw_sha256": "0a71b0db4395bd1ec5ece83101fb05d833ac7d704b3f767108ffbd9008c7646f",
+      "build_sha256": "0a71b0db4395bd1ec5ece83101fb05d833ac7d704b3f767108ffbd9008c7646f"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.InducingEulerProductZeroOrdinates": {
+      "raw_sha256": "93e647e5509ec77311038edf035e18c22444703eb4538b2b97d96d94ecece755",
+      "build_sha256": "ac379a8453bffaf141d91d871db01094011c0cabce26c78e8ed3955f9e6bac01"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.LargeConductorMassBound": {
+      "raw_sha256": "3792177e3161de90fdc785c671bb51cec49b4becd052183abdc5c49817e7f184",
+      "build_sha256": "3792177e3161de90fdc785c671bb51cec49b4becd052183abdc5c49817e7f184"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.LocalLogarithmicResidue": {
+      "raw_sha256": "ec6a0ccd9753a46000d6b724ea660c9db4abb7e648bfa11ec6311b9f2ead0114",
+      "build_sha256": "ec6a0ccd9753a46000d6b724ea660c9db4abb7e648bfa11ec6311b9f2ead0114"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.LogarithmicConductorComposition": {
+      "raw_sha256": "60b670e1c57444d2e9198d803583aa8650241a8ef07883e40c827d190e3c341a",
+      "build_sha256": "60b670e1c57444d2e9198d803583aa8650241a8ef07883e40c827d190e3c341a"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.MaximalBilinearConclusion": {
+      "raw_sha256": "ec00b02d6c935215769504b733b72f77044d39e37e0e49a46fcb25cae96038cc",
+      "build_sha256": "ec00b02d6c935215769504b733b72f77044d39e37e0e49a46fcb25cae96038cc"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.MaximalBilinearLargeSieve": {
+      "raw_sha256": "d5a9cd6d91e4fb5f65195671203162b38ad8c7359ce431e77224682f8683b6b8",
+      "build_sha256": "d5a9cd6d91e4fb5f65195671203162b38ad8c7359ce431e77224682f8683b6b8"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.MultiplicativeCharacterParseval": {
+      "raw_sha256": "3551e840459299bae6672cd136956de04eb580661ad51c14702067cdb6843ba8",
+      "build_sha256": "3551e840459299bae6672cd136956de04eb580661ad51c14702067cdb6843ba8"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.NearOneLFunction": {
+      "raw_sha256": "4a4b0edb89104f98343d7953e20aee918cafa57ce4a1ccf3da930e6901968131",
+      "build_sha256": "4a4b0edb89104f98343d7953e20aee918cafa57ce4a1ccf3da930e6901968131"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.NonprincipalExceptionalZero": {
+      "raw_sha256": "5dd4ba440f52b6ea6a6dc480f5d327bff5a92b4861c74b59a34745489437fcb3",
+      "build_sha256": "5dd4ba440f52b6ea6a6dc480f5d327bff5a92b4861c74b59a34745489437fcb3"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.NonprincipalLFunctionAbel": {
+      "raw_sha256": "f8cd6ec436c8efaa3a26bad9ac3686eae0b85c9985af4353f780fe4ee2668157",
+      "build_sha256": "f8cd6ec436c8efaa3a26bad9ac3686eae0b85c9985af4353f780fe4ee2668157"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.PerronEnvelope": {
+      "raw_sha256": "9b5f201bbbff90aad9ac0a2081af1b5a905f1695e2b1f8b72f2c03034c47c06f",
+      "build_sha256": "9b5f201bbbff90aad9ac0a2081af1b5a905f1695e2b1f8b72f2c03034c47c06f"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.PerronEnvelopeIntegral": {
+      "raw_sha256": "bb933538439a4bb2df7f5171162b08bc7d0c69b061dee57b3f769c64af6ca5df",
+      "build_sha256": "bb933538439a4bb2df7f5171162b08bc7d0c69b061dee57b3f769c64af6ca5df"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.PositiveDivisorPairReindex": {
+      "raw_sha256": "b8f3f48ab98cc19df44f7e0d6c4feb7233a9c549636bc2da86e53ffac76bb4f9",
+      "build_sha256": "b8f3f48ab98cc19df44f7e0d6c4feb7233a9c549636bc2da86e53ffac76bb4f9"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.PrimePowerCorrection": {
+      "raw_sha256": "1a4073d49df40880d35ea53655d484437285f4263e526f6b2ee19e64cafc17a3",
+      "build_sha256": "1a4073d49df40880d35ea53655d484437285f4263e526f6b2ee19e64cafc17a3"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.PrimePowerCorrectionBound": {
+      "raw_sha256": "dff836122652408210385b73c4207034ab0efc5de0a7a07881ff4ba3dbac1c31",
+      "build_sha256": "dff836122652408210385b73c4207034ab0efc5de0a7a07881ff4ba3dbac1c31"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.PrimitiveCharacterAdditiveReduction": {
+      "raw_sha256": "c986aa0e93ef503f321431426c9236e75f68cdb0bab6cdd4aacbe1f93d9046ec",
+      "build_sha256": "c57bda8c5a15514827b8456bab599b1c5dbf5c85710946731362845bf8f604f6"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.PrimitiveCharacterInterval": {
+      "raw_sha256": "0007d92c9b5b6e18e842f889250678e9f665f49079d8a7c85fa01f75b5c09653",
+      "build_sha256": "0007d92c9b5b6e18e842f889250678e9f665f49079d8a7c85fa01f75b5c09653"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.PrimitiveCharacterReduction": {
+      "raw_sha256": "50c4f1ea6b3170a39e8fa25bca43b66150e6629594c0012f952afc5119795114",
+      "build_sha256": "50c4f1ea6b3170a39e8fa25bca43b66150e6629594c0012f952afc5119795114"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.PrimitiveConductorFibers": {
+      "raw_sha256": "a3d133d7783ee63f9be56aa7d40febeddfb2c5fc4cad29df0e5e4a7665a0fbce",
+      "build_sha256": "92a9fd036264b2e4ae370df3c39eb015f953c55583d249ba34a15d4a6a5ef16c"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.PrimitiveFunctionalEquation": {
+      "raw_sha256": "4beb094a3fa61f9b43bb8511a6848652a44cb04071cbc380afa2b51683e790e6",
+      "build_sha256": "4beb094a3fa61f9b43bb8511a6848652a44cb04071cbc380afa2b51683e790e6"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.PrimitiveGaussSum": {
+      "raw_sha256": "09f07a75cf413c1b6f0633ea4c8d93e05e736a7469129656bb4ac9ef04771894",
+      "build_sha256": "09f07a75cf413c1b6f0633ea4c8d93e05e736a7469129656bb4ac9ef04771894"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.PrimitiveLFunctionCentralStrip": {
+      "raw_sha256": "2621b629ba5bcc257b4a81cbae615bf9dd0e327863ca184622fdf5ac30d7663b",
+      "build_sha256": "2621b629ba5bcc257b4a81cbae615bf9dd0e327863ca184622fdf5ac30d7663b"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.PrimitiveLFunctionFixedDisk": {
+      "raw_sha256": "c741be707e313bb15d989f5d4200039deb3c46862ca322f8d6341d6149972621",
+      "build_sha256": "c741be707e313bb15d989f5d4200039deb3c46862ca322f8d6341d6149972621"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.PrimitiveLFunctionFixedStrip": {
+      "raw_sha256": "5e1869b5de15fc8a8700e877308912a460ffc74b686c9836c11bed9494e8fa41",
+      "build_sha256": "5e1869b5de15fc8a8700e877308912a460ffc74b686c9836c11bed9494e8fa41"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.PrimitiveLFunctionHorizontalEdge": {
+      "raw_sha256": "5ad9df3039851360d36566aee3cf5159397caa6cb56a2ffe68fdbf1602b8851e",
+      "build_sha256": "5ad9df3039851360d36566aee3cf5159397caa6cb56a2ffe68fdbf1602b8851e"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.PrimitiveLFunctionHorizontalLogDerivative": {
+      "raw_sha256": "eeb33a81e1a07cf7598c9a7d46c3a0e77f734faf88c07f41f1196e2c7e179536",
+      "build_sha256": "eeb33a81e1a07cf7598c9a7d46c3a0e77f734faf88c07f41f1196e2c7e179536"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.PrimitiveLFunctionLeftEdge": {
+      "raw_sha256": "46342ea2342ed28ecefe21c16d27b90dbf49a157340e9b88964d74f134cc782d",
+      "build_sha256": "46342ea2342ed28ecefe21c16d27b90dbf49a157340e9b88964d74f134cc782d"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.PrimitiveLFunctionNontrivialSelection": {
+      "raw_sha256": "8379e67717abf279ed9236bc6ce331c51532667dad9585d9da108c21bb23e281",
+      "build_sha256": "8379e67717abf279ed9236bc6ce331c51532667dad9585d9da108c21bb23e281"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.PrimitiveLFunctionRadiusTwelve": {
+      "raw_sha256": "f1fb5c59a4e609b450263cedf390e7de6c5395c907c7c11f46231905998213ef",
+      "build_sha256": "f1fb5c59a4e609b450263cedf390e7de6c5395c907c7c11f46231905998213ef"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.PrimitiveLFunctionSelectedSubdivisor": {
+      "raw_sha256": "76d364d03e1718979bdade59fc9562ac5db9036120ad9949b082bbb1e502a26b",
+      "build_sha256": "76d364d03e1718979bdade59fc9562ac5db9036120ad9949b082bbb1e502a26b"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.PrimitiveLFunctionZeroShell": {
+      "raw_sha256": "8f7d954b644ef0edb32d4eedeac09e19b7fc6dc74bb757286d40644c24e2ef57",
+      "build_sha256": "8f7d954b644ef0edb32d4eedeac09e19b7fc6dc74bb757286d40644c24e2ef57"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.PrimitivePolyaVinogradov": {
+      "raw_sha256": "8c0d90e97ceb514c206b152c520550058e67a2e3c6ef01d50ecd9d28fbecf51c",
+      "build_sha256": "8c0d90e97ceb514c206b152c520550058e67a2e3c6ef01d50ecd9d28fbecf51c"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.PrincipalLFunctionHeightPole": {
+      "raw_sha256": "c8faa8dfac1a8cb9fe88f4e48ace53d09b769d29a2bafb02fa89b71423dccf22",
+      "build_sha256": "c8faa8dfac1a8cb9fe88f4e48ace53d09b769d29a2bafb02fa89b71423dccf22"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.PrincipalLFunctionZeroTransport": {
+      "raw_sha256": "b07dee30f86614448f5c446a87831b81d11056cb2d1ad76d5b175e30c5c3e0bb",
+      "build_sha256": "b07dee30f86614448f5c446a87831b81d11056cb2d1ad76d5b175e30c5c3e0bb"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.PrincipalZetaPole": {
+      "raw_sha256": "da103102e2125e24c669d6eb6bbeb1a7aee837fa8c1d53f4acd200edef4c110f",
+      "build_sha256": "da103102e2125e24c669d6eb6bbeb1a7aee837fa8c1d53f4acd200edef4c110f"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.ProductRoughnessRelaxation": {
+      "raw_sha256": "13b23128ac158cc533639aa7758500020db53d5f1b2653d8d80a340ee06f7e7b",
+      "build_sha256": "13b23128ac158cc533639aa7758500020db53d5f1b2653d8d80a340ee06f7e7b"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.QuadraticLValueCutoff": {
+      "raw_sha256": "8881a8f0027468cc97b2c8479e59c1ca8a1961b8cd19c708737514ac0bf4905a",
+      "build_sha256": "8881a8f0027468cc97b2c8479e59c1ca8a1961b8cd19c708737514ac0bf4905a"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.QuadraticLValueLowerBound": {
+      "raw_sha256": "b0f90d42e3d931fbc82d69b14467bcd419996a33c87b5bfdf9d80a102e0afa32",
+      "build_sha256": "b0f90d42e3d931fbc82d69b14467bcd419996a33c87b5bfdf9d80a102e0afa32"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.QuadraticRealZeroGap": {
+      "raw_sha256": "4a6c97af8e67739d378b88f390dec3c4ca2dfef19a922d7855663036e8704da0",
+      "build_sha256": "4a6c97af8e67739d378b88f390dec3c4ca2dfef19a922d7855663036e8704da0"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.QuadraticZetaConvolutionSquare": {
+      "raw_sha256": "81a7ac80f4adeaa3461db5122594c4db00f80dd68a0060c47a9dd634468723e0",
+      "build_sha256": "a9df5d11b183b1d40825c7673ce5778af65f8bed98be617785a28dc98ca527c5"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.QuadraticZetaDirectEulerRemainder": {
+      "raw_sha256": "4c754c684a0be6ba2874899baca5c3af0ec1b829083634c50aca674602a2c19e",
+      "build_sha256": "4c754c684a0be6ba2874899baca5c3af0ec1b829083634c50aca674602a2c19e"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.QuadraticZetaEulerMaclaurin": {
+      "raw_sha256": "6a1333f461bd918c6fead168a77f428b51e057b1f7f051ed0ef44e5359b52915",
+      "build_sha256": "6a1333f461bd918c6fead168a77f428b51e057b1f7f051ed0ef44e5359b52915"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.QuadraticZetaLFunctionComparison": {
+      "raw_sha256": "fdf909c77edd7241627d4edc650c8698ddf2d2d3d1768f1f79db5598796aba02",
+      "build_sha256": "fdf909c77edd7241627d4edc650c8698ddf2d2d3d1768f1f79db5598796aba02"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.QuadraticZetaSmoothedSquareLower": {
+      "raw_sha256": "f12c662c226af99ba920f1b032efebe8990e03f7e177883121ace386ddf3ab84",
+      "build_sha256": "f12c662c226af99ba920f1b032efebe8990e03f7e177883121ace386ddf3ab84"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.QuadraticZetaSquareScaleLower": {
+      "raw_sha256": "1e6d12cada927119631d453c4e8f9e0fb98e6b19d0580cc2d8c97c5735d64ca6",
+      "build_sha256": "1e6d12cada927119631d453c4e8f9e0fb98e6b19d0580cc2d8c97c5735d64ca6"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.QuadraticZetaSwappedEulerRemainder": {
+      "raw_sha256": "6e9f0917905bffe77a627911382b48c01d71490911d323dcbd64b4a7735333de",
+      "build_sha256": "1d9019927193805aaf0242364e781b2c9450227c215dfd2078cb683318d73407"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.RawPrimitiveAbelSummation": {
+      "raw_sha256": "788cf872a4fd740754e1337cb01d0b0eaa4d8235cc80f8a689b11d50621ebd3d",
+      "build_sha256": "788cf872a4fd740754e1337cb01d0b0eaa4d8235cc80f8a689b11d50621ebd3d"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.RawPrimitiveMaxima": {
+      "raw_sha256": "86bd9f568809e2624db8ae5361c07166b43ef5736e68c82889a1eeefc2677f7a",
+      "build_sha256": "19e0e907a2ff96a38c1badfd14677a4e1b59a05a158a3184c41a26cba960fc93"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.RawPrimitiveMeanNormalization": {
+      "raw_sha256": "b4a82bab5749f52197b6f66970e005e02cd8e2963932acdfc2db2a5af007416e",
+      "build_sha256": "b4a82bab5749f52197b6f66970e005e02cd8e2963932acdfc2db2a5af007416e"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.ReciprocalSineAggregate": {
+      "raw_sha256": "2e87503d69131c088fa56b07d550e8e5362348fe0e09e52e62d2a8311eaf133e",
+      "build_sha256": "2e87503d69131c088fa56b07d550e8e5362348fe0e09e52e62d2a8311eaf133e"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.ReciprocalTotientComparison": {
+      "raw_sha256": "ff6f139531c3a5464b67c1a7b67cb6be84cd1963e2b54954bd49f0525b8a0697",
+      "build_sha256": "ff6f139531c3a5464b67c1a7b67cb6be84cd1963e2b54954bd49f0525b8a0697"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.ReciprocalTotientPrefix": {
+      "raw_sha256": "4a4078872c32cd08601d8093f111fe56eec5ae738010d412332b3ae8839691bc",
+      "build_sha256": "4a4078872c32cd08601d8093f111fe56eec5ae738010d412332b3ae8839691bc"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.RectangleFinitePrincipalPartSum": {
+      "raw_sha256": "f943835809a875663792b4fb5265e23a0a18323948785716d855288052e8ec42",
+      "build_sha256": "f943835809a875663792b4fb5265e23a0a18323948785716d855288052e8ec42"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.RectangleReciprocalWedgeIntegral": {
+      "raw_sha256": "c1d10524f71e449463c85b57fc48dda8d375e62f1a30708363e38af34202c2b2",
+      "build_sha256": "c1d10524f71e449463c85b57fc48dda8d375e62f1a30708363e38af34202c2b2"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.ReducedFractionFrequencies": {
+      "raw_sha256": "e9e80d24659c5abe1cc48237e1ce69bb7fa4e85cfa51817b4d0e08e6585ee475",
+      "build_sha256": "e9e80d24659c5abe1cc48237e1ce69bb7fa4e85cfa51817b4d0e08e6585ee475"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.RegularizedLFunctionProduct": {
+      "raw_sha256": "6e08f264f7b82c566a26a6d2b182cc9a9b49328d9ba41d208cd260b1a43802e0",
+      "build_sha256": "6e08f264f7b82c566a26a6d2b182cc9a9b49328d9ba41d208cd260b1a43802e0"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.RegularizedProductExceptionalZero": {
+      "raw_sha256": "d0eec46224b708c08114daec7a3c0b5cb1d3557b1f5c07cb288fbf18ac7777b5",
+      "build_sha256": "d0eec46224b708c08114daec7a3c0b5cb1d3557b1f5c07cb288fbf18ac7777b5"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.RiemannZetaAbel": {
+      "raw_sha256": "aaa660b2e21cfd0cf29d187db998f66ec0bec3426f0b8b4a087e7d8fc9264ebc",
+      "build_sha256": "aaa660b2e21cfd0cf29d187db998f66ec0bec3426f0b8b4a087e7d8fc9264ebc"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.RiemannZetaClosedStripGrowth": {
+      "raw_sha256": "597b8e0d1087b1f40e0974f225c0f95a505ff907b72063e0dde3df56372c19da",
+      "build_sha256": "597b8e0d1087b1f40e0974f225c0f95a505ff907b72063e0dde3df56372c19da"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.RiemannZetaFixedDisk": {
+      "raw_sha256": "b93ba7f8b908fb43f9c0159839611f75dbe904ef5386e0a8a9f02598e92f2131",
+      "build_sha256": "d314110f795956d763027e9a74ab8327912337b1034950b2df62d45812191668"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.RiemannZetaHeightPole": {
+      "raw_sha256": "ef4be6894cdac9522771eeb6d76fc6b2d559efc385eee9ed9f132725fa3b30df",
+      "build_sha256": "6a684720c3d9ea75355fd881e69a3884fad8be2a4bff29c63d2d70047e6eef8f"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.RiemannZetaHorizontalEdge": {
+      "raw_sha256": "71bc12fd4e4da264d45ec5c7e8e3a095c9f4c54fa9c17992ff1a62d4da8327c6",
+      "build_sha256": "71bc12fd4e4da264d45ec5c7e8e3a095c9f4c54fa9c17992ff1a62d4da8327c6"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.RiemannZetaHorizontalLogDerivative": {
+      "raw_sha256": "82c42fa4d4c6fad1b7954ae8b910cb5f7294ba7e1d07874d455a69c8ccc63d7b",
+      "build_sha256": "82c42fa4d4c6fad1b7954ae8b910cb5f7294ba7e1d07874d455a69c8ccc63d7b"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.RiemannZetaLeftEdge": {
+      "raw_sha256": "21776266a0c37333c05d06d2c56f040067c4d0c3e6d79de0714055c3452b9bf6",
+      "build_sha256": "21776266a0c37333c05d06d2c56f040067c4d0c3e6d79de0714055c3452b9bf6"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.RiemannZetaRadiusFour": {
+      "raw_sha256": "200696edc21b0f4140f2dc217ac441aa2466a698b4edda4b28ed85ae4270222a",
+      "build_sha256": "200696edc21b0f4140f2dc217ac441aa2466a698b4edda4b28ed85ae4270222a"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.RiemannZetaRadiusSixDivisorMass": {
+      "raw_sha256": "daf743f8f540fb1e97447225a3e6116ca252de6d547f07dc629572bee3952340",
+      "build_sha256": "daf743f8f540fb1e97447225a3e6116ca252de6d547f07dc629572bee3952340"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.RiemannZetaRadiusTwelve": {
+      "raw_sha256": "0ca0f0bcb8e001e33f738904aca878c18a3e83122f4b3fb7d76683b8d4f0a02c",
+      "build_sha256": "0ca0f0bcb8e001e33f738904aca878c18a3e83122f4b3fb7d76683b8d4f0a02c"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.RiemannZetaSelectedSubdivisor": {
+      "raw_sha256": "f757738e8b0c34fa2017687e7318c67568e73f25750a36c775c986d7031ab08d",
+      "build_sha256": "f757738e8b0c34fa2017687e7318c67568e73f25750a36c775c986d7031ab08d"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.RiemannZetaZeroFree": {
+      "raw_sha256": "c8106c4943df9741b21a2f2e352bd3b28ba7dddb291d29a6a85389901cbd49f5",
+      "build_sha256": "c8106c4943df9741b21a2f2e352bd3b28ba7dddb291d29a6a85389901cbd49f5"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.RiemannZetaZeroShell": {
+      "raw_sha256": "42933e05ee2371dd0fa8a76244750152a902485affc5a5b05d5833f5f52a86b4",
+      "build_sha256": "42933e05ee2371dd0fa8a76244750152a902485affc5a5b05d5833f5f52a86b4"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.SiegelExceptionalZeroKernel": {
+      "raw_sha256": "66cb8a2be105d6e1bfe3ab330aba17180c1c3ba5158df3a2735fec4babe38840",
+      "build_sha256": "66cb8a2be105d6e1bfe3ab330aba17180c1c3ba5158df3a2735fec4babe38840"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.SiegelWalfisz": {
+      "raw_sha256": "d9617d429ea8f3025b19c98eb5d5fa124e59d08ed96c23d3862989eb6694278e",
+      "build_sha256": "d9617d429ea8f3025b19c98eb5d5fa124e59d08ed96c23d3862989eb6694278e"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.SiegelWalfiszEndpointMaximum": {
+      "raw_sha256": "c6cfc942e9711a8c095736f071f67934aeed26cedca1bc9417d46e5458c46413",
+      "build_sha256": "1b7ac262c7d1635c437d183201d973bdb5338c7ff9c30af183f4c062702be3c5"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.SiegelWalfiszScale": {
+      "raw_sha256": "071f088224a2af0954437d4dff93098d7855679e2abd04cf6d640af977de25d0",
+      "build_sha256": "071f088224a2af0954437d4dff93098d7855679e2abd04cf6d640af977de25d0"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.SiegelZeroFreeRegion": {
+      "raw_sha256": "0445974fa066e4821ec00405dd8682da8733110c71ef23b9e638f855b4738b54",
+      "build_sha256": "5afd1cb7f76086e5e6fce43cfc92379cb56ef794bc2406566d7f5bf6efd470a5"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.SmallConductorMassBound": {
+      "raw_sha256": "065a89a5119e0a7725ca0f336aebcb30caafe70759308769559df8065e3fb841",
+      "build_sha256": "065a89a5119e0a7725ca0f336aebcb30caafe70759308769559df8065e3fb841"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.SmallTermLogSaving": {
+      "raw_sha256": "fb1d0c3d83cbdca266d49a34a836701909aec6dfe8cdbb8ff9fdb3feb323781c",
+      "build_sha256": "fb1d0c3d83cbdca266d49a34a836701909aec6dfe8cdbb8ff9fdb3feb323781c"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.SquareNonprincipalZeroFreeRegion": {
+      "raw_sha256": "4da194abf1e9990a924cc1355d1748b25b08ffcef4da6b16725ac743812ebea5",
+      "build_sha256": "4da194abf1e9990a924cc1355d1748b25b08ffcef4da6b16725ac743812ebea5"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.SquarePrincipalCharacterUniqueness": {
+      "raw_sha256": "3bc6fdbfa554ccdf7ebbb00c79b1ccb446317b8ea414390e21218b76e09701da",
+      "build_sha256": "3bc6fdbfa554ccdf7ebbb00c79b1ccb446317b8ea414390e21218b76e09701da"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.SquarePrincipalFixedCharacter": {
+      "raw_sha256": "7c8ff9b14339ae0c1c0fb8e557bfeaa40f32897f7e32e94252b57394c19ec296",
+      "build_sha256": "7c8ff9b14339ae0c1c0fb8e557bfeaa40f32897f7e32e94252b57394c19ec296"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.SquarePrincipalNonreal": {
+      "raw_sha256": "94e56cd64edf00b9774407932da676a6c286f8fbd63d6aee052979b1c35c3946",
+      "build_sha256": "94e56cd64edf00b9774407932da676a6c286f8fbd63d6aee052979b1c35c3946"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.SquarePrincipalRealMultiplicity": {
+      "raw_sha256": "9ce8d3e6843066e9f896d4663d5629bf96b9729f68a57eb90cf3a7dbd4785a4c",
+      "build_sha256": "9ce8d3e6843066e9f896d4663d5629bf96b9729f68a57eb90cf3a7dbd4785a4c"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.SquarePrincipalRealSimple": {
+      "raw_sha256": "782f67a4613e9330d6ce4f5828b071664fd2c9607c9332910a086588f2e2a383",
+      "build_sha256": "782f67a4613e9330d6ce4f5828b071664fd2c9607c9332910a086588f2e2a383"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.SquarePrincipalRealUniqueness": {
+      "raw_sha256": "87e424f46a69ea3a5d79d2989bd7149fe9172bf98538c3d984ac58eac4290a98",
+      "build_sha256": "87e424f46a69ea3a5d79d2989bd7149fe9172bf98538c3d984ac58eac4290a98"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.SquareRootLogRange": {
+      "raw_sha256": "958dcd10271b77ddac5d2a71fafd69366f2dd796d54bcb787c10e2ed1844f080",
+      "build_sha256": "958dcd10271b77ddac5d2a71fafd69366f2dd796d54bcb787c10e2ed1844f080"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.StandardAddCharInterval": {
+      "raw_sha256": "cb39a9dd866439e066d29b14a635ec4fe45992ccbfc3dad848a46f9dbbf6a98a",
+      "build_sha256": "cb39a9dd866439e066d29b14a635ec4fe45992ccbfc3dad848a46f9dbbf6a98a"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.StandardCompatibility": {
+      "raw_sha256": "d73229a2bcb766640488932174aa21c510d9ba585ee3e6648aefaebacdf54169",
+      "build_sha256": "d73229a2bcb766640488932174aa21c510d9ba585ee3e6648aefaebacdf54169"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.ThreeFourOne": {
+      "raw_sha256": "790975b22220e2e0ba2878da7508d5ceb86c0a2d8eb2405d0bf5e10af5f9182e",
+      "build_sha256": "790975b22220e2e0ba2878da7508d5ceb86c0a2d8eb2405d0bf5e10af5f9182e"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.TwoFrequencyPerronKernel": {
+      "raw_sha256": "998186ee52021c873fff4bd3d25ef235b0f79bb7f5b9452dd8b36cf1fafdf3b7",
+      "build_sha256": "998186ee52021c873fff4bd3d25ef235b0f79bb7f5b9452dd8b36cf1fafdf3b7"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanAbelLogSaving": {
+      "raw_sha256": "e025f1e98cfc62876e2540d1e1ca90ef4c8f0de635be9306f788336b685048fc",
+      "build_sha256": "e025f1e98cfc62876e2540d1e1ca90ef4c8f0de635be9306f788336b685048fc"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanAbelLogSavingCoefficient": {
+      "raw_sha256": "e4294ce99272bf6d53b7b93f08aec103c37b45c9534bcb288adc57e86308193f",
+      "build_sha256": "e4294ce99272bf6d53b7b93f08aec103c37b45c9534bcb288adc57e86308193f"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanConvolutionIdentity": {
+      "raw_sha256": "4282462235eb3a1365d5a9ebd9881a63546d253a4491b8821da2008fa2c62b14",
+      "build_sha256": "4282462235eb3a1365d5a9ebd9881a63546d253a4491b8821da2008fa2c62b14"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanFirstTermBound": {
+      "raw_sha256": "be960b269a12431ccfcebc2405601e55a4edb9f08a8300a2621e4f02c781ac79",
+      "build_sha256": "be960b269a12431ccfcebc2405601e55a4edb9f08a8300a2621e4f02c781ac79"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanFiveTermEndpoint": {
+      "raw_sha256": "02c6d9e360b461060e64642129b1bd359f922eb10f835b38eb24126660d145d8",
+      "build_sha256": "02c6d9e360b461060e64642129b1bd359f922eb10f835b38eb24126660d145d8"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanFourthCoefficient": {
+      "raw_sha256": "9db312772846102d8ab1a100fd6df2c8ebdcaab222fe5aeeae1101225f71e784",
+      "build_sha256": "9db312772846102d8ab1a100fd6df2c8ebdcaab222fe5aeeae1101225f71e784"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanFourthTermConclusion": {
+      "raw_sha256": "2cf88fafe0a6e25d9662d7226024b476d86c16070945226bd693116bec1579d0",
+      "build_sha256": "2cf88fafe0a6e25d9662d7226024b476d86c16070945226bd693116bec1579d0"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanFourthTermDyadic": {
+      "raw_sha256": "433141f827f0fff4834da16db597fa89ae870252b9a7c49da6c55d30442af07b",
+      "build_sha256": "433141f827f0fff4834da16db597fa89ae870252b9a7c49da6c55d30442af07b"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanFourthTermEnergy": {
+      "raw_sha256": "83020cb39a9c528da8e0120de6a3ea4b496e0f5a5789e22f9010a1e0f0047a37",
+      "build_sha256": "83020cb39a9c528da8e0120de6a3ea4b496e0f5a5789e22f9010a1e0f0047a37"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanFourthTermEquation": {
+      "raw_sha256": "d1fc3ac1b63c6ccc7a56c76f7c2f0ca68313b684b0ef71c5b507d5e8741727b2",
+      "build_sha256": "d1fc3ac1b63c6ccc7a56c76f7c2f0ca68313b684b0ef71c5b507d5e8741727b2"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanFourthTermMangoldtEnergy": {
+      "raw_sha256": "cc8430dca45628c9704420ef576932f4628db7be51f39b2aab955d64c0292d47",
+      "build_sha256": "cc8430dca45628c9704420ef576932f4628db7be51f39b2aab955d64c0292d47"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanFourthTermReindex": {
+      "raw_sha256": "462a05d25f54a8a2953f2b6e572169b8cbe45782abc23e961cee20fd1205b120",
+      "build_sha256": "462a05d25f54a8a2953f2b6e572169b8cbe45782abc23e961cee20fd1205b120"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanFourthTermScales": {
+      "raw_sha256": "221c4cd7d17e0d21cca4acf5000182c3524f548417269f8771353416e10e3b53",
+      "build_sha256": "221c4cd7d17e0d21cca4acf5000182c3524f548417269f8771353416e10e3b53"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanPrimitiveMeanAbelEstimate": {
+      "raw_sha256": "7650eaa99cad2f62e90d71243ff0f6599b1a0dbbfb8a73fa0f646713c135de45",
+      "build_sha256": "7650eaa99cad2f62e90d71243ff0f6599b1a0dbbfb8a73fa0f646713c135de45"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanPrimitiveMeanAbelIntegrals": {
+      "raw_sha256": "9fa9725ff206930dba0cbb4c2b668025754d02ced4e74aee3974edb7d76af0e6",
+      "build_sha256": "9fa9725ff206930dba0cbb4c2b668025754d02ced4e74aee3974edb7d76af0e6"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanPrimitiveMeanAlgebra": {
+      "raw_sha256": "03d2f40d709c00af635269d3f27d1208604f8d916623a23662480f08261befbe",
+      "build_sha256": "03d2f40d709c00af635269d3f27d1208604f8d916623a23662480f08261befbe"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanPrimitiveMeanAssembly": {
+      "raw_sha256": "1db8cf9a01f525a648b22b63126caddfae46043b317c79941ec9ec60dc80273f",
+      "build_sha256": "1db8cf9a01f525a648b22b63126caddfae46043b317c79941ec9ec60dc80273f"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanPrimitiveMeanConductorConclusion": {
+      "raw_sha256": "9b3cfa73a8dbea4b3bc9f106bf97ad0f61cdc1f8f0c903e046a35c794356b6cc",
+      "build_sha256": "9b3cfa73a8dbea4b3bc9f106bf97ad0f61cdc1f8f0c903e046a35c794356b6cc"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanPrimitiveMeanEquationOneOne": {
+      "raw_sha256": "33338b7ea4049ab6dc402f19e537db14431c678d10926d955a4aaf1fabe7dab1",
+      "build_sha256": "33338b7ea4049ab6dc402f19e537db14431c678d10926d955a4aaf1fabe7dab1"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanPrimitiveMeanFactorization": {
+      "raw_sha256": "7252d3dedfb9e15173e0ec9b9f5e5f80391d4e9080d65acfc2b099c799b7f223",
+      "build_sha256": "7252d3dedfb9e15173e0ec9b9f5e5f80391d4e9080d65acfc2b099c799b7f223"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanPrimitiveMeanLogOptimization": {
+      "raw_sha256": "c6e14b71ca26a1a6abcb3971a49fad9b71979d143814152c742eee3628622b16",
+      "build_sha256": "c6e14b71ca26a1a6abcb3971a49fad9b71979d143814152c742eee3628622b16"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanPrimitiveMeanOptimization": {
+      "raw_sha256": "c1919935bd10dc5f1ee43d75037962ab3658afe275720d60e53883a555a4c936",
+      "build_sha256": "c1919935bd10dc5f1ee43d75037962ab3658afe275720d60e53883a555a4c936"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanPrimitiveMeanPowers": {
+      "raw_sha256": "7867ca4bd0149bdf406696702f431dbaf9a34f92542c6323f68365eda81655d8",
+      "build_sha256": "7867ca4bd0149bdf406696702f431dbaf9a34f92542c6323f68365eda81655d8"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanPrimitiveMeanProgressionConclusion": {
+      "raw_sha256": "dab129bd0e04b19638a9a68e53c3ab3e243618225a90c6a69f2e2fb8bcc9a1af",
+      "build_sha256": "dab129bd0e04b19638a9a68e53c3ab3e243618225a90c6a69f2e2fb8bcc9a1af"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanSecondTermAggregate": {
+      "raw_sha256": "aab77a7df4941c129380ce813ae76acd319cded681fe2a83fb8373463ada20fa",
+      "build_sha256": "925a89b3c1c150e4f8d45f291dbd42d0b7840a6d393c3eb28aa26b1fb146f123"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanSecondTermPolyaVinogradov": {
+      "raw_sha256": "d703da05a434f6966abe251ea333d32a7a7846edc133e565e7555ec71a76e8a8",
+      "build_sha256": "be2e0c02085c4da241aacddca9cf76efdbc58d570d71d0d91fc496d33ddecfed"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanSecondTermReduction": {
+      "raw_sha256": "905a0b9526b2460bb2b234e4e3f3318261fa132aa2ba7fbe44ca62e68d857db4",
+      "build_sha256": "905a0b9526b2460bb2b234e4e3f3318261fa132aa2ba7fbe44ca62e68d857db4"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanSecondTermReindex": {
+      "raw_sha256": "2399933e25eed1bbb538dc34241c3c6875f5d35043e956cf0b5fd4032668324c",
+      "build_sha256": "2399933e25eed1bbb538dc34241c3c6875f5d35043e956cf0b5fd4032668324c"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanSecondTermTrivial": {
+      "raw_sha256": "299690aa6ca652d08a0cb951a6ad9a7efd21fc9bfb0038040ad49bc171a5d9cf",
+      "build_sha256": "299690aa6ca652d08a0cb951a6ad9a7efd21fc9bfb0038040ad49bc171a5d9cf"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanSourceReindex": {
+      "raw_sha256": "28a15d32e608bfd520773450f4d250a7427a671468bab378c77beda8147d532d",
+      "build_sha256": "28a15d32e608bfd520773450f4d250a7427a671468bab378c77beda8147d532d"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanThirdCoefficient": {
+      "raw_sha256": "dec7c1ebba83804f01508267907ab1e76975b0bf8906158ba3d102c06743cd65",
+      "build_sha256": "dec7c1ebba83804f01508267907ab1e76975b0bf8906158ba3d102c06743cd65"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanThirdTermLargeConclusion": {
+      "raw_sha256": "9ea43a0e9399f38d19150894b57f0b0280853855aee17c62dd2b3b21f1ca4382",
+      "build_sha256": "9ea43a0e9399f38d19150894b57f0b0280853855aee17c62dd2b3b21f1ca4382"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanThirdTermLargeDyadic": {
+      "raw_sha256": "8f637bff86d774a3c68269eecf8ac4cb8ed42cf8a8b8905e5ecb3a88c6fc9d59",
+      "build_sha256": "8f637bff86d774a3c68269eecf8ac4cb8ed42cf8a8b8905e5ecb3a88c6fc9d59"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanThirdTermLargeEnergy": {
+      "raw_sha256": "f0ea6895bc278e38a3c7f2637486b78a9e9eeec433f0a324501fa009c6bcade8",
+      "build_sha256": "f0ea6895bc278e38a3c7f2637486b78a9e9eeec433f0a324501fa009c6bcade8"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanThirdTermLargeEquation": {
+      "raw_sha256": "583c7d20c40c2915d11b712839c5e38e79daf357c75d586c5c4f393d0d02e18a",
+      "build_sha256": "583c7d20c40c2915d11b712839c5e38e79daf357c75d586c5c4f393d0d02e18a"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanThirdTermReindex": {
+      "raw_sha256": "574d69635bed399e13c22d5c2b75f2bc358236da8c9273cb6bb8bb4ed7240630",
+      "build_sha256": "574d69635bed399e13c22d5c2b75f2bc358236da8c9273cb6bb8bb4ed7240630"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanThirdTermSmall": {
+      "raw_sha256": "b501805cf1e37467cb1d7d7b19a93447f23e6ecc99792c08895f0a5cada905cc",
+      "build_sha256": "b501805cf1e37467cb1d7d7b19a93447f23e6ecc99792c08895f0a5cada905cc"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanThirdTermSmallAggregate": {
+      "raw_sha256": "9f2af7cf262c9311a77d4b82a924a5591f7ed7d7f0a105d8012ccfe453211f97",
+      "build_sha256": "14f3862aec7a67f2b079aa477956a57724c8c68e5335685f5b3ab68d2c01456e"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.VaughanTwistedDecomposition": {
+      "raw_sha256": "5f4842c1d40a3e6b2c8f248e1844204d815f627c7756ca5f8200a59725cd9c7a",
+      "build_sha256": "5f4842c1d40a3e6b2c8f248e1844204d815f627c7756ca5f8200a59725cd9c7a"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.WeightedCenterBridge": {
+      "raw_sha256": "8ad69b97cd964c44fc19775592c1c469f7da65d267fbe79b3037dcfbcadb7340",
+      "build_sha256": "8ad69b97cd964c44fc19775592c1c469f7da65d267fbe79b3037dcfbcadb7340"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.WeightedConductorReindex": {
+      "raw_sha256": "c8676f76198f924a1f164a583e1e56cfa72c90779aefe9e7abc9bc5438f85e53",
+      "build_sha256": "c8676f76198f924a1f164a583e1e56cfa72c90779aefe9e7abc9bc5438f85e53"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.WeightedCutoff": {
+      "raw_sha256": "cb628004441d565c73e153ec804776b7745da78048bb323eb37e0cd57299d91d",
+      "build_sha256": "cb628004441d565c73e153ec804776b7745da78048bb323eb37e0cd57299d91d"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.WeightedPntPrefix": {
+      "raw_sha256": "ca3d01cee284a305b649ff95c3012b8d1d3b3060d95b7eb587fe0768348e9663",
+      "build_sha256": "ca3d01cee284a305b649ff95c3012b8d1d3b3060d95b7eb587fe0768348e9663"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.WeightedPrimeLevel": {
+      "raw_sha256": "a3875e572425dc42e6fa7969ff3a07cae3b29a7ab5a2d3d229378646c4d519bc",
+      "build_sha256": "a3875e572425dc42e6fa7969ff3a07cae3b29a7ab5a2d3d229378646c4d519bc"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.WeightedPrimePower": {
+      "raw_sha256": "b8be5c2ee787e6c3229fd5147f177e80af7414aec8ec9adc57aec9869dda430c",
+      "build_sha256": "b8be5c2ee787e6c3229fd5147f177e80af7414aec8ec9adc57aec9869dda430c"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.WeightedStatement": {
+      "raw_sha256": "60419dea6b170ae765e53c66ff683ea95eaed2d545c105c3fc4a2fd987362e03",
+      "build_sha256": "60419dea6b170ae765e53c66ff683ea95eaed2d545c105c3fc4a2fd987362e03"
+    },
+    "BoundedGaps.BombieriVinogradov.Analytic.ZeroFreeRegionArithmetic": {
+      "raw_sha256": "d97d7210dcfa5ae6fa1023ab1ee5292ffda57e2b7f0454b5479dba50d2cb2c60",
+      "build_sha256": "d97d7210dcfa5ae6fa1023ab1ee5292ffda57e2b7f0454b5479dba50d2cb2c60"
+    },
+    "BoundedGaps.BombieriVinogradov.Proof.MainTheorem": {
+      "raw_sha256": "a58dd0df398be7decbe00c0419e0abda7c145bdeed78646c42999dc2352c05b3",
+      "build_sha256": "a58dd0df398be7decbe00c0419e0abda7c145bdeed78646c42999dc2352c05b3"
+    },
+    "BoundedGaps.BombieriVinogradov.Proof.StandardToNatural": {
+      "raw_sha256": "2dbdfb587b04e037ac434eeab784290eaa29067eb42ef876ca142de262fdf3b7",
+      "build_sha256": "2dbdfb587b04e037ac434eeab784290eaa29067eb42ef876ca142de262fdf3b7"
+    },
+    "BoundedGaps.BombieriVinogradov.Proof.WeightedComposition": {
+      "raw_sha256": "625a437b321b2121225d2739f8f85cdeea12b642df586aa3556e207158583d6e",
+      "build_sha256": "625a437b321b2121225d2739f8f85cdeea12b642df586aa3556e207158583d6e"
+    },
+    "BoundedGaps.BombieriVinogradov.Proof.WeightedMainTheorem": {
+      "raw_sha256": "2836e3a946bf982aa881d8d44164dcd3215752da4852dd473cf308841768bdea",
+      "build_sha256": "2836e3a946bf982aa881d8d44164dcd3215752da4852dd473cf308841768bdea"
+    },
+    "BoundedGaps.BombieriVinogradov.StandardStatement": {
+      "raw_sha256": "7d50fee3ebe6003eec7f849168cd34a9392341942e8f186b99d97bf549552220",
+      "build_sha256": "7d50fee3ebe6003eec7f849168cd34a9392341942e8f186b99d97bf549552220"
+    },
+    "BoundedGaps.BombieriVinogradov.Statement": {
+      "raw_sha256": "8db6e46810187bc8794f823d3ab8078f7496a60693df02d7520464bcd7035ba3",
+      "build_sha256": "8db6e46810187bc8794f823d3ab8078f7496a60693df02d7520464bcd7035ba3"
+    },
+    "BoundedGaps.Foundations.Admissible": {
+      "raw_sha256": "235f7b693f6dbb7793f22a7b13f90c14d8b5357e29e2338673ab818c7908f887",
+      "build_sha256": "235f7b693f6dbb7793f22a7b13f90c14d8b5357e29e2338673ab818c7908f887"
+    },
+    "BoundedGaps.Maynard.AsymptoticEnvelopes": {
+      "raw_sha256": "0924622c8f3d1912cb3937c0ba0843346300d480f34fe903f4f1f697205ff762",
+      "build_sha256": "0924622c8f3d1912cb3937c0ba0843346300d480f34fe903f4f1f697205ff762"
+    },
+    "BoundedGaps.Maynard.AsymptoticPositivity": {
+      "raw_sha256": "85f2de646b37d2104fda679f14121c4a8b4bc0cb56496ef3cbd6f27d68ca881a",
+      "build_sha256": "85f2de646b37d2104fda679f14121c4a8b4bc0cb56496ef3cbd6f27d68ca881a"
+    },
+    "BoundedGaps.Maynard.AugmentedPreSieveLocalSeries": {
+      "raw_sha256": "ce399ad774442314c3da1454932553a21a152b8c2671c38ee80e8fc78218a085",
+      "build_sha256": "ce399ad774442314c3da1454932553a21a152b8c2671c38ee80e8fc78218a085"
+    },
+    "BoundedGaps.Maynard.AugmentedPreSievedPrimeMertens": {
+      "raw_sha256": "5d0ad374ceab37666c4cbf7a2ad67b6b803db673d784b49a4c9fda0284657b0e",
+      "build_sha256": "5d0ad374ceab37666c4cbf7a2ad67b6b803db673d784b49a4c9fda0284657b0e"
+    },
+    "BoundedGaps.Maynard.AugmentedReciprocalTotientLocalData": {
+      "raw_sha256": "c306f1168eacb025d070a7a542539a668c70865ea91308ff70b0e4612a293c33",
+      "build_sha256": "c306f1168eacb025d070a7a542539a668c70865ea91308ff70b0e4612a293c33"
+    },
+    "BoundedGaps.Maynard.BalancedEncoding": {
+      "raw_sha256": "4f8a34b97b724bc7040ac08c9accfb8c34452952ad8be45b4cf0f95e96d9590d",
+      "build_sha256": "4f8a34b97b724bc7040ac08c9accfb8c34452952ad8be45b4cf0f95e96d9590d"
+    },
+    "BoundedGaps.Maynard.ConcreteCoprimeEndpoint": {
+      "raw_sha256": "acbbf390e44f69fc517c6877b15f99138b4862d20253601b8752b4b9c2318f44",
+      "build_sha256": "acbbf390e44f69fc517c6877b15f99138b4862d20253601b8752b4b9c2318f44"
+    },
+    "BoundedGaps.Maynard.ConcreteFiniteSimplexGeometricGrid": {
+      "raw_sha256": "efc349c101ee346f4c17324a7146c75f7dca37d86a57666cb7a5f1102765f981",
+      "build_sha256": "efc349c101ee346f4c17324a7146c75f7dca37d86a57666cb7a5f1102765f981"
+    },
+    "BoundedGaps.Maynard.ConcreteFiniteSimplexRiemann": {
+      "raw_sha256": "337ba2c3200661713243162a820d4f02833e3b3f52d852ecfaab1675116970f6",
+      "build_sha256": "337ba2c3200661713243162a820d4f02833e3b3f52d852ecfaab1675116970f6"
+    },
+    "BoundedGaps.Maynard.ConcreteFractionalRectangle": {
+      "raw_sha256": "2483bb432fc02a4e90d5a4bbe09988ee5c54d65bd90f915c2887123787686916",
+      "build_sha256": "2483bb432fc02a4e90d5a4bbe09988ee5c54d65bd90f915c2887123787686916"
+    },
+    "BoundedGaps.Maynard.ConcreteFractionalRectangleSimplex": {
+      "raw_sha256": "a23bdd2149a7e55bcb6c21b26a2cbf1d934beff3bb83e34e72c7020fed6f8a8f",
+      "build_sha256": "a23bdd2149a7e55bcb6c21b26a2cbf1d934beff3bb83e34e72c7020fed6f8a8f"
+    },
+    "BoundedGaps.Maynard.ConcreteFractionalTupleBox": {
+      "raw_sha256": "886c1b119e849dc3dfacb50012d2f190f2f9086eefa51947bddbae2fc5dd229c",
+      "build_sha256": "886c1b119e849dc3dfacb50012d2f190f2f9086eefa51947bddbae2fc5dd229c"
+    },
+    "BoundedGaps.Maynard.ConcreteFractionalTupleBoxSimplex": {
+      "raw_sha256": "4bcc67c5eacd8b458bec82e67f25054cf6bc3d64397051cdff533c8a9b5df16c",
+      "build_sha256": "4bcc67c5eacd8b458bec82e67f25054cf6bc3d64397051cdff533c8a9b5df16c"
+    },
+    "BoundedGaps.Maynard.ConcreteIndependentMomentFixedMesh": {
+      "raw_sha256": "0ef947f4b97d25ef136ae7a942093d52684e0d8b5ef8bc63b9abee0a3d65c093",
+      "build_sha256": "0ef947f4b97d25ef136ae7a942093d52684e0d8b5ef8bc63b9abee0a3d65c093"
+    },
+    "BoundedGaps.Maynard.ConcreteIndependentMomentLimit": {
+      "raw_sha256": "b9fc3623c9f233ff68b99e93a038bb0dc1d5bccc29f6e93d2b1b2e8b1b115529",
+      "build_sha256": "b9fc3623c9f233ff68b99e93a038bb0dc1d5bccc29f6e93d2b1b2e8b1b115529"
+    },
+    "BoundedGaps.Maynard.ConcreteModulusLogLimit": {
+      "raw_sha256": "ba7b167b1b20032d07a13a6c6a04138cd7fe36f29b478234b646a0ecad24dba2",
+      "build_sha256": "ba7b167b1b20032d07a13a6c6a04138cd7fe36f29b478234b646a0ecad24dba2"
+    },
+    "BoundedGaps.Maynard.ConcreteModulusQuarterLog": {
+      "raw_sha256": "7390d3cbfb74e2203a44c7c7795a6e6e4c0ce37c65426983396a4886a2a140e9",
+      "build_sha256": "7390d3cbfb74e2203a44c7c7795a6e6e4c0ce37c65426983396a4886a2a140e9"
+    },
+    "BoundedGaps.Maynard.ConcreteParameters": {
+      "raw_sha256": "3e9eacfa6d5e73daa868273c0ae5353d00acb4db3c00e5e5620cf79f541060c4",
+      "build_sha256": "3e9eacfa6d5e73daa868273c0ae5353d00acb4db3c00e5e5620cf79f541060c4"
+    },
+    "BoundedGaps.Maynard.ConcretePrimeCountPNTInterval": {
+      "raw_sha256": "f07b5f9f55d16757a03d1cee7aae86a72144422ce44fab6c48aac145eb95d1e2",
+      "build_sha256": "f07b5f9f55d16757a03d1cee7aae86a72144422ce44fab6c48aac145eb95d1e2"
+    },
+    "BoundedGaps.Maynard.ConcretePrimeCountPNTRadius": {
+      "raw_sha256": "4edb0d1c9f4372a558f7c3ceb3269f54b2ea4f0c4a26ad81f5d1dbc16d450151",
+      "build_sha256": "4edb0d1c9f4372a558f7c3ceb3269f54b2ea4f0c4a26ad81f5d1dbc16d450151"
+    },
+    "BoundedGaps.Maynard.ConcreteRadiusLogAsymptotics": {
+      "raw_sha256": "8e22a5db59d251aaf0e880961eadbbabe8438ecf380ae4a2e94c312ded5e9cd4",
+      "build_sha256": "8e22a5db59d251aaf0e880961eadbbabe8438ecf380ae4a2e94c312ded5e9cd4"
+    },
+    "BoundedGaps.Maynard.ConcreteRadiusMargin": {
+      "raw_sha256": "8692ea77fa72b5cf4702bbde0e69aad0b308e148fb5a85594c44911589045cdb",
+      "build_sha256": "8692ea77fa72b5cf4702bbde0e69aad0b308e148fb5a85594c44911589045cdb"
+    },
+    "BoundedGaps.Maynard.ConcreteRoughModulusPrimeLogMass": {
+      "raw_sha256": "a758ea5309179e950d7f984a28f8a4d2c73ab90c3ce6cb9de6c2445f18f72ebd",
+      "build_sha256": "a758ea5309179e950d7f984a28f8a4d2c73ab90c3ce6cb9de6c2445f18f72ebd"
+    },
+    "BoundedGaps.Maynard.ConcreteS1": {
+      "raw_sha256": "7aa7bad023f5fdf2e3f9f11f7a51e8e1be4790380516a4d85b9d728a2810b91a",
+      "build_sha256": "7aa7bad023f5fdf2e3f9f11f7a51e8e1be4790380516a4d85b9d728a2810b91a"
+    },
+    "BoundedGaps.Maynard.ConcreteS1Asymptotics": {
+      "raw_sha256": "bfa6e24a0981baec715bb1481c618e82e2f395980f121238e8cc2da091deece3",
+      "build_sha256": "bfa6e24a0981baec715bb1481c618e82e2f395980f121238e8cc2da091deece3"
+    },
+    "BoundedGaps.Maynard.ConcreteS1CrossBound": {
+      "raw_sha256": "63f2abb1e8ea60730dc1286a4b7724b0bfbad67ad1a4c1cb6ff2408c49454dec",
+      "build_sha256": "63f2abb1e8ea60730dc1286a4b7724b0bfbad67ad1a4c1cb6ff2408c49454dec"
+    },
+    "BoundedGaps.Maynard.ConcreteS1CrossGrowth": {
+      "raw_sha256": "ee800d23a4aa690e832f1febcc9e78e72dc7cc775609d73cb17f2aa7b922fe19",
+      "build_sha256": "ee800d23a4aa690e832f1febcc9e78e72dc7cc775609d73cb17f2aa7b922fe19"
+    },
+    "BoundedGaps.Maynard.ConcreteS1CrossLimit": {
+      "raw_sha256": "07e6c9f2e5944e3e4e59b51c449f56d7533d0115a8edf60e11b70b3ab68cbe8c",
+      "build_sha256": "07e6c9f2e5944e3e4e59b51c449f56d7533d0115a8edf60e11b70b3ab68cbe8c"
+    },
+    "BoundedGaps.Maynard.ConcreteS1Diagonal": {
+      "raw_sha256": "26632a82c340bdbe62daa21d8e93c2befc065498656e9f048c349d0aab97953f",
+      "build_sha256": "26632a82c340bdbe62daa21d8e93c2befc065498656e9f048c349d0aab97953f"
+    },
+    "BoundedGaps.Maynard.ConcreteS1DiagonalBridge": {
+      "raw_sha256": "d0f4d1a6b81399cfef3981449f8c16b3ab51e7751bca76f30fbbb9eed3b8ef28",
+      "build_sha256": "d0f4d1a6b81399cfef3981449f8c16b3ab51e7751bca76f30fbbb9eed3b8ef28"
+    },
+    "BoundedGaps.Maynard.ConcreteS2": {
+      "raw_sha256": "8821b4b789ef936bf24e2599c7ff1472fd44e1daf90e8cb40c733adf89552c73",
+      "build_sha256": "8821b4b789ef936bf24e2599c7ff1472fd44e1daf90e8cb40c733adf89552c73"
+    },
+    "BoundedGaps.Maynard.ConcreteS2Bounds": {
+      "raw_sha256": "f64e0d4c6094da1fab358b8f9f2895ed4546ca22b13b64e1eac576b959e7fbbc",
+      "build_sha256": "f64e0d4c6094da1fab358b8f9f2895ed4546ca22b13b64e1eac576b959e7fbbc"
+    },
+    "BoundedGaps.Maynard.ConcreteS2ComplementFaceIdentification": {
+      "raw_sha256": "70ad5f06b3e4e4c72568a8856350ab299db3df489a1ceae6af422f2e6f1e16aa",
+      "build_sha256": "70ad5f06b3e4e4c72568a8856350ab299db3df489a1ceae6af422f2e6f1e16aa"
+    },
+    "BoundedGaps.Maynard.ConcreteS2CoordinateOneSupportReindex": {
+      "raw_sha256": "a82e013b07c546faf2fd3d5369274d064aa0c90a80926df0d3d54c3f7b87e1ba",
+      "build_sha256": "a82e013b07c546faf2fd3d5369274d064aa0c90a80926df0d3d54c3f7b87e1ba"
+    },
+    "BoundedGaps.Maynard.ConcreteS2CoordinateOneTupleEquiv": {
+      "raw_sha256": "649edae8badea1a5019e7b5d3fd3a63857e3050acfc93aca981cfadcec368038",
+      "build_sha256": "649edae8badea1a5019e7b5d3fd3a63857e3050acfc93aca981cfadcec368038"
+    },
+    "BoundedGaps.Maynard.ConcreteS2EndpointIntegral": {
+      "raw_sha256": "578059635304a324643a4384cfb50078c61f68b33729407feb5800e7efdb8cfe",
+      "build_sha256": "578059635304a324643a4384cfb50078c61f68b33729407feb5800e7efdb8cfe"
+    },
+    "BoundedGaps.Maynard.ConcreteS2EndpointIntegralSquare": {
+      "raw_sha256": "b90db2fb69dc6aac12a58aaa51d6aa9ae5040484a9945fc1a9dee92e2ab20121",
+      "build_sha256": "b90db2fb69dc6aac12a58aaa51d6aa9ae5040484a9945fc1a9dee92e2ab20121"
+    },
+    "BoundedGaps.Maynard.ConcreteS2EndpointLog": {
+      "raw_sha256": "4bfea15874d6b0a06ef759b4241ceb89f94219cfee47031dba8f7516ba0e4041",
+      "build_sha256": "4bfea15874d6b0a06ef759b4241ceb89f94219cfee47031dba8f7516ba0e4041"
+    },
+    "BoundedGaps.Maynard.ConcreteS2GKernel": {
+      "raw_sha256": "1ba5f29d1a34b4e253d732ea232c980f1a47894f1945174dc293a6f52fac82e3",
+      "build_sha256": "1ba5f29d1a34b4e253d732ea232c980f1a47894f1945174dc293a6f52fac82e3"
+    },
+    "BoundedGaps.Maynard.ConcreteS2GoodComplementOuterMoment": {
+      "raw_sha256": "5552da4f5d201a008662612ab1bb4b8e346dcfa30c902fc713d42c9075660f2f",
+      "build_sha256": "5552da4f5d201a008662612ab1bb4b8e346dcfa30c902fc713d42c9075660f2f"
+    },
+    "BoundedGaps.Maynard.ConcreteS2GoodSupportSumReindex": {
+      "raw_sha256": "b12632b80dacf4bb81e4c900de9396ccf0db8ed1abf185021e3091009c1afc82",
+      "build_sha256": "b12632b80dacf4bb81e4c900de9396ccf0db8ed1abf185021e3091009c1afc82"
+    },
+    "BoundedGaps.Maynard.ConcreteS2OffFaceBoundary": {
+      "raw_sha256": "8c795e90c69952011ea8ccf5393c52e7c1f7635c30af96ec06f42d0bdba4823c",
+      "build_sha256": "8c795e90c69952011ea8ccf5393c52e7c1f7635c30af96ec06f42d0bdba4823c"
+    },
+    "BoundedGaps.Maynard.ConcreteS2OffFaceComplementMoment": {
+      "raw_sha256": "924fec1808a51ac782a218842b7f9c0de4e290098ca88ebe17c7c17a7598ed19",
+      "build_sha256": "924fec1808a51ac782a218842b7f9c0de4e290098ca88ebe17c7c17a7598ed19"
+    },
+    "BoundedGaps.Maynard.ConcreteS2OffFaceGridStep": {
+      "raw_sha256": "de098e028a6048d92f9762cf4447749c7e12187579cb1dd114393200ed037a73",
+      "build_sha256": "de098e028a6048d92f9762cf4447749c7e12187579cb1dd114393200ed037a73"
+    },
+    "BoundedGaps.Maynard.ConcreteS2OffFaceIndexEquiv": {
+      "raw_sha256": "7360d70ecd4140cc273e2726e8285e13f1df7048cb920e5fc6bcbdaaa9e65c94",
+      "build_sha256": "7360d70ecd4140cc273e2726e8285e13f1df7048cb920e5fc6bcbdaaa9e65c94"
+    },
+    "BoundedGaps.Maynard.ConcreteS2OffFaceOscillation": {
+      "raw_sha256": "83681489dc0a9b19ad4d4b10566cced7f9a999b46574bd094c2f9e43ad36e468",
+      "build_sha256": "83681489dc0a9b19ad4d4b10566cced7f9a999b46574bd094c2f9e43ad36e468"
+    },
+    "BoundedGaps.Maynard.ConcreteS2OffFaceProduct": {
+      "raw_sha256": "809bdbbdf8a019c2dad5779f7af80df5c2ebd940cd45c0380d8b9ec31168ce29",
+      "build_sha256": "809bdbbdf8a019c2dad5779f7af80df5c2ebd940cd45c0380d8b9ec31168ce29"
+    },
+    "BoundedGaps.Maynard.ConcreteS2OffFaceRiemann": {
+      "raw_sha256": "d25117bfe669e804dbfa6455a144fa1f9ef8571a3cb50cfd9f0b26ed81adb376",
+      "build_sha256": "d25117bfe669e804dbfa6455a144fa1f9ef8571a3cb50cfd9f0b26ed81adb376"
+    },
+    "BoundedGaps.Maynard.ConcreteS2OuterCollision": {
+      "raw_sha256": "745ee1d0f00d0a6939572e9206e6501cfb6e84f3e9fe44628e8541e3a83053d7",
+      "build_sha256": "745ee1d0f00d0a6939572e9206e6501cfb6e84f3e9fe44628e8541e3a83053d7"
+    },
+    "BoundedGaps.Maynard.ConcreteS2OuterMeanLimit": {
+      "raw_sha256": "0f805fe405e464e390fcf2939520058f6e974df3c02d027f251eab6698741386",
+      "build_sha256": "0f805fe405e464e390fcf2939520058f6e974df3c02d027f251eab6698741386"
+    },
+    "BoundedGaps.Maynard.ConcreteS2OuterShellLimit": {
+      "raw_sha256": "8f18f5db5bd6b7e9f6db77553611a97d37f42a80cc3cecc619fe0e420b4f0035",
+      "build_sha256": "8f18f5db5bd6b7e9f6db77553611a97d37f42a80cc3cecc619fe0e420b4f0035"
+    },
+    "BoundedGaps.Maynard.ConcreteS2OuterUnitBoundary": {
+      "raw_sha256": "31e761883078a36e18583b8ed60e92208fd2ddcdc9b5f631cd8a25537facb478",
+      "build_sha256": "31e761883078a36e18583b8ed60e92208fd2ddcdc9b5f631cd8a25537facb478"
+    },
+    "BoundedGaps.Maynard.ConcreteS2PolynomialBound": {
+      "raw_sha256": "a7b839014b51c5faaf7d4d5381507d057a5a3dd9d52ec3fb9b0fcc903316f13a",
+      "build_sha256": "a7b839014b51c5faaf7d4d5381507d057a5a3dd9d52ec3fb9b0fcc903316f13a"
+    },
+    "BoundedGaps.Maynard.ConcreteS2ReciprocalGMeanLimit": {
+      "raw_sha256": "05009a7615f6b133fc11024118930b7ba4eb809d94db46d21dfb2d4f7fd2dbd7",
+      "build_sha256": "05009a7615f6b133fc11024118930b7ba4eb809d94db46d21dfb2d4f7fd2dbd7"
+    },
+    "BoundedGaps.Maynard.ConcreteS2ReciprocalGShellLimit": {
+      "raw_sha256": "5e357c59be43161feb594ebb1ab16d1daee762800c41b9ed4c8ee089c3dafe6e",
+      "build_sha256": "5e357c59be43161feb594ebb1ab16d1daee762800c41b9ed4c8ee089c3dafe6e"
+    },
+    "BoundedGaps.Maynard.ConcreteS2RestrictedReindex": {
+      "raw_sha256": "5e52499e1c3430dcfd6aa111f7215ba19e8efff9a61ef3eed472246747967a0c",
+      "build_sha256": "5e52499e1c3430dcfd6aa111f7215ba19e8efff9a61ef3eed472246747967a0c"
+    },
+    "BoundedGaps.Maynard.ConcreteS2ShiftKernel": {
+      "raw_sha256": "544477e7579c2c9317bf05dbcbbb6784adda899123b57883bd7aa847837a2c3d",
+      "build_sha256": "544477e7579c2c9317bf05dbcbbb6784adda899123b57883bd7aa847837a2c3d"
+    },
+    "BoundedGaps.Maynard.ConcreteS2TauAsymptotics": {
+      "raw_sha256": "99c377e50055e018b881c157e79f2a9203e3652bc5cfe949919e51ced4188576",
+      "build_sha256": "99c377e50055e018b881c157e79f2a9203e3652bc5cfe949919e51ced4188576"
+    },
+    "BoundedGaps.Maynard.ConcreteS2TauBounds": {
+      "raw_sha256": "1d3902671be56af55ef8993763dbbc1e802994eb4608daffb33819676cb66749",
+      "build_sha256": "1d3902671be56af55ef8993763dbbc1e802994eb4608daffb33819676cb66749"
+    },
+    "BoundedGaps.Maynard.ConcreteS2TotientKernel": {
+      "raw_sha256": "9ac7be3749ff462912bf0e87b232fd0c1a8d2ef7e38caa6a5273e075c21a780d",
+      "build_sha256": "9ac7be3749ff462912bf0e87b232fd0c1a8d2ef7e38caa6a5273e075c21a780d"
+    },
+    "BoundedGaps.Maynard.ConcreteScalarEndpointGrid": {
+      "raw_sha256": "08c080b6fff6fc9d30c87833ccc8e6c4231cb27677ca49d9279623159ebc69f7",
+      "build_sha256": "08c080b6fff6fc9d30c87833ccc8e6c4231cb27677ca49d9279623159ebc69f7"
+    },
+    "BoundedGaps.Maynard.ConcreteScalarEndpointUniform": {
+      "raw_sha256": "618235e7c5415292b4d5423f200a2f4179e6dee14cfeeaacb5719b3777bb19c5",
+      "build_sha256": "618235e7c5415292b4d5423f200a2f4179e6dee14cfeeaacb5719b3777bb19c5"
+    },
+    "BoundedGaps.Maynard.ConcreteScalarEndpointZero": {
+      "raw_sha256": "48a6068924bd89186a94ba02d1d50540f38b0883f3073d3f11fc9a77abf05f55",
+      "build_sha256": "48a6068924bd89186a94ba02d1d50540f38b0883f3073d3f11fc9a77abf05f55"
+    },
+    "BoundedGaps.Maynard.ConcreteScalarMonotonicity": {
+      "raw_sha256": "7f36964c508ccc15d1c2b1e815f6060e1e622887c4364fb50e3978f157f4b8fe",
+      "build_sha256": "7f36964c508ccc15d1c2b1e815f6060e1e622887c4364fb50e3978f157f4b8fe"
+    },
+    "BoundedGaps.Maynard.ConcreteScaleBounds": {
+      "raw_sha256": "0c67dddff4b00ac3afea7d878b1f01a1e868fa2fe136eea8fe83c9c565116a71",
+      "build_sha256": "0c67dddff4b00ac3afea7d878b1f01a1e868fa2fe136eea8fe83c9c565116a71"
+    },
+    "BoundedGaps.Maynard.ConcreteShiftedPrimeEndpointBridge": {
+      "raw_sha256": "f278d1c3685a264c8da67066cce1b527c7becf484a160497428adb9688f85f8d",
+      "build_sha256": "f278d1c3685a264c8da67066cce1b527c7becf484a160497428adb9688f85f8d"
+    },
+    "BoundedGaps.Maynard.ConcreteShiftedPrimeEndpointLimit": {
+      "raw_sha256": "3a259100784d58fa53f255fb9642a928bc573a1473ae49a0985d7af47d21bb35",
+      "build_sha256": "3a259100784d58fa53f255fb9642a928bc573a1473ae49a0985d7af47d21bb35"
+    },
+    "BoundedGaps.Maynard.ConcreteSimplexBoundaryMesh": {
+      "raw_sha256": "62e75470ccfc548c29e4931e0f1cc6ac6065e6ca6f570410f2495be20b978442",
+      "build_sha256": "62e75470ccfc548c29e4931e0f1cc6ac6065e6ca6f570410f2495be20b978442"
+    },
+    "BoundedGaps.Maynard.ConcreteSimplexGeometricGrid": {
+      "raw_sha256": "81e8e54f3fb3174ce3999ab1ab88394e8e33bdb06cef41ee0126a018997af780",
+      "build_sha256": "81e8e54f3fb3174ce3999ab1ab88394e8e33bdb06cef41ee0126a018997af780"
+    },
+    "BoundedGaps.Maynard.ConcreteSimplexGridCover": {
+      "raw_sha256": "3cd9627eed4125915347d8a15113f6f6929d1ebbecdd8275bd407ec068b0fdc5",
+      "build_sha256": "3cd9627eed4125915347d8a15113f6f6929d1ebbecdd8275bd407ec068b0fdc5"
+    },
+    "BoundedGaps.Maynard.ConcreteSimplexGridOscillation": {
+      "raw_sha256": "bf40ae75c0a2d01ea8651b39dd4b11126c78e62ca45d5bc402febeb1c2c24dba",
+      "build_sha256": "bf40ae75c0a2d01ea8651b39dd4b11126c78e62ca45d5bc402febeb1c2c24dba"
+    },
+    "BoundedGaps.Maynard.ConcreteSimplexInnerGrid": {
+      "raw_sha256": "3d5da6841c44c70a183b80bd025a3a797b419f0644717a6f9ffff9225ffb1a23",
+      "build_sha256": "3d5da6841c44c70a183b80bd025a3a797b419f0644717a6f9ffff9225ffb1a23"
+    },
+    "BoundedGaps.Maynard.ConcreteSimplexInnerGridDisjoint": {
+      "raw_sha256": "5e1b44f4484ce60a317157251662d074602ee0f23b13efe34ad09ae934e047da",
+      "build_sha256": "5e1b44f4484ce60a317157251662d074602ee0f23b13efe34ad09ae934e047da"
+    },
+    "BoundedGaps.Maynard.ConcreteSimplexOuter": {
+      "raw_sha256": "08ed32796b234de7f6dd99f4bb3e1017835fa544b155958b69d73d8a49f723d9",
+      "build_sha256": "589663f9b822cabd8e47eb69531678f2f446f8d4842aade4e342cbde8eb839ed"
+    },
+    "BoundedGaps.Maynard.ConcreteSimplexUnitBoundary": {
+      "raw_sha256": "bd4e89a95861ce455d1f8147c0c1e699bd9929f040518766f45291de3062845e",
+      "build_sha256": "bd4e89a95861ce455d1f8147c0c1e699bd9929f040518766f45291de3062845e"
+    },
+    "BoundedGaps.Maynard.ConcreteSimplexWeightedRiemann": {
+      "raw_sha256": "6a867c9bb94f3523b529c37d08640d7d43622ad82121f80564f9d3870cfd6ccc",
+      "build_sha256": "6a867c9bb94f3523b529c37d08640d7d43622ad82121f80564f9d3870cfd6ccc"
+    },
+    "BoundedGaps.Maynard.ConcreteSquarefreeMeanEndpoint": {
+      "raw_sha256": "7dcc87d29ac117ee6eef146c3e9dc7638ce69f6a4fccb38624ff3c306e10daec",
+      "build_sha256": "7dcc87d29ac117ee6eef146c3e9dc7638ce69f6a4fccb38624ff3c306e10daec"
+    },
+    "BoundedGaps.Maynard.ConcreteSquarefreeMeanLimit": {
+      "raw_sha256": "304905fbbc00be80857ff3d3c00bf60da3324282f569b57a658370fb7d33d25e",
+      "build_sha256": "304905fbbc00be80857ff3d3c00bf60da3324282f569b57a658370fb7d33d25e"
+    },
+    "BoundedGaps.Maynard.ConcreteWeights": {
+      "raw_sha256": "2adfc6ecdd0fcc362de503b6d6273539b12f6383623cac50b3101aab561b5e16",
+      "build_sha256": "2adfc6ecdd0fcc362de503b6d6273539b12f6383623cac50b3101aab561b5e16"
+    },
+    "BoundedGaps.Maynard.ConcreteYDiagonalCollisionLimit": {
+      "raw_sha256": "d1b541e7aed33d8c4fcccfd7114e2e2e9477218e7be1930f70a91f4e9a2ac5b3",
+      "build_sha256": "d1b541e7aed33d8c4fcccfd7114e2e2e9477218e7be1930f70a91f4e9a2ac5b3"
+    },
+    "BoundedGaps.Maynard.ConcreteYDiagonalS1Limit": {
+      "raw_sha256": "9135d095e59492ab5675ebf16bc3b125c91f01d49800133959ee645a78d5ac8e",
+      "build_sha256": "9135d095e59492ab5675ebf16bc3b125c91f01d49800133959ee645a78d5ac8e"
+    },
+    "BoundedGaps.Maynard.CoprimeHarmonicErrorBound": {
+      "raw_sha256": "ca6a0440da47eedd6dc6be8fdea16d524c94a7ef442eee32dfe4137d4ba9fd65",
+      "build_sha256": "ca6a0440da47eedd6dc6be8fdea16d524c94a7ef442eee32dfe4137d4ba9fd65"
+    },
+    "BoundedGaps.Maynard.CoprimeHarmonicExpansion": {
+      "raw_sha256": "5896eeb4e29a24c6c1d831a2e2e744019e0f94ea68bd7c631a4d6f2e0886a1be",
+      "build_sha256": "5896eeb4e29a24c6c1d831a2e2e744019e0f94ea68bd7c631a4d6f2e0886a1be"
+    },
+    "BoundedGaps.Maynard.CoprimeHarmonicGlobalBound": {
+      "raw_sha256": "29ae5bcb2ca3fc046d6aeea955516bad0eea280776fdf695f1a27a7adbcd8f8b",
+      "build_sha256": "29ae5bcb2ca3fc046d6aeea955516bad0eea280776fdf695f1a27a7adbcd8f8b"
+    },
+    "BoundedGaps.Maynard.CoprimeHarmonicMainTerm": {
+      "raw_sha256": "395f810ff4617ee63cfe129297a1e67270bc53abbf24252d587ca859fd8a9c89",
+      "build_sha256": "395f810ff4617ee63cfe129297a1e67270bc53abbf24252d587ca859fd8a9c89"
+    },
+    "BoundedGaps.Maynard.CoprimeHarmonicPrimeAdjunction": {
+      "raw_sha256": "4e8c5e68a5574aeb3f29c2a47ccf73b1466508151545c364ddd13734f673357b",
+      "build_sha256": "4e8c5e68a5574aeb3f29c2a47ccf73b1466508151545c364ddd13734f673357b"
+    },
+    "BoundedGaps.Maynard.CoprimeHarmonicQuotientEndpoint": {
+      "raw_sha256": "9525bf488de6c349c4323658dd251b5eb5970031bdeb0523d335974bcbac7296",
+      "build_sha256": "9525bf488de6c349c4323658dd251b5eb5970031bdeb0523d335974bcbac7296"
+    },
+    "BoundedGaps.Maynard.Distribution": {
+      "raw_sha256": "40eb51404d0ff49952ed35952de8464ae8f8cbdd7f1cec09a3a64f1d46051dff",
+      "build_sha256": "40eb51404d0ff49952ed35952de8464ae8f8cbdd7f1cec09a3a64f1d46051dff"
+    },
+    "BoundedGaps.Maynard.EngelsmaCandidate": {
+      "raw_sha256": "ad4ea00ec17039271c5579d7f43ca98ab28578f5a51d096dc1f9a91143a5dd02",
+      "build_sha256": "ad4ea00ec17039271c5579d7f43ca98ab28578f5a51d096dc1f9a91143a5dd02"
+    },
+    "BoundedGaps.Maynard.FaceDecomposition": {
+      "raw_sha256": "7e988e76cbb081fc5baee78a5aa78304e897d42795af71744a86010dba6a9568",
+      "build_sha256": "17f8f1f341846091a7e2a33853ddbbe73b27b11974c5bc4d6be9405ecfaa96d3"
+    },
+    "BoundedGaps.Maynard.FaceMonomialMoments": {
+      "raw_sha256": "70b3d9c95bba22ed28e2ca59252c8ece263c369056f7a6e648d1f8be881b7cac",
+      "build_sha256": "70b3d9c95bba22ed28e2ca59252c8ece263c369056f7a6e648d1f8be881b7cac"
+    },
+    "BoundedGaps.Maynard.Growth": {
+      "raw_sha256": "5348e1ac2a9bd48975af65b9d57514883e0accfa4f10e52147301b0e70789ece",
+      "build_sha256": "5348e1ac2a9bd48975af65b9d57514883e0accfa4f10e52147301b0e70789ece"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.Congruence": {
+      "raw_sha256": "c57dbc476aa92b20604bd15e600e0c9b3a7fa58bacf31cabcdb4cbdd30550cab",
+      "build_sha256": "c57dbc476aa92b20604bd15e600e0c9b3a7fa58bacf31cabcdb4cbdd30550cab"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.CongruenceCount": {
+      "raw_sha256": "69f580a68af07e7f6696e29c07a968af463c6672b1f9412de97c0daa81e68075",
+      "build_sha256": "69f580a68af07e7f6696e29c07a968af463c6672b1f9412de97c0daa81e68075"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.MainTerm": {
+      "raw_sha256": "ee1531fe6c4e17c78f7e5acabb35925a08bd4dfe0b6fa91c46675a423ec3d18e",
+      "build_sha256": "ee1531fe6c4e17c78f7e5acabb35925a08bd4dfe0b6fa91c46675a423ec3d18e"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.Mobius": {
+      "raw_sha256": "319cf8f36151a5bbbcfbc198659e7c7e11547dd79c1d58e2e06975d46fa847a6",
+      "build_sha256": "319cf8f36151a5bbbcfbc198659e7c7e11547dd79c1d58e2e06975d46fa847a6"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.PairSum": {
+      "raw_sha256": "f9c3b674c3b8963c87ac508f172140eaca6f8d17feb7014b11422b6afe02eac6",
+      "build_sha256": "f9c3b674c3b8963c87ac508f172140eaca6f8d17feb7014b11422b6afe02eac6"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.Positivity": {
+      "raw_sha256": "9c6b50f2e2302e8afbcef1059a72fa3e83f2872304cf948c7470a793eb332c3d",
+      "build_sha256": "9c6b50f2e2302e8afbcef1059a72fa3e83f2872304cf948c7470a793eb332c3d"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.PreSieve": {
+      "raw_sha256": "22529c9a271590274289035332ca3af9c1be36a76ac1f08009c93e22e231f024",
+      "build_sha256": "22529c9a271590274289035332ca3af9c1be36a76ac1f08009c93e22e231f024"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.S2ActualError": {
+      "raw_sha256": "c83d6464d19e4c6c3c562d80f34d537d371c82b318c1bcc8613160be5ca702f9",
+      "build_sha256": "c83d6464d19e4c6c3c562d80f34d537d371c82b318c1bcc8613160be5ca702f9"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.S2ConcreteDistribution": {
+      "raw_sha256": "5efc3565d1c3ac87d26ab20f18d4a79c168c2df4aabb3cec5010ba80b3108bda",
+      "build_sha256": "5efc3565d1c3ac87d26ab20f18d4a79c168c2df4aabb3cec5010ba80b3108bda"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.S2Distribution": {
+      "raw_sha256": "84d95e1a450b7a89e6e0bb68ad4c857118019bffda481a3b54818c6a9f0f3658",
+      "build_sha256": "84d95e1a450b7a89e6e0bb68ad4c857118019bffda481a3b54818c6a9f0f3658"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.S2FiberBounds": {
+      "raw_sha256": "73e1037b4a8f9b40364dbb77947f6eecfb8fbf523fd65a705315d4edfbb5b414",
+      "build_sha256": "73e1037b4a8f9b40364dbb77947f6eecfb8fbf523fd65a705315d4edfbb5b414"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.S2Moduli": {
+      "raw_sha256": "ab60afcba883e7c84714de8f462d7b9db9d577514ff80d43204a1f624a58393d",
+      "build_sha256": "ab60afcba883e7c84714de8f462d7b9db9d577514ff80d43204a1f624a58393d"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.S2ModulusSquarefree": {
+      "raw_sha256": "eddeab09b176f2250ce9632df067829a2a8321b8cc563f183a6f0423054506b6",
+      "build_sha256": "eddeab09b176f2250ce9632df067829a2a8321b8cc563f183a6f0423054506b6"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.S2Multiplicity": {
+      "raw_sha256": "b22cb84658ba70ac9bb0c254113e38fa20edb6922d8d3b7cc208170415b18dec",
+      "build_sha256": "b22cb84658ba70ac9bb0c254113e38fa20edb6922d8d3b7cc208170415b18dec"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.S2OrderedFactorFiber": {
+      "raw_sha256": "ad5219225342dfe5ad1041c6342e001cdf402699513c5e80814038103364faa4",
+      "build_sha256": "ad5219225342dfe5ad1041c6342e001cdf402699513c5e80814038103364faa4"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.S2Pair": {
+      "raw_sha256": "a56da15f51679e0feffa520c40dc907bcb2a9642f8cd74ee51c75b2f59a78ca4",
+      "build_sha256": "beab5ab6f5af1f98a984c78a703d5968ee31147c88d0980aab95e8507bcb0dde"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.S2PrimeSupport": {
+      "raw_sha256": "c70160a11462d9b1410b93179d7e74f3e67d143a5d5aa8ac5483675704ced2b3",
+      "build_sha256": "c70160a11462d9b1410b93179d7e74f3e67d143a5d5aa8ac5483675704ced2b3"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.S2ReducedResidue": {
+      "raw_sha256": "36ae0509b21c74b3b4889d50771da4ee525b1a6c0e736e97a516dad0fd0bdccc",
+      "build_sha256": "36ae0509b21c74b3b4889d50771da4ee525b1a6c0e736e97a516dad0fd0bdccc"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.S2Restricted": {
+      "raw_sha256": "bd5f9010ca995bf16debd305985e93f6d5dc7b015e893dd107942a79ca7df4e1",
+      "build_sha256": "bd5f9010ca995bf16debd305985e93f6d5dc7b015e893dd107942a79ca7df4e1"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.S2RestrictedMainReindex": {
+      "raw_sha256": "a7ec6d7714c64d0c38f5a7716a52f35e66a1311f8bff10556ec3c0d5faae8172",
+      "build_sha256": "a7ec6d7714c64d0c38f5a7716a52f35e66a1311f8bff10556ec3c0d5faae8172"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.S2ShiftedAggregation": {
+      "raw_sha256": "523fd867b5d66a99b0a24e6dbf087c0bd08f3d2c2de2fa680575482d206c626e",
+      "build_sha256": "523fd867b5d66a99b0a24e6dbf087c0bd08f3d2c2de2fa680575482d206c626e"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.S2TauDistribution": {
+      "raw_sha256": "51d1ae9222f89ad05d954d5069245ee82e38c7f224bc6b113a6a51d5993376a4",
+      "build_sha256": "51d1ae9222f89ad05d954d5069245ee82e38c7f224bc6b113a6a51d5993376a4"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.S2TauFiber": {
+      "raw_sha256": "d56dff7caddf4b4abf268c052e59d397c867bad2c2a9d837032f8b341855e523",
+      "build_sha256": "8aea443e4e94081e4cdeecb1fdbc4630c5fcf6ca8a025c5f4ca710482e642a5f"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.S2TauMean": {
+      "raw_sha256": "3d246d76348d4808cebcfe7914e50ab45f357ab25c1b725674d8e3c62d634580",
+      "build_sha256": "3d246d76348d4808cebcfe7914e50ab45f357ab25c1b725674d8e3c62d634580"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.S2TauShiftedAggregation": {
+      "raw_sha256": "338e50cc4fd17a1a789a789b210fa7fbc97035fff65a57322588c376cbfa233d",
+      "build_sha256": "338e50cc4fd17a1a789a789b210fa7fbc97035fff65a57322588c376cbfa233d"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.S2TrivialDiscrepancy": {
+      "raw_sha256": "19e798cdcc9f7e73064c99b60ad382cb7a5c197afa52cef549649533a43ab057",
+      "build_sha256": "19e798cdcc9f7e73064c99b60ad382cb7a5c197afa52cef549649533a43ab057"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.S2UniformWitness": {
+      "raw_sha256": "b2f0d6bd2d5c305fcbfabdbe6e594b3f09bc1896dde9c32f3a25c9c7c13719b7",
+      "build_sha256": "b2f0d6bd2d5c305fcbfabdbe6e594b3f09bc1896dde9c32f3a25c9c7c13719b7"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.S2WeightedDistribution": {
+      "raw_sha256": "01aeb3f3406ef882eb7ea7b56e25a707861db89befb06510861608e76246e977",
+      "build_sha256": "01aeb3f3406ef882eb7ea7b56e25a707861db89befb06510861608e76246e977"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.SieveSums": {
+      "raw_sha256": "cb4d0df9c98aa9f0afad7f36f6bb2946502a1060333b957a2fdf026ed17ac465",
+      "build_sha256": "cb4d0df9c98aa9f0afad7f36f6bb2946502a1060333b957a2fdf026ed17ac465"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.SquareWeights": {
+      "raw_sha256": "a023aacb00a162666762f7c24686ac0febfc180761626e00884aa2c2521d3f0f",
+      "build_sha256": "a023aacb00a162666762f7c24686ac0febfc180761626e00884aa2c2521d3f0f"
+    },
+    "BoundedGaps.Maynard.ImprovedGPY.TupleSupport": {
+      "raw_sha256": "8e2bc465b243ec30da2f1afb325d548244362118d101f729f49e287892e5c057",
+      "build_sha256": "8e2bc465b243ec30da2f1afb325d548244362118d101f729f49e287892e5c057"
+    },
+    "BoundedGaps.Maynard.IntervalDistribution": {
+      "raw_sha256": "a68abc4697abd50d168de86d0a973bcf1b42a3fce62c5be0e211954ea85315c3",
+      "build_sha256": "a68abc4697abd50d168de86d0a973bcf1b42a3fce62c5be0e211954ea85315c3"
+    },
+    "BoundedGaps.Maynard.LevelSelection": {
+      "raw_sha256": "278e07a52dd326ade6634ff62a4cc95c6606783d124c2e3817162c839fd6bb92",
+      "build_sha256": "278e07a52dd326ade6634ff62a4cc95c6606783d124c2e3817162c839fd6bb92"
+    },
+    "BoundedGaps.Maynard.LogarithmicAbelMain": {
+      "raw_sha256": "b678a4a794f133976ece19d588cdab25fc41294285ddaf3970e8f627a1935cfe",
+      "build_sha256": "b678a4a794f133976ece19d588cdab25fc41294285ddaf3970e8f627a1935cfe"
+    },
+    "BoundedGaps.Maynard.MaynardArithmeticBounds": {
+      "raw_sha256": "6d00f6b9c88674e129f04a77721d0218c1d2b101c05ca780ce033bcea2caaf7c",
+      "build_sha256": "6d00f6b9c88674e129f04a77721d0218c1d2b101c05ca780ce033bcea2caaf7c"
+    },
+    "BoundedGaps.Maynard.MaynardCoprimeHarmonic": {
+      "raw_sha256": "12600988ccd2984e520351448219de6465c0c86965af9b1804284013913072b4",
+      "build_sha256": "12600988ccd2984e520351448219de6465c0c86965af9b1804284013913072b4"
+    },
+    "BoundedGaps.Maynard.MaynardFixedDivisorRoughTail": {
+      "raw_sha256": "7f66e8028ab22ca13c9fd36031e5d18dd787fc126db0dbe146db9154b2266d2a",
+      "build_sha256": "7f66e8028ab22ca13c9fd36031e5d18dd787fc126db0dbe146db9154b2266d2a"
+    },
+    "BoundedGaps.Maynard.MaynardLambdaCoefficientMajorant": {
+      "raw_sha256": "77ca718ff630d2a186e18553ef54bd0afdd6321da83e19e22f7a9c81c4321a9c",
+      "build_sha256": "77ca718ff630d2a186e18553ef54bd0afdd6321da83e19e22f7a9c81c4321a9c"
+    },
+    "BoundedGaps.Maynard.MaynardLambdaDivisorEncoding": {
+      "raw_sha256": "85451a98563b64d659c11026c4269216e1cab7634763d87b0403790617059a26",
+      "build_sha256": "85451a98563b64d659c11026c4269216e1cab7634763d87b0403790617059a26"
+    },
+    "BoundedGaps.Maynard.MaynardLambdaDivisorIdentity": {
+      "raw_sha256": "b7638f871c6da1aea97fe1b39415e7a23953ac1088da33d374395b94b982b0cf",
+      "build_sha256": "b7638f871c6da1aea97fe1b39415e7a23953ac1088da33d374395b94b982b0cf"
+    },
+    "BoundedGaps.Maynard.MaynardLambdaMajorant": {
+      "raw_sha256": "c2e9b1d5a82024adcc8b650a14eda53a0d1b7a95ad1529fec88a69ddc9a6b621",
+      "build_sha256": "c2e9b1d5a82024adcc8b650a14eda53a0d1b7a95ad1529fec88a69ddc9a6b621"
+    },
+    "BoundedGaps.Maynard.MaynardLambdaQuotientFibers": {
+      "raw_sha256": "208e8c0dd820a0849deabbd7e9ad643590fad7199a4ee770a4406fdac634399b",
+      "build_sha256": "208e8c0dd820a0849deabbd7e9ad643590fad7199a4ee770a4406fdac634399b"
+    },
+    "BoundedGaps.Maynard.MaynardLambdaQuotients": {
+      "raw_sha256": "d45bc3c49d47592769e6d31b54cff2bb784c63db36e92c32a28aabcd35a504b4",
+      "build_sha256": "d45bc3c49d47592769e6d31b54cff2bb784c63db36e92c32a28aabcd35a504b4"
+    },
+    "BoundedGaps.Maynard.MaynardLambdaSharpBound": {
+      "raw_sha256": "f80d733aa853bef769754e2c974af5f7923e4591ec60ca8c920137b811c67895",
+      "build_sha256": "4a91f0ae23392e65445652c7713fbc1fa2313cc892c8f38017822c40b2db65eb"
+    },
+    "BoundedGaps.Maynard.MaynardLambdaTotientRegrouping": {
+      "raw_sha256": "8728b8250a869c9e460f42211add5f46d9800aa2b3550ab6fb4151713dded158",
+      "build_sha256": "8728b8250a869c9e460f42211add5f46d9800aa2b3550ab6fb4151713dded158"
+    },
+    "BoundedGaps.Maynard.MaynardLogSimplex": {
+      "raw_sha256": "1198c7107857da5a8dc74d747f0c308bbbafd4bb09af5606bcb33b01e1d93214",
+      "build_sha256": "1198c7107857da5a8dc74d747f0c308bbbafd4bb09af5606bcb33b01e1d93214"
+    },
+    "BoundedGaps.Maynard.MaynardPreSievedTotientMean": {
+      "raw_sha256": "1daa6a9388c0febcb006d2f09a1bc614ae9daf34cb80d5c0b148bc6515316534",
+      "build_sha256": "1daa6a9388c0febcb006d2f09a1bc614ae9daf34cb80d5c0b148bc6515316534"
+    },
+    "BoundedGaps.Maynard.MaynardPrimeDivisorMean": {
+      "raw_sha256": "38af6e640e022b6852f2b1e3785ca6733cd6146516f97c21afa2dcc2af6f15b4",
+      "build_sha256": "38af6e640e022b6852f2b1e3785ca6733cd6146516f97c21afa2dcc2af6f15b4"
+    },
+    "BoundedGaps.Maynard.MaynardReciprocalSquareTail": {
+      "raw_sha256": "5d7705df5e0a9176d26b6c7f258254e8a1246f5d5d6022088f08a87d7ffedb0d",
+      "build_sha256": "5d7705df5e0a9176d26b6c7f258254e8a1246f5d5d6022088f08a87d7ffedb0d"
+    },
+    "BoundedGaps.Maynard.MaynardS1CrossBoxes": {
+      "raw_sha256": "ea181e1910fe90cbdf4fbf56125b57b94c3c55dee71374455f17b8e73ec9c483",
+      "build_sha256": "ea181e1910fe90cbdf4fbf56125b57b94c3c55dee71374455f17b8e73ec9c483"
+    },
+    "BoundedGaps.Maynard.MaynardS1CrossCorrection": {
+      "raw_sha256": "808f0fa953d8382a541cc2db3d884d5e7c0e393fe4e6c09ce418afee991a3a8d",
+      "build_sha256": "808f0fa953d8382a541cc2db3d884d5e7c0e393fe4e6c09ce418afee991a3a8d"
+    },
+    "BoundedGaps.Maynard.MaynardS1CrossCorrectionBound": {
+      "raw_sha256": "20197ff30546e55462df33591b0374aadef398925d1c89763bc7bbc50da35a23",
+      "build_sha256": "20197ff30546e55462df33591b0374aadef398925d1c89763bc7bbc50da35a23"
+    },
+    "BoundedGaps.Maynard.MaynardS1CrossLowerTuples": {
+      "raw_sha256": "6c33c943fe17c59883d49ff06ac3c18dd77792d1ef4d164c66ffd1028e20cc95",
+      "build_sha256": "6c33c943fe17c59883d49ff06ac3c18dd77792d1ef4d164c66ffd1028e20cc95"
+    },
+    "BoundedGaps.Maynard.MaynardS1CrossPrime": {
+      "raw_sha256": "6b56d8543da1d7f7606d52ac0fff6f821393417ef3f0b629cbdffd16183078b0",
+      "build_sha256": "6b56d8543da1d7f7606d52ac0fff6f821393417ef3f0b629cbdffd16183078b0"
+    },
+    "BoundedGaps.Maynard.MaynardS1CrossTupleTail": {
+      "raw_sha256": "b3fb7fd6a1835f7c2467a39a0de1e6a74891af1b71230a36ea1d81e113ab9283",
+      "build_sha256": "b3fb7fd6a1835f7c2467a39a0de1e6a74891af1b71230a36ea1d81e113ab9283"
+    },
+    "BoundedGaps.Maynard.MaynardS1CrossYTransform": {
+      "raw_sha256": "af579f99e3a85752a22aec5be9dbb1025db05b25c5ec3c7e3481b9ea883dd35e",
+      "build_sha256": "af579f99e3a85752a22aec5be9dbb1025db05b25c5ec3c7e3481b9ea883dd35e"
+    },
+    "BoundedGaps.Maynard.MaynardS1GlobalCrossReindex": {
+      "raw_sha256": "2785c6f612b8168478980a5b3691c72c8cfef019315035e87edc3dab3f7f0702",
+      "build_sha256": "2785c6f612b8168478980a5b3691c72c8cfef019315035e87edc3dab3f7f0702"
+    },
+    "BoundedGaps.Maynard.MaynardS1NontrivialMobius": {
+      "raw_sha256": "25776bd8c01302d0cff8005d1c70347e605aa6523bcc70fd73f78e836ee6587c",
+      "build_sha256": "25776bd8c01302d0cff8005d1c70347e605aa6523bcc70fd73f78e836ee6587c"
+    },
+    "BoundedGaps.Maynard.MaynardS1StarredCross": {
+      "raw_sha256": "f4f24443fdbadf840c9ccb0126baf7c82361986170818e388e6f677a59208150",
+      "build_sha256": "f4f24443fdbadf840c9ccb0126baf7c82361986170818e388e6f677a59208150"
+    },
+    "BoundedGaps.Maynard.MaynardS1StarredFactorization": {
+      "raw_sha256": "0c362ac227387fe18b2ebe7be4dfb4fd49206bff57118f1af9c91183da2ad258",
+      "build_sha256": "0c362ac227387fe18b2ebe7be4dfb4fd49206bff57118f1af9c91183da2ad258"
+    },
+    "BoundedGaps.Maynard.MaynardS1StarredRoughSupport": {
+      "raw_sha256": "d05ef957086243d8fbed62c5539d6325df0e86ec78741e5f79c362e9c956579d",
+      "build_sha256": "d05ef957086243d8fbed62c5539d6325df0e86ec78741e5f79c362e9c956579d"
+    },
+    "BoundedGaps.Maynard.MaynardS1StarredSummandBound": {
+      "raw_sha256": "343a6e63736af34144b59444f95a13f75f662e817c85be9200f1a494a61ee037",
+      "build_sha256": "343a6e63736af34144b59444f95a13f75f662e817c85be9200f1a494a61ee037"
+    },
+    "BoundedGaps.Maynard.MaynardS1StarredYSum": {
+      "raw_sha256": "cd9c8223fad8e5a6120f83e592d6b0b08c729f756424e261887c371aed7829d7",
+      "build_sha256": "cd9c8223fad8e5a6120f83e592d6b0b08c729f756424e261887c371aed7829d7"
+    },
+    "BoundedGaps.Maynard.MaynardS1UnrestrictedReindex": {
+      "raw_sha256": "3eedef87348092260bf63fb484243e9ae4dd0c176f704d9bd59a5025d550a9cf",
+      "build_sha256": "3eedef87348092260bf63fb484243e9ae4dd0c176f704d9bd59a5025d550a9cf"
+    },
+    "BoundedGaps.Maynard.MaynardS1YDiagonal": {
+      "raw_sha256": "38445c9d5d245cf154518139c3f886a838ba3ac66b8cecdd7d47e5c280e4e09a",
+      "build_sha256": "38445c9d5d245cf154518139c3f886a838ba3ac66b8cecdd7d47e5c280e4e09a"
+    },
+    "BoundedGaps.Maynard.MaynardS2CoordinateFiberAbel": {
+      "raw_sha256": "8943c5131567f7f455e7be02e44c84c16f2bb1dc1ea3d9a09c34336860c65056",
+      "build_sha256": "8943c5131567f7f455e7be02e44c84c16f2bb1dc1ea3d9a09c34336860c65056"
+    },
+    "BoundedGaps.Maynard.MaynardS2CoordinateFiberHarmonicBridge": {
+      "raw_sha256": "36debbfd36d902b079cac8b5bc71c256b5e1611692037c64f5eebe94cbc97c75",
+      "build_sha256": "36debbfd36d902b079cac8b5bc71c256b5e1611692037c64f5eebe94cbc97c75"
+    },
+    "BoundedGaps.Maynard.MaynardS2CoordinateFiberIntegralSquare": {
+      "raw_sha256": "ec0fe73f8186ae1b9ed85813e09dfae9486a8ee51ed7ffe4cfdf606a78ecc679",
+      "build_sha256": "ec0fe73f8186ae1b9ed85813e09dfae9486a8ee51ed7ffe4cfdf606a78ecc679"
+    },
+    "BoundedGaps.Maynard.MaynardS2CoordinateFiberLargeEndpoint": {
+      "raw_sha256": "3e310937415e823b76ab0b4a53e1c4918afd4f897eebecd1d11cf2defd3d6bd7",
+      "build_sha256": "3e310937415e823b76ab0b4a53e1c4918afd4f897eebecd1d11cf2defd3d6bd7"
+    },
+    "BoundedGaps.Maynard.MaynardS2CoordinateFiberLocalSeries": {
+      "raw_sha256": "604b9159ab9da1e738271ef391788d9b8573c66edbf0b470130df70811ab40c6",
+      "build_sha256": "604b9159ab9da1e738271ef391788d9b8573c66edbf0b470130df70811ab40c6"
+    },
+    "BoundedGaps.Maynard.MaynardS2CoordinateFiberOuterWeight": {
+      "raw_sha256": "a5c9628e2730f7021d721031f94744df69472953bb602283fd1966d3c0e68e30",
+      "build_sha256": "a5c9628e2730f7021d721031f94744df69472953bb602283fd1966d3c0e68e30"
+    },
+    "BoundedGaps.Maynard.MaynardS2CoordinateFiberPolynomial": {
+      "raw_sha256": "9e5602ceb3f06325f16332645a03f2ea169023f86c4c23ef78c144cdf6284931",
+      "build_sha256": "9e5602ceb3f06325f16332645a03f2ea169023f86c4c23ef78c144cdf6284931"
+    },
+    "BoundedGaps.Maynard.MaynardS2CoordinateFiberScalarization": {
+      "raw_sha256": "ae43d2129c067c6474a7e0982b1cda162c1b5f14d1024ec11ca97da2f51eb6b6",
+      "build_sha256": "ae43d2129c067c6474a7e0982b1cda162c1b5f14d1024ec11ca97da2f51eb6b6"
+    },
+    "BoundedGaps.Maynard.MaynardS2CoordinateFiberUniformAbel": {
+      "raw_sha256": "77f9511503b4cfce1b00c51ca0ebcac86d96d3fc0e2c3e2a891ffaec17cdb7ed",
+      "build_sha256": "77f9511503b4cfce1b00c51ca0ebcac86d96d3fc0e2c3e2a891ffaec17cdb7ed"
+    },
+    "BoundedGaps.Maynard.MaynardS2CoordinateFiberUniformCumulative": {
+      "raw_sha256": "16363a9829af1d3fbaf76d857874df9e627d671d3ac42790b8879c3938f0a252",
+      "build_sha256": "16363a9829af1d3fbaf76d857874df9e627d671d3ac42790b8879c3938f0a252"
+    },
+    "BoundedGaps.Maynard.MaynardS2CoordinateFiberWirsing": {
+      "raw_sha256": "6df447e9a0a17bc924d28bb7fe513aca08c798ff833c044030a29010fd045dbb",
+      "build_sha256": "6df447e9a0a17bc924d28bb7fe513aca08c798ff833c044030a29010fd045dbb"
+    },
+    "BoundedGaps.Maynard.MaynardS2CoordinateFiberWirsingLogarithmic": {
+      "raw_sha256": "1dd1df70cbe4b548c46b9466983ae5af4852f93461a460c6ca1a6286c8ec6eb7",
+      "build_sha256": "1dd1df70cbe4b548c46b9466983ae5af4852f93461a460c6ca1a6286c8ec6eb7"
+    },
+    "BoundedGaps.Maynard.MaynardS2CoordinateOneGoodFiberSum": {
+      "raw_sha256": "4b02c8846ddcf3866a0fc3be7b634c62c295484a31c52e77cba5bf492640cd95",
+      "build_sha256": "4b02c8846ddcf3866a0fc3be7b634c62c295484a31c52e77cba5bf492640cd95"
+    },
+    "BoundedGaps.Maynard.MaynardS2CrossReciprocalGSquareTail": {
+      "raw_sha256": "e7c096cff433db5d3fb72fb17a376c234684b18b14042ce850a8645f384a3250",
+      "build_sha256": "e7c096cff433db5d3fb72fb17a376c234684b18b14042ce850a8645f384a3250"
+    },
+    "BoundedGaps.Maynard.MaynardS2CrossTupleTail": {
+      "raw_sha256": "948ddf714d6d4012dd2b12943b8eb55687e84445feee1335a5a55bca0fa0df02",
+      "build_sha256": "948ddf714d6d4012dd2b12943b8eb55687e84445feee1335a5a55bca0fa0df02"
+    },
+    "BoundedGaps.Maynard.MaynardS2GDivisorExpansion": {
+      "raw_sha256": "b1f76c046a7d83f33b94bc2439424809bf2a861659acff49f89c75ece82e184f",
+      "build_sha256": "b1f76c046a7d83f33b94bc2439424809bf2a861659acff49f89c75ece82e184f"
+    },
+    "BoundedGaps.Maynard.MaynardS2GPositivity": {
+      "raw_sha256": "3b5884b088f6dfdb1c3b34dc2a2dff43e9e843aa512259c89f29d51d29ad06d7",
+      "build_sha256": "3b5884b088f6dfdb1c3b34dc2a2dff43e9e843aa512259c89f29d51d29ad06d7"
+    },
+    "BoundedGaps.Maynard.MaynardS2MainFaceNormalization": {
+      "raw_sha256": "39264a9b9c326a9228aa76bc388401f4863277f66cf17fab5185bd67b1ea5bfd",
+      "build_sha256": "39264a9b9c326a9228aa76bc388401f4863277f66cf17fab5185bd67b1ea5bfd"
+    },
+    "BoundedGaps.Maynard.MaynardS2MainFactorDeviation": {
+      "raw_sha256": "b610b18b67686fc8e1197b75f3db34ec6a7dd9557d440532b1d060df08562da1",
+      "build_sha256": "b610b18b67686fc8e1197b75f3db34ec6a7dd9557d440532b1d060df08562da1"
+    },
+    "BoundedGaps.Maynard.MaynardS2OffFaceBoxFactorization": {
+      "raw_sha256": "1b8a76d39093a36f2f32ed696dd781af1447f8adff4ae682fe2aa728f73c7b08",
+      "build_sha256": "1b8a76d39093a36f2f32ed696dd781af1447f8adff4ae682fe2aa728f73c7b08"
+    },
+    "BoundedGaps.Maynard.MaynardS2OffFaceBoxMajorant": {
+      "raw_sha256": "47a5c7e1086c76be7d2d59b8ddbb96c1914b550e683642ba305259b6e5b9db09",
+      "build_sha256": "47a5c7e1086c76be7d2d59b8ddbb96c1914b550e683642ba305259b6e5b9db09"
+    },
+    "BoundedGaps.Maynard.MaynardS2OffFaceExplicitBound": {
+      "raw_sha256": "c75b4fddca89dad3b8aa180e989b27ca6270443206840c90bcb363def49a422a",
+      "build_sha256": "c75b4fddca89dad3b8aa180e989b27ca6270443206840c90bcb363def49a422a"
+    },
+    "BoundedGaps.Maynard.MaynardS2OuterCoefficientBounds": {
+      "raw_sha256": "42522c83dc83ba0c428af672f0559615b7c2869ff2518e1abf44b6073b553c43",
+      "build_sha256": "42522c83dc83ba0c428af672f0559615b7c2869ff2518e1abf44b6073b553c43"
+    },
+    "BoundedGaps.Maynard.MaynardS2OuterCorrection": {
+      "raw_sha256": "d70d9d8855d93a6eaa2efb8e616738b896978a14bc0335d0af9889439caf3123",
+      "build_sha256": "d70d9d8855d93a6eaa2efb8e616738b896978a14bc0335d0af9889439caf3123"
+    },
+    "BoundedGaps.Maynard.MaynardS2OuterCorrectionConvolution": {
+      "raw_sha256": "c59b5349f8d9f69de11340ef7be9b5c7293d9cebf0417318b4c019af0a71c053",
+      "build_sha256": "c59b5349f8d9f69de11340ef7be9b5c7293d9cebf0417318b4c019af0a71c053"
+    },
+    "BoundedGaps.Maynard.MaynardS2OuterCorrectionEndpoint": {
+      "raw_sha256": "b04d15b5726a2f65613348e7b7516b8baff651e146cc1373d0637440a61d551d",
+      "build_sha256": "b04d15b5726a2f65613348e7b7516b8baff651e146cc1373d0637440a61d551d"
+    },
+    "BoundedGaps.Maynard.MaynardS2OuterCorrectionLogMoment": {
+      "raw_sha256": "10b28a37c7bcc50626b8e0dd6c3c2ef42856bdf7b27bd9ab86c6896229af04b3",
+      "build_sha256": "10b28a37c7bcc50626b8e0dd6c3c2ef42856bdf7b27bd9ab86c6896229af04b3"
+    },
+    "BoundedGaps.Maynard.MaynardS2OuterCorrectionMean": {
+      "raw_sha256": "f2f47e6ee9ae66839043b7a7cf61eef10c91aa53f9fe7d04ba5c49e2fb53a5a9",
+      "build_sha256": "b96257f551e068d5e78ab9057b9a4c927cf72f37f446c6c08d51ac19b20802e4"
+    },
+    "BoundedGaps.Maynard.MaynardS2OuterCorrectionPrimePowers": {
+      "raw_sha256": "15f6a967fcad7e58d561b8fb30d9dcdf3809ccdf3d80bd01004d2d8c4daba2fa",
+      "build_sha256": "15f6a967fcad7e58d561b8fb30d9dcdf3809ccdf3d80bd01004d2d8c4daba2fa"
+    },
+    "BoundedGaps.Maynard.MaynardS2OuterCorrectionSum": {
+      "raw_sha256": "db3b8ba759dc881dc90676c5071fbc2124427a09c4ec3e78409dac75f3129e90",
+      "build_sha256": "db3b8ba759dc881dc90676c5071fbc2124427a09c4ec3e78409dac75f3129e90"
+    },
+    "BoundedGaps.Maynard.MaynardS2OuterCumulative": {
+      "raw_sha256": "0ac8ddc2e697e0edaf76291c5aa7594f7de42e94a6ceeea51f2445fb08d33fce",
+      "build_sha256": "0ac8ddc2e697e0edaf76291c5aa7594f7de42e94a6ceeea51f2445fb08d33fce"
+    },
+    "BoundedGaps.Maynard.MaynardS2OuterFaceBox": {
+      "raw_sha256": "b9a9e2862baaa81c20489329ebdfb45df86316e5e3cd4e6eb9391419ae74e2e9",
+      "build_sha256": "b9a9e2862baaa81c20489329ebdfb45df86316e5e3cd4e6eb9391419ae74e2e9"
+    },
+    "BoundedGaps.Maynard.MaynardS2OuterGamma": {
+      "raw_sha256": "0753d83eab03d5c3b406b4beb16dc28e8577e76da788f9aaa2b32a613f0fb3f3",
+      "build_sha256": "0753d83eab03d5c3b406b4beb16dc28e8577e76da788f9aaa2b32a613f0fb3f3"
+    },
+    "BoundedGaps.Maynard.MaynardS2OuterInfiniteSingularTail": {
+      "raw_sha256": "b5b64a2b94bb0aa081cb20cc99806c8b2f3be692383a7beac43d5f4c0dcadbe9",
+      "build_sha256": "b5b64a2b94bb0aa081cb20cc99806c8b2f3be692383a7beac43d5f4c0dcadbe9"
+    },
+    "BoundedGaps.Maynard.MaynardS2OuterMainTerm": {
+      "raw_sha256": "6f750151e4fce5639016cbe9126c58d8f248d8aeb9fe500cecd7eb12275dc2c5",
+      "build_sha256": "6f750151e4fce5639016cbe9126c58d8f248d8aeb9fe500cecd7eb12275dc2c5"
+    },
+    "BoundedGaps.Maynard.MaynardS2OuterMultiplicativeFunction": {
+      "raw_sha256": "58b1805b56895cf3753817345ec89d312ba51fe7f95d21e624c7dc0297d6c48c",
+      "build_sha256": "58b1805b56895cf3753817345ec89d312ba51fe7f95d21e624c7dc0297d6c48c"
+    },
+    "BoundedGaps.Maynard.MaynardS2OuterPrimeSquareTail": {
+      "raw_sha256": "f8a4a9df95fd505bff44d6e3c4f73aa4cb3b30b8ac1b4c4b8ff56fa7d032ec74",
+      "build_sha256": "f8a4a9df95fd505bff44d6e3c4f73aa4cb3b30b8ac1b4c4b8ff56fa7d032ec74"
+    },
+    "BoundedGaps.Maynard.MaynardS2OuterSingularApproximation": {
+      "raw_sha256": "716ea3377080e30e74897e9441d7d9a025ca21fcba2fe529a92605475cc0a378",
+      "build_sha256": "716ea3377080e30e74897e9441d7d9a025ca21fcba2fe529a92605475cc0a378"
+    },
+    "BoundedGaps.Maynard.MaynardS2OuterSingularFactorization": {
+      "raw_sha256": "ee15bb69172b431d9e7c9820e0ca977c5fcbda18d4abe4e410a98ca83cef766d",
+      "build_sha256": "ee15bb69172b431d9e7c9820e0ca977c5fcbda18d4abe4e410a98ca83cef766d"
+    },
+    "BoundedGaps.Maynard.MaynardS2OuterSingularSeries": {
+      "raw_sha256": "3016bea78c5ba3700cc32b974f39f2da4c72cf32973eed924ab559236e44d13e",
+      "build_sha256": "3016bea78c5ba3700cc32b974f39f2da4c72cf32973eed924ab559236e44d13e"
+    },
+    "BoundedGaps.Maynard.MaynardS2OuterSingularTail": {
+      "raw_sha256": "1e8004b973695720723215628082047ff1af9356ef44fa513e76aea370c8b5f7",
+      "build_sha256": "1e8004b973695720723215628082047ff1af9356ef44fa513e76aea370c8b5f7"
+    },
+    "BoundedGaps.Maynard.MaynardS2OuterSquarefreeFunction": {
+      "raw_sha256": "1f515e90f0d70eac540b8d7515c1da177612aebc139b272a2ca006731635d353",
+      "build_sha256": "1f515e90f0d70eac540b8d7515c1da177612aebc139b272a2ca006731635d353"
+    },
+    "BoundedGaps.Maynard.MaynardS2OuterTupleBoxFactorization": {
+      "raw_sha256": "345642f38205683305f771f3a6f37d49db0e0d011112d10b56073da5b8cae834",
+      "build_sha256": "345642f38205683305f771f3a6f37d49db0e0d011112d10b56073da5b8cae834"
+    },
+    "BoundedGaps.Maynard.MaynardS2OuterTupleFactorization": {
+      "raw_sha256": "174643da4581750b900deb4809c1f2295b39ce2e597b57577083e96a6af07d05",
+      "build_sha256": "174643da4581750b900deb4809c1f2295b39ce2e597b57577083e96a6af07d05"
+    },
+    "BoundedGaps.Maynard.MaynardS2OuterWeightFactorization": {
+      "raw_sha256": "10622ca376c5fc1104751db26113a74d284c43d8cef3db41839b74eea4522995",
+      "build_sha256": "10622ca376c5fc1104751db26113a74d284c43d8cef3db41839b74eea4522995"
+    },
+    "BoundedGaps.Maynard.MaynardS2ReciprocalGCorrection": {
+      "raw_sha256": "7dcb27260b040221ab1407c20ff1cb29d7221312a718f84f4c517cb03f57baa6",
+      "build_sha256": "7dcb27260b040221ab1407c20ff1cb29d7221312a718f84f4c517cb03f57baa6"
+    },
+    "BoundedGaps.Maynard.MaynardS2ReciprocalGCorrectionConvolution": {
+      "raw_sha256": "32506acd6c112891f0e65af1bdd25effe580a22e231855dc9b6b8b677d22ec15",
+      "build_sha256": "32506acd6c112891f0e65af1bdd25effe580a22e231855dc9b6b8b677d22ec15"
+    },
+    "BoundedGaps.Maynard.MaynardS2ReciprocalGCorrectionEndpoint": {
+      "raw_sha256": "4f218489211afb271b49f1d933e5693d4f06f6f136022cc647c4722c000ce781",
+      "build_sha256": "4f218489211afb271b49f1d933e5693d4f06f6f136022cc647c4722c000ce781"
+    },
+    "BoundedGaps.Maynard.MaynardS2ReciprocalGCorrectionLogMoment": {
+      "raw_sha256": "a747f63a3cd0fd22010d76e760fac4805a67303ed3d925709a81f10cd93c12d1",
+      "build_sha256": "a747f63a3cd0fd22010d76e760fac4805a67303ed3d925709a81f10cd93c12d1"
+    },
+    "BoundedGaps.Maynard.MaynardS2ReciprocalGCorrectionMean": {
+      "raw_sha256": "a2413a058adc025263ae6f0a318b3dda3546e31ba406ea8baca4219ad9260101",
+      "build_sha256": "5aec34e9ee13dd110d93fdb85e42cf79947cc18f59d31b3a0acecd494bb27eca"
+    },
+    "BoundedGaps.Maynard.MaynardS2ReciprocalGCorrectionPrimePowers": {
+      "raw_sha256": "e11783e2125a5a7e4c186a271c6558485d98539b8d303fdc886f6a286dfa4cbf",
+      "build_sha256": "e11783e2125a5a7e4c186a271c6558485d98539b8d303fdc886f6a286dfa4cbf"
+    },
+    "BoundedGaps.Maynard.MaynardS2ReciprocalGCorrectionSum": {
+      "raw_sha256": "99d385e6f5056486da3c10dee739762e5580c72df7681a9facd6a209731a6769",
+      "build_sha256": "99d385e6f5056486da3c10dee739762e5580c72df7681a9facd6a209731a6769"
+    },
+    "BoundedGaps.Maynard.MaynardS2ReciprocalGSingularTail": {
+      "raw_sha256": "6faf551ec644cafba6119c7acf39ed655410563a345354086d421817d6be462b",
+      "build_sha256": "6faf551ec644cafba6119c7acf39ed655410563a345354086d421817d6be462b"
+    },
+    "BoundedGaps.Maynard.MaynardS2ReciprocalGSquarefreeFunction": {
+      "raw_sha256": "3e350007e740ab5e67eb9199a638302707f2e550a199444ea8bf2d1992ec5050",
+      "build_sha256": "3e350007e740ab5e67eb9199a638302707f2e550a199444ea8bf2d1992ec5050"
+    },
+    "BoundedGaps.Maynard.MaynardS2RestrictedCrossCoefficientY": {
+      "raw_sha256": "975951e08c8a825f46d7a4c078703c1fe053c87e1b2861daecfef040d676b610",
+      "build_sha256": "975951e08c8a825f46d7a4c078703c1fe053c87e1b2861daecfef040d676b610"
+    },
+    "BoundedGaps.Maynard.MaynardS2RestrictedCrossFactorization": {
+      "raw_sha256": "94dbdeed3336d3fd526fd159a54265dce25299a2069af94ca411ed2d73664bbb",
+      "build_sha256": "94dbdeed3336d3fd526fd159a54265dce25299a2069af94ca411ed2d73664bbb"
+    },
+    "BoundedGaps.Maynard.MaynardS2RestrictedCrossMobius": {
+      "raw_sha256": "d5203e112e3dc14d2d2158c8091e991487a3a8dda1c2426e0257e7d5e5bda22e",
+      "build_sha256": "d5203e112e3dc14d2d2158c8091e991487a3a8dda1c2426e0257e7d5e5bda22e"
+    },
+    "BoundedGaps.Maynard.MaynardS2RestrictedCrossStarredSupport": {
+      "raw_sha256": "4e42413d742d777b90d962614dc9e83903a9da275a69393bf6db4aa21fa4aa1c",
+      "build_sha256": "4e42413d742d777b90d962614dc9e83903a9da275a69393bf6db4aa21fa4aa1c"
+    },
+    "BoundedGaps.Maynard.MaynardS2RestrictedReindex": {
+      "raw_sha256": "ff2bb80c0fd94876f390de112692d2353df85343e57b12337da1b5198b6c37ce",
+      "build_sha256": "ff2bb80c0fd94876f390de112692d2353df85343e57b12337da1b5198b6c37ce"
+    },
+    "BoundedGaps.Maynard.MaynardS2RestrictedStarredCorrectionBound": {
+      "raw_sha256": "a3ecc8ae749f98a0ac0beebc9cf78a8591ce1ef7e973c7832589387d26c03f9f",
+      "build_sha256": "a3ecc8ae749f98a0ac0beebc9cf78a8591ce1ef7e973c7832589387d26c03f9f"
+    },
+    "BoundedGaps.Maynard.MaynardS2RestrictedStarredRoughSum": {
+      "raw_sha256": "2c602d4c2bc19ff7d6a0e5bf3987cd36e3667374a363c3ca2cc648b2ce0858d2",
+      "build_sha256": "2c602d4c2bc19ff7d6a0e5bf3987cd36e3667374a363c3ca2cc648b2ce0858d2"
+    },
+    "BoundedGaps.Maynard.MaynardS2RestrictedStarredSummandBound": {
+      "raw_sha256": "e9a9c8b56eb363fe70f72337dddd238e675ad34c43f3564503178dd2e716ce26",
+      "build_sha256": "e9a9c8b56eb363fe70f72337dddd238e675ad34c43f3564503178dd2e716ce26"
+    },
+    "BoundedGaps.Maynard.MaynardS2RestrictedYComparison": {
+      "raw_sha256": "efe9f14bae7d27b5bcde6b6a82ffd7d80cde768445382cbc597233b91dd1f103",
+      "build_sha256": "efe9f14bae7d27b5bcde6b6a82ffd7d80cde768445382cbc597233b91dd1f103"
+    },
+    "BoundedGaps.Maynard.MaynardS2RestrictedYDiagonal": {
+      "raw_sha256": "b782e4fd21e51dbfc6a79170de472c1a2010d7d2055edb7693caf9b25e9c96b8",
+      "build_sha256": "b782e4fd21e51dbfc6a79170de472c1a2010d7d2055edb7693caf9b25e9c96b8"
+    },
+    "BoundedGaps.Maynard.MaynardS2RestrictedYWeightedFace": {
+      "raw_sha256": "51884252a344ec1561d8a85d10b6f2774a3c1067247fa0ed97d4713ecb4ad6b5",
+      "build_sha256": "51884252a344ec1561d8a85d10b6f2774a3c1067247fa0ed97d4713ecb4ad6b5"
+    },
+    "BoundedGaps.Maynard.MaynardS2TotientFactorization": {
+      "raw_sha256": "ae74c8d2b5fee8d4ac5256fc6b21f9b350cf300720f6ca89e1f22a88227e0f78",
+      "build_sha256": "ae74c8d2b5fee8d4ac5256fc6b21f9b350cf300720f6ca89e1f22a88227e0f78"
+    },
+    "BoundedGaps.Maynard.MaynardS2WeightedDivisorInterval": {
+      "raw_sha256": "397fa160bda3a5854593b73547dcd1fa174aa62615c97a37db9f37beeef0e413",
+      "build_sha256": "2fea28e6184795431a4e945de294ab4a0344f429162e8381bfe4da4e155ae493"
+    },
+    "BoundedGaps.Maynard.MaynardS2WeightedMainFaceSplit": {
+      "raw_sha256": "93f4b3ac7d669ea23b068a6fe8842e2353139892e7b7b14005e92cb67058d14a",
+      "build_sha256": "93f4b3ac7d669ea23b068a6fe8842e2353139892e7b7b14005e92cb67058d14a"
+    },
+    "BoundedGaps.Maynard.MaynardS2YFaceSupport": {
+      "raw_sha256": "b2f4106f0bcc1a9656847f667d38e44d87779fc6a6264bb5a48a680f9a4fcde4",
+      "build_sha256": "b2f4106f0bcc1a9656847f667d38e44d87779fc6a6264bb5a48a680f9a4fcde4"
+    },
+    "BoundedGaps.Maynard.MaynardSquarefreeRoughTail": {
+      "raw_sha256": "b415e37d7cb475fc45f363280ae27f06ade663ec01d652ee48642c485626adc2",
+      "build_sha256": "b415e37d7cb475fc45f363280ae27f06ade663ec01d652ee48642c485626adc2"
+    },
+    "BoundedGaps.Maynard.MaynardSupportBounds": {
+      "raw_sha256": "e09854f7021976221a7e658e3ceb3968810f685955102915c26bddcfc23aeefc",
+      "build_sha256": "e09854f7021976221a7e658e3ceb3968810f685955102915c26bddcfc23aeefc"
+    },
+    "BoundedGaps.Maynard.MaynardWeights": {
+      "raw_sha256": "705f1f5ca4f8ae9d9c5fea49046634b4ce598bf1078b2fe7f5e95a41d0619fb7",
+      "build_sha256": "705f1f5ca4f8ae9d9c5fea49046634b4ce598bf1078b2fe7f5e95a41d0619fb7"
+    },
+    "BoundedGaps.Maynard.MaynardYDiagonalBound": {
+      "raw_sha256": "b732a0c83633d3a8a975566ce457354b37e91d587d376afadcea04d6e6a74d73",
+      "build_sha256": "b732a0c83633d3a8a975566ce457354b37e91d587d376afadcea04d6e6a74d73"
+    },
+    "BoundedGaps.Maynard.MaynardYDiagonalCollision": {
+      "raw_sha256": "bcbabe66cfaed40b28d127ba6410adbd1dfda551ebf5eaa6ffab92405493b0d4",
+      "build_sha256": "bcbabe66cfaed40b28d127ba6410adbd1dfda551ebf5eaa6ffab92405493b0d4"
+    },
+    "BoundedGaps.Maynard.MaynardYDiagonalCollisionBox": {
+      "raw_sha256": "188b95f5a30007aebf350b641887e87bdd225064e6088a7f8f858710fc511481",
+      "build_sha256": "188b95f5a30007aebf350b641887e87bdd225064e6088a7f8f858710fc511481"
+    },
+    "BoundedGaps.Maynard.MaynardYDiagonalCollisionMass": {
+      "raw_sha256": "260b6345224e419502fbfd9cd0397f254abbe6445db0075e693bf39d7b977038",
+      "build_sha256": "260b6345224e419502fbfd9cd0397f254abbe6445db0075e693bf39d7b977038"
+    },
+    "BoundedGaps.Maynard.MaynardYDiagonalCollisionUnion": {
+      "raw_sha256": "d3e9fc4bd0cd46b5d3565896301224a1a004b43ee155c52bacaa7c4c6cac397e",
+      "build_sha256": "d3e9fc4bd0cd46b5d3565896301224a1a004b43ee155c52bacaa7c4c6cac397e"
+    },
+    "BoundedGaps.Maynard.MaynardYDiagonalCollisionWeight": {
+      "raw_sha256": "8cb9ee588c581ae82360c1252c51acda0633bec3c1a05a3e24df6b7b71e765f5",
+      "build_sha256": "8cb9ee588c581ae82360c1252c51acda0633bec3c1a05a3e24df6b7b71e765f5"
+    },
+    "BoundedGaps.Maynard.MaynardYDiagonalExplicit": {
+      "raw_sha256": "2974fa4d795362689435b3b08f8acbeaa4b4ec3a78a4ba2303ffc9b078e1db7a",
+      "build_sha256": "2974fa4d795362689435b3b08f8acbeaa4b4ec3a78a4ba2303ffc9b078e1db7a"
+    },
+    "BoundedGaps.Maynard.MaynardYDiagonalPairExpansion": {
+      "raw_sha256": "911712a495c6de9d07cd2eb845c1a02aef4aa6a92c46914ec0ef04bbaa976c29",
+      "build_sha256": "911712a495c6de9d07cd2eb845c1a02aef4aa6a92c46914ec0ef04bbaa976c29"
+    },
+    "BoundedGaps.Maynard.MaynardYDivisorSum": {
+      "raw_sha256": "c4fa857782301d8c647797277126f4c17116519d8aff780f2fd715f020c48143",
+      "build_sha256": "c4fa857782301d8c647797277126f4c17116519d8aff780f2fd715f020c48143"
+    },
+    "BoundedGaps.Maynard.MaynardYForwardTransform": {
+      "raw_sha256": "9ba96d38abfe7ad8c41ea52fe62956f82fb67c4009539ef85465931dc27f2930",
+      "build_sha256": "9ba96d38abfe7ad8c41ea52fe62956f82fb67c4009539ef85465931dc27f2930"
+    },
+    "BoundedGaps.Maynard.MaynardYMobiusInterval": {
+      "raw_sha256": "7fa741e9daf9d5afdba447a75bce61de65915aaf6eb2afcd59b7835dbf621fe0",
+      "build_sha256": "7fa741e9daf9d5afdba447a75bce61de65915aaf6eb2afcd59b7835dbf621fe0"
+    },
+    "BoundedGaps.Maynard.MaynardYTransform": {
+      "raw_sha256": "46ee509102faf9dd47f25b34278cd8537cd0656bb475788c6d5fec71c6319b54",
+      "build_sha256": "46ee509102faf9dd47f25b34278cd8537cd0656bb475788c6d5fec71c6319b54"
+    },
+    "BoundedGaps.Maynard.NormalizedWeightedAbel": {
+      "raw_sha256": "8b3bd288c712fdf3f38b725a5ce513e2dea9625761caa7e5e7bd2e6ab4ccc7d3",
+      "build_sha256": "8b3bd288c712fdf3f38b725a5ce513e2dea9625761caa7e5e7bd2e6ab4ccc7d3"
+    },
+    "BoundedGaps.Maynard.Parameters": {
+      "raw_sha256": "0170d55604cdd3cb3a66aed5cb26a1e012d7308c3958ff866c7550b9b43fe1cb",
+      "build_sha256": "0170d55604cdd3cb3a66aed5cb26a1e012d7308c3958ff866c7550b9b43fe1cb"
+    },
+    "BoundedGaps.Maynard.PreSieveGrowth": {
+      "raw_sha256": "eb5eeaa8424417791b5a7e6be0e68a647e05808022dd095737ee3f11116a6835",
+      "build_sha256": "eb5eeaa8424417791b5a7e6be0e68a647e05808022dd095737ee3f11116a6835"
+    },
+    "BoundedGaps.Maynard.PreSieveLocalSeries": {
+      "raw_sha256": "df7b1319cc2b5cfc9bf9e51f7006cad15f918551e41dbacbd88240424bce8681",
+      "build_sha256": "df7b1319cc2b5cfc9bf9e51f7006cad15f918551e41dbacbd88240424bce8681"
+    },
+    "BoundedGaps.Maynard.PreSievedPrimeMertens": {
+      "raw_sha256": "1ae964ac47a408ebf3e8b649d40061683bbe68ce6e5e231da93927f5e3781ae7",
+      "build_sha256": "1ae964ac47a408ebf3e8b649d40061683bbe68ce6e5e231da93927f5e3781ae7"
+    },
+    "BoundedGaps.Maynard.PrimeMertens": {
+      "raw_sha256": "3da8df0fede3f48e3989322f271c70f4967722f5dc29cdb5dd8e5c070d234656",
+      "build_sha256": "1d11a491af7045ca5695e5f42bfeac324d25e1d1e5c8652c5b5f3230a86bb002"
+    },
+    "BoundedGaps.Maynard.PrimeMertensInterval": {
+      "raw_sha256": "8a8014b87fbef6a8a4b7520e640b7b757500260c7dac54fe66f6c82a3b1e9ef3",
+      "build_sha256": "8a8014b87fbef6a8a4b7520e640b7b757500260c7dac54fe66f6c82a3b1e9ef3"
+    },
+    "BoundedGaps.Maynard.PrimePredecessorMertens": {
+      "raw_sha256": "8b7860765c59d382d8221e3a44690f368675de5ab41a192e064dad4033b030b1",
+      "build_sha256": "8b7860765c59d382d8221e3a44690f368675de5ab41a192e064dad4033b030b1"
+    },
+    "BoundedGaps.Maynard.PrimorialCoprimeHarmonic": {
+      "raw_sha256": "913b92a68d64c41d953628c18c8d26537b3906f1e7a5f22f1d4a9ee9160b235f",
+      "build_sha256": "913b92a68d64c41d953628c18c8d26537b3906f1e7a5f22f1d4a9ee9160b235f"
+    },
+    "BoundedGaps.Maynard.PrimorialMainTermBound": {
+      "raw_sha256": "e021dd0c7fc80932b946f29754b40244896d41c9161e73e26c8a40331423ec5c",
+      "build_sha256": "e021dd0c7fc80932b946f29754b40244896d41c9161e73e26c8a40331423ec5c"
+    },
+    "BoundedGaps.Maynard.PrimorialMobiusMoments": {
+      "raw_sha256": "ce5f8b7653c613d9bdbe825485598dad55cc268a056b865fedf38b67ac4be982",
+      "build_sha256": "ce5f8b7653c613d9bdbe825485598dad55cc268a056b865fedf38b67ac4be982"
+    },
+    "BoundedGaps.Maynard.ReciprocalTotientCorrection": {
+      "raw_sha256": "c6530c47c9184194a8e2f2e30941cc5de85d91c2452721fb5207b6fa8ee1acf1",
+      "build_sha256": "0dafb4cc807ca853efa966e517e67b6362a52d2163cad6d4147e248850a44e9f"
+    },
+    "BoundedGaps.Maynard.ReciprocalTotientCorrectionEndpoint": {
+      "raw_sha256": "afff3072cad4c0ad490084a3a2cdf049b14c873ce3b60f2576813934c92f119f",
+      "build_sha256": "48fe0cefe866729094c5cf191cc8b4890ef3a9bbcc778bef0252ba00e1f7640e"
+    },
+    "BoundedGaps.Maynard.ReciprocalTotientCorrectionLogMoment": {
+      "raw_sha256": "0024b2a36cabd8f5af5636cbcbc95554dae837a5e29cbd7d3cf76fbad7e4b395",
+      "build_sha256": "0024b2a36cabd8f5af5636cbcbc95554dae837a5e29cbd7d3cf76fbad7e4b395"
+    },
+    "BoundedGaps.Maynard.ReciprocalTotientCorrectionSum": {
+      "raw_sha256": "3b5f13553f79d5ee06b4aa7b1a3fa803180f53c3dd4de79e7cb08488b1dd00b5",
+      "build_sha256": "3b5f13553f79d5ee06b4aa7b1a3fa803180f53c3dd4de79e7cb08488b1dd00b5"
+    },
+    "BoundedGaps.Maynard.ReciprocalTotientPrimeSquare": {
+      "raw_sha256": "2c5bd73b7eceee72f0abf4572866fdee9703cad2a693ff78e7a084ca8db4b718",
+      "build_sha256": "2c5bd73b7eceee72f0abf4572866fdee9703cad2a693ff78e7a084ca8db4b718"
+    },
+    "BoundedGaps.Maynard.ReciprocalTotientPrimorialMainTerm": {
+      "raw_sha256": "e4d218537a7006f50a7845329dab376f18ccbcd12f9c0de31fc3054fb168f396",
+      "build_sha256": "e4d218537a7006f50a7845329dab376f18ccbcd12f9c0de31fc3054fb168f396"
+    },
+    "BoundedGaps.Maynard.RoughModulusPrimeLogMass": {
+      "raw_sha256": "55aa8100fcdac9a337f1460d446a38b7d00347e9aae8e10b75acad152ff7a154",
+      "build_sha256": "55aa8100fcdac9a337f1460d446a38b7d00347e9aae8e10b75acad152ff7a154"
+    },
+    "BoundedGaps.Maynard.RoughModulusPrimePredecessorMass": {
+      "raw_sha256": "d117f156e7dc9186607ed67766c461c1e97f9d2c3523a83c2d52479a4153fed6",
+      "build_sha256": "d117f156e7dc9186607ed67766c461c1e97f9d2c3523a83c2d52479a4153fed6"
+    },
+    "BoundedGaps.Maynard.SieveScale": {
+      "raw_sha256": "3c820df3647b52938376a69bdfb36a35ff8578851bd62bbbd4a312fe8e33549b",
+      "build_sha256": "3c820df3647b52938376a69bdfb36a35ff8578851bd62bbbd4a312fe8e33549b"
+    },
+    "BoundedGaps.Maynard.SimplexCompositionMoments": {
+      "raw_sha256": "fd3f8e4ebaa14f988a07e56d0301a18db043a94d64d3e23159c404e3b0a7bdea",
+      "build_sha256": "fd3f8e4ebaa14f988a07e56d0301a18db043a94d64d3e23159c404e3b0a7bdea"
+    },
+    "BoundedGaps.Maynard.SimplexMoments": {
+      "raw_sha256": "bfa5c29c77c473d28804b4f38cc5361baf3ba2cc096461a8d609785d661324ff",
+      "build_sha256": "7c14f9ccdcd3680eb48eba5f3f30e52e8212a25506132d6b4a5e366bdb377b17"
+    },
+    "BoundedGaps.Maynard.SimplexQuadraticMoments": {
+      "raw_sha256": "d3997b20fc8bf40917b2d345553394acfebab7eb261debd805a13c3984e192ce",
+      "build_sha256": "d3997b20fc8bf40917b2d345553394acfebab7eb261debd805a13c3984e192ce"
+    },
+    "BoundedGaps.Maynard.SmallKCertificate": {
+      "raw_sha256": "7b6c5fddd931bb814e076a1f314cf92a300f83735fa174ee326553a89d3974ed",
+      "build_sha256": "7b6c5fddd931bb814e076a1f314cf92a300f83735fa174ee326553a89d3974ed"
+    },
+    "BoundedGaps.Maynard.SmallKCompositionTable": {
+      "raw_sha256": "0c07a6fd4a6a4a2cd3d0bf77cbfc8244b766ce51912b8b2c2e5e0004672931b1",
+      "build_sha256": "0c07a6fd4a6a4a2cd3d0bf77cbfc8244b766ce51912b8b2c2e5e0004672931b1"
+    },
+    "BoundedGaps.Maynard.SmallKFaceMoments": {
+      "raw_sha256": "ff26de1dd450f8f6a6cb2198b62cba067a6779dc04c3f39518b0a26107a67d96",
+      "build_sha256": "ff26de1dd450f8f6a6cb2198b62cba067a6779dc04c3f39518b0a26107a67d96"
+    },
+    "BoundedGaps.Maynard.SmallKGeneratedCertificate": {
+      "raw_sha256": "7bd2a73d2e331de06fb8fe9b41d6b6f338ba7a091cf5127499cb179445189193",
+      "build_sha256": "7bd2a73d2e331de06fb8fe9b41d6b6f338ba7a091cf5127499cb179445189193"
+    },
+    "BoundedGaps.Maynard.SmallKGeneratedData": {
+      "raw_sha256": "c2dc42ce232b0dec706ad453ce57a594fd582ff6f39f26a582f437071fd16e68",
+      "build_sha256": "c2dc42ce232b0dec706ad453ce57a594fd582ff6f39f26a582f437071fd16e68"
+    },
+    "BoundedGaps.Maynard.SmallKGrouping": {
+      "raw_sha256": "57e92d84c0919efebfced01938a108d998e8e288620c76e35930a2de411e9196",
+      "build_sha256": "57e92d84c0919efebfced01938a108d998e8e288620c76e35930a2de411e9196"
+    },
+    "BoundedGaps.Maynard.SmallKNumeratorBridge": {
+      "raw_sha256": "4d9eeab540e8f0aa5cb6bfe120f6ac1f3bce4cb7a48ec4fa2778bf7647881b13",
+      "build_sha256": "4d9eeab540e8f0aa5cb6bfe120f6ac1f3bce4cb7a48ec4fa2778bf7647881b13"
+    },
+    "BoundedGaps.Maynard.SmallKNumeratorGeneratedCertificate": {
+      "raw_sha256": "1d6f23e41205240ab93069db5f733ce7f42326653c563a8fb2f455481d74c28f",
+      "build_sha256": "1d6f23e41205240ab93069db5f733ce7f42326653c563a8fb2f455481d74c28f"
+    },
+    "BoundedGaps.Maynard.SmallKNumeratorGeneratedData": {
+      "raw_sha256": "d02aa2867a0e1cb3bdbaef4895e3d75e1f385df374fb2786bf1744c50783a8d8",
+      "build_sha256": "d02aa2867a0e1cb3bdbaef4895e3d75e1f385df374fb2786bf1744c50783a8d8"
+    },
+    "BoundedGaps.Maynard.SmallKNumeratorGeneratedEvaluation": {
+      "raw_sha256": "e4a0b75a85ace7dd45f3c36669fdf8563b25a8f5061cedb972038f58bfba0f5b",
+      "build_sha256": "e4a0b75a85ace7dd45f3c36669fdf8563b25a8f5061cedb972038f58bfba0f5b"
+    },
+    "BoundedGaps.Maynard.SmallKNumeratorGeneratedRows": {
+      "raw_sha256": "e4a4fe34ce64883dec1c3b757e611cf7d700504165dfd7d8821e92965c0a353d",
+      "build_sha256": "e4a4fe34ce64883dec1c3b757e611cf7d700504165dfd7d8821e92965c0a353d"
+    },
+    "BoundedGaps.Maynard.SmallKNumeratorGrouping": {
+      "raw_sha256": "034a241004855dfa4ccc9e6cb38b7e6a8096464ce77ef45e2cf4c5ffe42e9666",
+      "build_sha256": "034a241004855dfa4ccc9e6cb38b7e6a8096464ce77ef45e2cf4c5ffe42e9666"
+    },
+    "BoundedGaps.Maynard.SmallKNumeratorSourceRows": {
+      "raw_sha256": "51df3871cd53b4bca63a6982fa23c59a26882aa8044b4d9a094e1e571cd8eb85",
+      "build_sha256": "51df3871cd53b4bca63a6982fa23c59a26882aa8044b4d9a094e1e571cd8eb85"
+    },
+    "BoundedGaps.Maynard.SmallKVariationalConclusion": {
+      "raw_sha256": "7dfbef10c42e8c0fbc224bc02ebdd5e4f99df6918f19e61b31dd67f2eda74a2a",
+      "build_sha256": "7dfbef10c42e8c0fbc224bc02ebdd5e4f99df6918f19e61b31dd67f2eda74a2a"
+    },
+    "BoundedGaps.Maynard.SquarefreeReciprocalDivisor": {
+      "raw_sha256": "535f6aaecfb5108fbf72f173e0f569da3d9e8b31f452e9ff2cb9aa26173ea162",
+      "build_sha256": "535f6aaecfb5108fbf72f173e0f569da3d9e8b31f452e9ff2cb9aa26173ea162"
+    },
+    "BoundedGaps.Maynard.TwoScaleWeightedAbel": {
+      "raw_sha256": "d8583dc97e743fe0b91813bcbd9c5f1eff4ebce3a65696552ac5bb4a164aa35b",
+      "build_sha256": "d8583dc97e743fe0b91813bcbd9c5f1eff4ebce3a65696552ac5bb4a164aa35b"
+    },
+    "BoundedGaps.Maynard.Variational": {
+      "raw_sha256": "47cb8729c9192cde68c51fc6990735155413fcc1ba66245be838af09111ac61a",
+      "build_sha256": "47cb8729c9192cde68c51fc6990735155413fcc1ba66245be838af09111ac61a"
+    },
+    "BoundedGaps.Maynard.VariationalBoundedness": {
+      "raw_sha256": "d390acc35036a87b17f57eb68b4f3edfa2b4b0ddd9397bf0124ee7d892f751c0",
+      "build_sha256": "d390acc35036a87b17f57eb68b4f3edfa2b4b0ddd9397bf0124ee7d892f751c0"
+    },
+    "BoundedGaps.Maynard.VariationalBounds": {
+      "raw_sha256": "16c5684f1be5addefcf15bd93aeb1411a56a90a113768f2e6a13ee51d1d684ab",
+      "build_sha256": "16c5684f1be5addefcf15bd93aeb1411a56a90a113768f2e6a13ee51d1d684ab"
+    },
+    "BoundedGaps.Maynard.VariationalBridge": {
+      "raw_sha256": "3979e2a358c9f8d6517f96022752a88e24b3b4ff75d35f843487fcbf91a266ec",
+      "build_sha256": "3979e2a358c9f8d6517f96022752a88e24b3b4ff75d35f843487fcbf91a266ec"
+    },
+    "BoundedGaps.Maynard.VariationalNumeratorBridge": {
+      "raw_sha256": "d469ca54c4e6e035b727c69fd0426175cc3a56702690aaba4b46a308bee6a0e0",
+      "build_sha256": "d469ca54c4e6e035b727c69fd0426175cc3a56702690aaba4b46a308bee6a0e0"
+    },
+    "BoundedGaps.Maynard.VolterraIncrement": {
+      "raw_sha256": "27c5bf0d5674671818319ed88a104a85ab00b8a0c4f45674b047f213fbcf1fdf",
+      "build_sha256": "27c5bf0d5674671818319ed88a104a85ab00b8a0c4f45674b047f213fbcf1fdf"
+    },
+    "BoundedGaps.Maynard.VolterraStability": {
+      "raw_sha256": "72ab6518d463f779da377927cdfd9ad2f7bb0480f2460a5631e5805968ea4de9",
+      "build_sha256": "72ab6518d463f779da377927cdfd9ad2f7bb0480f2460a5631e5805968ea4de9"
+    },
+    "BoundedGaps.Maynard.VolterraStabilityGlobal": {
+      "raw_sha256": "0a8f6b1057951f014b6c060117e7df05ebabb80196adfa12de1625f08e1e1496",
+      "build_sha256": "0a8f6b1057951f014b6c060117e7df05ebabb80196adfa12de1625f08e1e1496"
+    },
+    "BoundedGaps.Maynard.WeightedSmoothAbel": {
+      "raw_sha256": "764188bbab06cbe866fee6c9523696fbe25bab949aef3e6587086c3eae0f00a7",
+      "build_sha256": "764188bbab06cbe866fee6c9523696fbe25bab949aef3e6587086c3eae0f00a7"
+    },
+    "BoundedGaps.Maynard.WirsingAllEndpoints": {
+      "raw_sha256": "b454274ca39282fea085b78edbe5b4fba84d0fdc1eb691ae1a82eeeef2e34624",
+      "build_sha256": "b454274ca39282fea085b78edbe5b4fba84d0fdc1eb691ae1a82eeeef2e34624"
+    },
+    "BoundedGaps.Maynard.WirsingCumulativeVolterra": {
+      "raw_sha256": "7993263be9225211c034648043399cfcdcd43715591ab8ed03071da93651bcf7",
+      "build_sha256": "7993263be9225211c034648043399cfcdcd43715591ab8ed03071da93651bcf7"
+    },
+    "BoundedGaps.Maynard.WirsingFixedModulusNormalization": {
+      "raw_sha256": "83cd247a0520059d8cbca9c93bfc3219950bdf902e0620e43e7ddb7146592982",
+      "build_sha256": "83cd247a0520059d8cbca9c93bfc3219950bdf902e0620e43e7ddb7146592982"
+    },
+    "BoundedGaps.Maynard.WirsingLogMomentBalance": {
+      "raw_sha256": "52f085e44a6c8e74a1f11b4881a245d3329845219121f9d85edc8b64a74eca60",
+      "build_sha256": "52f085e44a6c8e74a1f11b4881a245d3329845219121f9d85edc8b64a74eca60"
+    },
+    "BoundedGaps.Maynard.WirsingPrimeDivisorReindex": {
+      "raw_sha256": "691177c89a98fbbd154358e96577971ae1e1b4b85c7c8a96343b37423241ea0a",
+      "build_sha256": "691177c89a98fbbd154358e96577971ae1e1b4b85c7c8a96343b37423241ea0a"
+    },
+    "BoundedGaps.Maynard.WirsingQuotientBalance": {
+      "raw_sha256": "21c5a74c5db8d2663d151b3f0230a23d07b6573f8ebe00c097e77e223172d6b1",
+      "build_sha256": "21c5a74c5db8d2663d151b3f0230a23d07b6573f8ebe00c097e77e223172d6b1"
+    },
+    "BoundedGaps.PrimeNumberTheorem.Analytic.PrimeCounting": {
+      "raw_sha256": "b259cfb3eeea73d96665a33984974cdc1e589ff78edc44ce436230ad8867af7c",
+      "build_sha256": "b259cfb3eeea73d96665a33984974cdc1e589ff78edc44ce436230ad8867af7c"
+    },
+    "BoundedGaps.PrimeNumberTheorem.Analytic.StrongChebyshev": {
+      "raw_sha256": "3a9269201b5685a1bb934c6542a99cbc8103353b94516bd125cebe87aee04ccc",
+      "build_sha256": "3a9269201b5685a1bb934c6542a99cbc8103353b94516bd125cebe87aee04ccc"
+    },
+    "BoundedGaps.PrimeNumberTheorem.Proof.MainTheorem": {
+      "raw_sha256": "194fe8d01c5a54c579baa9da83eabfd731fa8ffd086f00a1ebc5801235faf098",
+      "build_sha256": "194fe8d01c5a54c579baa9da83eabfd731fa8ffd086f00a1ebc5801235faf098"
+    },
+    "BoundedGaps.PrimeNumberTheorem.Statement": {
+      "raw_sha256": "1ed50b903e9afa2804ed462fc8fa77130e99d4d5d8b2aec63399f628ef33313a",
+      "build_sha256": "1ed50b903e9afa2804ed462fc8fa77130e99d4d5d8b2aec63399f628ef33313a"
+    },
+    "BoundedGaps.Proof.TupleBridge": {
+      "raw_sha256": "707d7e1d9971a41f9c66af69a562fc54b41bd58a1875744f56fcab41ae96bf75",
+      "build_sha256": "707d7e1d9971a41f9c66af69a562fc54b41bd58a1875744f56fcab41ae96bf75"
+    },
+    "BoundedGaps.Statement": {
+      "raw_sha256": "11c9daa67f3ab991b782ead3e6c19d843ae8b5e05341cf729e58a39d87b704bf",
+      "build_sha256": "11c9daa67f3ab991b782ead3e6c19d843ae8b5e05341cf729e58a39d87b704bf"
+    },
+    "ErdosProblems.Erdos6.BFTExtraction": {
+      "raw_sha256": "ca1327c93e785659208d3af958f62e05e89ca4930d6a77076d6f99e74c52ff00",
+      "build_sha256": "4c95e0fbd2c55918100b7154fe1b600849a6edaeccedec3c375065e7dd58ce05"
+    },
+    "ErdosProblems.Erdos6.BFTParameters": {
+      "raw_sha256": "bda78b68b8a4ac94189c36ad8dd131b9013dc28cccbd37d69b23563b7435d10a",
+      "build_sha256": "ced381acba5e3966e8012fd7415da8d1c661733402f6c0d7a82a175c7b1c08c6"
+    },
+    "ErdosProblems.Erdos6.BFTResidue": {
+      "raw_sha256": "eb3532191a8292420837b7786ef5f37e7da674ccebce5f931e1e56f2161f0c1e",
+      "build_sha256": "eb3532191a8292420837b7786ef5f37e7da674ccebce5f931e1e56f2161f0c1e"
+    },
+    "ErdosProblems.Erdos6.CandidateTransport": {
+      "raw_sha256": "85f2ad94115c9b84ddfff68217cd3f2ed25374416b6abcf30a2b4ce3017a0b3f",
+      "build_sha256": "85f2ad94115c9b84ddfff68217cd3f2ed25374416b6abcf30a2b4ce3017a0b3f"
+    },
+    "ErdosProblems.Erdos6.GenericCollision": {
+      "raw_sha256": "2182338000c3501852780000321a3ac9efcda48c5b4708715b3c09fdd387c1f4",
+      "build_sha256": "2182338000c3501852780000321a3ac9efcda48c5b4708715b3c09fdd387c1f4"
+    },
+    "ErdosProblems.Erdos6.GenericDiagonal": {
+      "raw_sha256": "af81d0d171aebf011be64e93f75f416a9caca55d70f7d6692cb2b9feb276148c",
+      "build_sha256": "af81d0d171aebf011be64e93f75f416a9caca55d70f7d6692cb2b9feb276148c"
+    },
+    "ErdosProblems.Erdos6.GenericFiberDiagonal": {
+      "raw_sha256": "cdda8e4412f180b3cf668caeef5bc10a74df7945a98c27598567797164b149b1",
+      "build_sha256": "cdda8e4412f180b3cf668caeef5bc10a74df7945a98c27598567797164b149b1"
+    },
+    "ErdosProblems.Erdos6.GenericFiberDiagonalLower": {
+      "raw_sha256": "b7addeb4812c8a8e112b13b9dc1fe03b9bc15036cdc96bb358ddc6336bb9ba27",
+      "build_sha256": "b7addeb4812c8a8e112b13b9dc1fe03b9bc15036cdc96bb358ddc6336bb9ba27"
+    },
+    "ErdosProblems.Erdos6.GenericFiberTermLower": {
+      "raw_sha256": "61467791fd968606631d125ab6b39179fe575ecf1b7028c74af60e23a04c7a67",
+      "build_sha256": "61467791fd968606631d125ab6b39179fe575ecf1b7028c74af60e23a04c7a67"
+    },
+    "ErdosProblems.Erdos6.GenericMoment": {
+      "raw_sha256": "42c5f33d24b95325e2ed719a8ffa0a4ebfc200000b6e13fb9cc5c11c3a3a7b81",
+      "build_sha256": "42c5f33d24b95325e2ed719a8ffa0a4ebfc200000b6e13fb9cc5c11c3a3a7b81"
+    },
+    "ErdosProblems.Erdos6.GenericOuterCollision": {
+      "raw_sha256": "c2cfdf1b08edfcf49cc3d99f0495b346aec7312217744addcb9937fc2f338829",
+      "build_sha256": "c2cfdf1b08edfcf49cc3d99f0495b346aec7312217744addcb9937fc2f338829"
+    },
+    "ErdosProblems.Erdos6.GenericOuterMoment": {
+      "raw_sha256": "6e5d43016ddf7d9b632b8d1636281cb0b083b3e54bbee390b275bea3e3a62acf",
+      "build_sha256": "6e5d43016ddf7d9b632b8d1636281cb0b083b3e54bbee390b275bea3e3a62acf"
+    },
+    "ErdosProblems.Erdos6.GenericPrimeCount": {
+      "raw_sha256": "e0d08a99af66e5f33af9bee8d272c52117a35878291b0c6738ec58f490789359",
+      "build_sha256": "e0d08a99af66e5f33af9bee8d272c52117a35878291b0c6738ec58f490789359"
+    },
+    "ErdosProblems.Erdos6.GenericRestrictedCrossBound": {
+      "raw_sha256": "12f3bc58932c72398de5696a8e581d2f02229b3094afcdc5dad329f1bfe20687",
+      "build_sha256": "12f3bc58932c72398de5696a8e581d2f02229b3094afcdc5dad329f1bfe20687"
+    },
+    "ErdosProblems.Erdos6.GenericRestrictedCrossLimit": {
+      "raw_sha256": "2fee403d3533c8522977f5726b10f17d2b8b597f3c953db0c6ec64406ed29755",
+      "build_sha256": "2fee403d3533c8522977f5726b10f17d2b8b597f3c953db0c6ec64406ed29755"
+    },
+    "ErdosProblems.Erdos6.GenericRestrictedYEnvelopeLimit": {
+      "raw_sha256": "9bcedf0938f7af50a375990dc49259925c796193d4eb62d5f12dc2683e2f338c",
+      "build_sha256": "9bcedf0938f7af50a375990dc49259925c796193d4eb62d5f12dc2683e2f338c"
+    },
+    "ErdosProblems.Erdos6.GenericRestrictedYPerturbationLimit": {
+      "raw_sha256": "ccfae0274cd18ec81f574d6f7406bcb6fc40f6c61af7f47454a6e75d037ed54d",
+      "build_sha256": "ccfae0274cd18ec81f574d6f7406bcb6fc40f6c61af7f47454a6e75d037ed54d"
+    },
+    "ErdosProblems.Erdos6.GenericS1": {
+      "raw_sha256": "72e6e1cf94b3525501f7ed034dbf5fae0e06cd94379757b2bc619d75dfe3a029",
+      "build_sha256": "72e6e1cf94b3525501f7ed034dbf5fae0e06cd94379757b2bc619d75dfe3a029"
+    },
+    "ErdosProblems.Erdos6.GenericS2": {
+      "raw_sha256": "34ba77063cdd9e60bd07fcbdb802951d2f5a4e0801dfcc4ffce4379f12dab65a",
+      "build_sha256": "34ba77063cdd9e60bd07fcbdb802951d2f5a4e0801dfcc4ffce4379f12dab65a"
+    },
+    "ErdosProblems.Erdos6.GenericS2Error": {
+      "raw_sha256": "77daf9d527d9f6e84a585b00f7bb38a15ca137841d77f7012f8cec6b17d7eb84",
+      "build_sha256": "77daf9d527d9f6e84a585b00f7bb38a15ca137841d77f7012f8cec6b17d7eb84"
+    },
+    "ErdosProblems.Erdos6.GenericS2ErrorLimit": {
+      "raw_sha256": "019fe1dc9b5e13669c204a31ce757fe355b742c12b588eda4f8a937188bfb8a8",
+      "build_sha256": "019fe1dc9b5e13669c204a31ce757fe355b742c12b588eda4f8a937188bfb8a8"
+    },
+    "ErdosProblems.Erdos6.GenericS2Restricted": {
+      "raw_sha256": "ac8040ea6c232dca62a7a1cdac24c62733113e81d52dae6ce7ea4f1f78f87c59",
+      "build_sha256": "ac8040ea6c232dca62a7a1cdac24c62733113e81d52dae6ce7ea4f1f78f87c59"
+    },
+    "ErdosProblems.Erdos6.LargeFiberAbel": {
+      "raw_sha256": "d63826959b0dd8cd3ba43296a16069639008201f2a2927c3e844f1c1a64efa6d",
+      "build_sha256": "d63826959b0dd8cd3ba43296a16069639008201f2a2927c3e844f1c1a64efa6d"
+    },
+    "ErdosProblems.Erdos6.LargeFiberDiagonalLimit": {
+      "raw_sha256": "3af1da5827b3c9a61532a95e00edff7ffc2b68e71151f374e40cc81bbd0534f9",
+      "build_sha256": "3af1da5827b3c9a61532a95e00edff7ffc2b68e71151f374e40cc81bbd0534f9"
+    },
+    "ErdosProblems.Erdos6.LargeFiberFactor": {
+      "raw_sha256": "a95139a12d1370ad75890813c53fe55a326c4d2136cfdce962e7ebe5cc3e5d65",
+      "build_sha256": "a95139a12d1370ad75890813c53fe55a326c4d2136cfdce962e7ebe5cc3e5d65"
+    },
+    "ErdosProblems.Erdos6.LargeFiberLower": {
+      "raw_sha256": "e856c48d7502eadd3e750cfeff8bcaff69b62fe265564f6b9c612f0de5711dcc",
+      "build_sha256": "e856c48d7502eadd3e750cfeff8bcaff69b62fe265564f6b9c612f0de5711dcc"
+    },
+    "ErdosProblems.Erdos6.LargeFiberPointwise": {
+      "raw_sha256": "57d491f9a6fde797e40e4b31a3944b717158c9c9abdd30b20cd8d2b2ab413373",
+      "build_sha256": "57d491f9a6fde797e40e4b31a3944b717158c9c9abdd30b20cd8d2b2ab413373"
+    },
+    "ErdosProblems.Erdos6.LargeFiberProfile": {
+      "raw_sha256": "1aa2010bb28846c43872c05ac8cbce3ad75126e0313645cd3e8ea8c1b7052e56",
+      "build_sha256": "1aa2010bb28846c43872c05ac8cbce3ad75126e0313645cd3e8ea8c1b7052e56"
+    },
+    "ErdosProblems.Erdos6.LargeKCandidate": {
+      "raw_sha256": "f2510c0e84288bf942facfcf1f5062517b1ada3393499754152548f3bbe08f4b",
+      "build_sha256": "f2510c0e84288bf942facfcf1f5062517b1ada3393499754152548f3bbe08f4b"
+    },
+    "ErdosProblems.Erdos6.LargeOffFace": {
+      "raw_sha256": "8b999ee89d5d78a1eeb9a9da7e515292170912ae4f6419d1b87b1e19f51278ba",
+      "build_sha256": "8b999ee89d5d78a1eeb9a9da7e515292170912ae4f6419d1b87b1e19f51278ba"
+    },
+    "ErdosProblems.Erdos6.LargeOuterMoment": {
+      "raw_sha256": "c5cca0dd23fcc57c4724a1d55afb2baa1c907cb18f6f854730ca77fbf01af11d",
+      "build_sha256": "c5cca0dd23fcc57c4724a1d55afb2baa1c907cb18f6f854730ca77fbf01af11d"
+    },
+    "ErdosProblems.Erdos6.LargeRestrictedGKernelLimit": {
+      "raw_sha256": "1a9c7aed08b3c28b0da16693275d37a9dfd2defd55a0e0cc70e265cf0c4725b1",
+      "build_sha256": "1a9c7aed08b3c28b0da16693275d37a9dfd2defd55a0e0cc70e265cf0c4725b1"
+    },
+    "ErdosProblems.Erdos6.LargeRestrictedYBridge": {
+      "raw_sha256": "c86cb95802d4d09a1b6dfec3b1d7c03faee2f249af74ab45a5dfc22f4cc7c2a7",
+      "build_sha256": "c86cb95802d4d09a1b6dfec3b1d7c03faee2f249af74ab45a5dfc22f4cc7c2a7"
+    },
+    "ErdosProblems.Erdos6.LargeRestrictedYLimit": {
+      "raw_sha256": "504a8fb1c6a3cc0f33c265ee8e4b844cffc87b21d8f007389b6919b5ebf528c4",
+      "build_sha256": "504a8fb1c6a3cc0f33c265ee8e4b844cffc87b21d8f007389b6919b5ebf528c4"
+    },
+    "ErdosProblems.Erdos6.MaynardParameters": {
+      "raw_sha256": "bc7eaa2ecf416bb97f0242834a4c0c11a89970a0713f92cecbd7af8a51e9ee81",
+      "build_sha256": "bc7eaa2ecf416bb97f0242834a4c0c11a89970a0713f92cecbd7af8a51e9ee81"
+    },
+    "ErdosProblems.Erdos6.PrimeTuple": {
+      "raw_sha256": "2f2274f064e7394b033015bff2861fa9947e367b75e41cb14cb05b4ebcb0bbe6",
+      "build_sha256": "2f2274f064e7394b033015bff2861fa9947e367b75e41cb14cb05b4ebcb0bbe6"
+    },
+    "OMAStatements.S_oeis_a244349": {
+      "raw_sha256": "6d22b4121f9d814d6f451f83affff750b07d102afecd78b469fa70c9e9b7dd59",
+      "build_sha256": "6d22b4121f9d814d6f451f83affff750b07d102afecd78b469fa70c9e9b7dd59"
+    },
+    "Util.MaynardTao.BFT.CandidateTransport": {
+      "raw_sha256": "137648fb48aab6c13557b29365a0046a8ff7f01a584889192eceabc115baf655",
+      "build_sha256": "137648fb48aab6c13557b29365a0046a8ff7f01a584889192eceabc115baf655"
+    },
+    "Util.MaynardTao.BFT.Diagonal": {
+      "raw_sha256": "3c12676603475e059145bace63bac61cbf0c39ac16255ee813fe4cb9a0bd8a2c",
+      "build_sha256": "3c12676603475e059145bace63bac61cbf0c39ac16255ee813fe4cb9a0bd8a2c"
+    },
+    "Util.MaynardTao.BFT.Excess": {
+      "raw_sha256": "c8849e9e233f40143a420654aa700508640c4139ee0c926f04bde56de2767978",
+      "build_sha256": "c8849e9e233f40143a420654aa700508640c4139ee0c926f04bde56de2767978"
+    },
+    "Util.MaynardTao.BFT.Extraction": {
+      "raw_sha256": "4979ac5afe813e7add7ba5a7edc6ebc2f2e7c9586edc55faa1338ef78605a76a",
+      "build_sha256": "4979ac5afe813e7add7ba5a7edc6ebc2f2e7c9586edc55faa1338ef78605a76a"
+    },
+    "Util.MaynardTao.BFT.GenericFiberDiagonal": {
+      "raw_sha256": "cde6f32fc6a6e8c948abb3496358c35b9b044ffa5a9d624fd21d42c3f4374ee6",
+      "build_sha256": "cde6f32fc6a6e8c948abb3496358c35b9b044ffa5a9d624fd21d42c3f4374ee6"
+    },
+    "Util.MaynardTao.BFT.GenericFiberDiagonalLower": {
+      "raw_sha256": "ac4224fd65d8110e1ea7c18497c76c47dc0d6face79c878687e413f2bfd4bd21",
+      "build_sha256": "ac4224fd65d8110e1ea7c18497c76c47dc0d6face79c878687e413f2bfd4bd21"
+    },
+    "Util.MaynardTao.BFT.GenericFiberTermLower": {
+      "raw_sha256": "be9cb5aff6b9cf1644ba4640aecb3e0a3801ad8b9ffb03d17ca91b91b4e8fcc9",
+      "build_sha256": "be9cb5aff6b9cf1644ba4640aecb3e0a3801ad8b9ffb03d17ca91b91b4e8fcc9"
+    },
+    "Util.MaynardTao.BFT.GenericRestrictedCrossBound": {
+      "raw_sha256": "3f2e7d4b0e41417ad1059ba6b56a2385e3d54d42107fa7b48c1ec6f214a4cc5b",
+      "build_sha256": "3f2e7d4b0e41417ad1059ba6b56a2385e3d54d42107fa7b48c1ec6f214a4cc5b"
+    },
+    "Util.MaynardTao.BFT.GenericRestrictedCrossLimit": {
+      "raw_sha256": "03031710a76a00fd75111b688b0de5f50169c841dc95dfd8f5b5136bd6f3f4f4",
+      "build_sha256": "03031710a76a00fd75111b688b0de5f50169c841dc95dfd8f5b5136bd6f3f4f4"
+    },
+    "Util.MaynardTao.BFT.IntegerResidue": {
+      "raw_sha256": "72faa585bf085f8d739b41ca82c09a5f77547bbcb51343fd5406d483d6f595c2",
+      "build_sha256": "72faa585bf085f8d739b41ca82c09a5f77547bbcb51343fd5406d483d6f595c2"
+    },
+    "Util.MaynardTao.BFT.IntervalExtraction": {
+      "raw_sha256": "03b0cb2a34f217d14acf53b54327891364cca1ae37c6a478edf44ce25844110f",
+      "build_sha256": "03b0cb2a34f217d14acf53b54327891364cca1ae37c6a478edf44ce25844110f"
+    },
+    "Util.MaynardTao.BFT.Isolation": {
+      "raw_sha256": "7182ceecc59c0358f5e057c76a153586a3f632a70c071cc375524c24be1b9d1d",
+      "build_sha256": "7182ceecc59c0358f5e057c76a153586a3f632a70c071cc375524c24be1b9d1d"
+    },
+    "Util.MaynardTao.BFT.KernelSelection": {
+      "raw_sha256": "77f41d2e6ce15f46d29f3b43d67e513773ef6d786c1333acc5810cac54e42764",
+      "build_sha256": "77f41d2e6ce15f46d29f3b43d67e513773ef6d786c1333acc5810cac54e42764"
+    },
+    "Util.MaynardTao.BFT.LargeFiberAbel": {
+      "raw_sha256": "61a6791c621bb2a62518dea21182beb09cc7d94e31a1d7ff9ee37ef743d86c79",
+      "build_sha256": "61a6791c621bb2a62518dea21182beb09cc7d94e31a1d7ff9ee37ef743d86c79"
+    },
+    "Util.MaynardTao.BFT.LargeFiberDiagonalLimit": {
+      "raw_sha256": "b364c64185a030e3697a5260e8580e9a7129caa3bcadbd52ba6f14026afaedf0",
+      "build_sha256": "b364c64185a030e3697a5260e8580e9a7129caa3bcadbd52ba6f14026afaedf0"
+    },
+    "Util.MaynardTao.BFT.LargeFiberFactor": {
+      "raw_sha256": "17f860e0ad672d779ede617a0756fdad6a2b6b1060e4a292c696e48d972a2592",
+      "build_sha256": "17f860e0ad672d779ede617a0756fdad6a2b6b1060e4a292c696e48d972a2592"
+    },
+    "Util.MaynardTao.BFT.LargeFiberLower": {
+      "raw_sha256": "c90f7369505dd3b6e152e561aee027206dd7fd76bde604c0f857b6a34c018da7",
+      "build_sha256": "c90f7369505dd3b6e152e561aee027206dd7fd76bde604c0f857b6a34c018da7"
+    },
+    "Util.MaynardTao.BFT.LargeFiberPointwise": {
+      "raw_sha256": "6d7599308b43c3cc201e0cbdb192d1f2e22ebbdf39154f496978ca45e35f0eb6",
+      "build_sha256": "6d7599308b43c3cc201e0cbdb192d1f2e22ebbdf39154f496978ca45e35f0eb6"
+    },
+    "Util.MaynardTao.BFT.LargeFiberProfile": {
+      "raw_sha256": "5b54c5009d58e3baadc65ae85700f2954e8e56cd467989ee69ab1e7dbbdba3bf",
+      "build_sha256": "5b54c5009d58e3baadc65ae85700f2954e8e56cd467989ee69ab1e7dbbdba3bf"
+    },
+    "Util.MaynardTao.BFT.LargeOuterMoment": {
+      "raw_sha256": "7a1e41f29b78707e986ad4966f871fd2b2e4535f808eaacd6e6c6a24063a6a47",
+      "build_sha256": "7a1e41f29b78707e986ad4966f871fd2b2e4535f808eaacd6e6c6a24063a6a47"
+    },
+    "Util.MaynardTao.BFT.LargeRestrictedGKernelLimit": {
+      "raw_sha256": "0406787749306155c7bc2f4ee661ae30f10bc41b317f2f4e5e325963083a609e",
+      "build_sha256": "0406787749306155c7bc2f4ee661ae30f10bc41b317f2f4e5e325963083a609e"
+    },
+    "Util.MaynardTao.BFT.LargeRestrictedYBridge": {
+      "raw_sha256": "ec0311a132879873db9fc718f7c2540be425e1b641f16b62d45e706e3ff15efc",
+      "build_sha256": "ec0311a132879873db9fc718f7c2540be425e1b641f16b62d45e706e3ff15efc"
+    },
+    "Util.MaynardTao.BFT.LargeRestrictedYLimit": {
+      "raw_sha256": "718796e018efe355dd4ccf36e1e672d50288beb276778f453bdffda5e3953982",
+      "build_sha256": "718796e018efe355dd4ccf36e1e672d50288beb276778f453bdffda5e3953982"
+    },
+    "Util.MaynardTao.BFT.LargeS2MainLower": {
+      "raw_sha256": "88729ed6bc5de07624cdf0bc13167346ae64a58974c7d5a52ce4d4c53943011b",
+      "build_sha256": "88729ed6bc5de07624cdf0bc13167346ae64a58974c7d5a52ce4d4c53943011b"
+    },
+    "Util.MaynardTao.BFT.Parameters": {
+      "raw_sha256": "b82a09fe4f28423c0e6ad3ea4572284de8fbdf42e2f09406e561a6ce9aa8bc50",
+      "build_sha256": "b82a09fe4f28423c0e6ad3ea4572284de8fbdf42e2f09406e561a6ce9aa8bc50"
+    },
+    "Util.MaynardTao.BFT.Positivity": {
+      "raw_sha256": "0633b62712f41becc63aac4bd9e8f525955303e1b9e68f70d77b0bf85e871046",
+      "build_sha256": "0633b62712f41becc63aac4bd9e8f525955303e1b9e68f70d77b0bf85e871046"
+    },
+    "Util.MaynardTao.BFT.PowerTuple": {
+      "raw_sha256": "4b53be20fec1b55bec77d1b77a0cc149fe10f34a7e4117388403dd0473d8ab98",
+      "build_sha256": "4b53be20fec1b55bec77d1b77a0cc149fe10f34a7e4117388403dd0473d8ab98"
+    },
+    "Util.MaynardTao.BFT.ProductCandidate": {
+      "raw_sha256": "a6f73ee8f8e6e4624ff0227017121a7efd4391add6ce09d662602c79c9aebf23",
+      "build_sha256": "a6f73ee8f8e6e4624ff0227017121a7efd4391add6ce09d662602c79c9aebf23"
+    },
+    "Util.MaynardTao.BFT.ProductParameters": {
+      "raw_sha256": "0ea3ccc6dde75503d605dff0dfb5bb1d6df802ce9d851b154846d9e9f1bae616",
+      "build_sha256": "0ea3ccc6dde75503d605dff0dfb5bb1d6df802ce9d851b154846d9e9f1bae616"
+    },
+    "Util.MaynardTao.BFT.ProgressionCutoff": {
+      "raw_sha256": "e5faa4030231c25d3713247c294464f1f4ec6893a71259e308c65b7e50393a2f",
+      "build_sha256": "e5faa4030231c25d3713247c294464f1f4ec6893a71259e308c65b7e50393a2f"
+    },
+    "Util.MaynardTao.BFT.ProgressionDistribution": {
+      "raw_sha256": "7eff7c5d8af8f6fc00e04ba25f1873add72a0ed8be143ed76595ac5ad0c88158",
+      "build_sha256": "7eff7c5d8af8f6fc00e04ba25f1873add72a0ed8be143ed76595ac5ad0c88158"
+    },
+    "Util.MaynardTao.BFT.ProgressionErrorBound": {
+      "raw_sha256": "a0b31c8f7436308f35f3ea457bdcc4ad4e56bd8a61fe8d740e2ba2dbe44182f7",
+      "build_sha256": "a0b31c8f7436308f35f3ea457bdcc4ad4e56bd8a61fe8d740e2ba2dbe44182f7"
+    },
+    "Util.MaynardTao.BFT.ProgressionIsolation": {
+      "raw_sha256": "3cf222e42846e4562aa6ba88018fdaf5bf3a34bebc70e100c7e068358c62d3fe",
+      "build_sha256": "3cf222e42846e4562aa6ba88018fdaf5bf3a34bebc70e100c7e068358c62d3fe"
+    },
+    "Util.MaynardTao.BFT.ProgressionModulus": {
+      "raw_sha256": "abd613bdf65d1f86e9be55833bdea6bca3c5f30f3fafedfd72107b2fc6fdcf5c",
+      "build_sha256": "abd613bdf65d1f86e9be55833bdea6bca3c5f30f3fafedfd72107b2fc6fdcf5c"
+    },
+    "Util.MaynardTao.BFT.ProgressionS2": {
+      "raw_sha256": "b2e98436d729ebc38c70cde3581fa3726550bf1ae823386a523ed8c40b04c273",
+      "build_sha256": "b2e98436d729ebc38c70cde3581fa3726550bf1ae823386a523ed8c40b04c273"
+    },
+    "Util.MaynardTao.BFT.ProgressionS2ErrorLimit": {
+      "raw_sha256": "fc3ca2fde2842b4617c5f8fd24a89ae4ba5bd06df4fc37c1b424e3466c4d0ce3",
+      "build_sha256": "fc3ca2fde2842b4617c5f8fd24a89ae4ba5bd06df4fc37c1b424e3466c4d0ce3"
+    },
+    "Util.MaynardTao.BFT.ProgressionSupport": {
+      "raw_sha256": "ba78979dd9bd578ed182bb86262ef81babbe0736bee0215269c60f1e856d1c2b",
+      "build_sha256": "ba78979dd9bd578ed182bb86262ef81babbe0736bee0215269c60f1e856d1c2b"
+    },
+    "Util.MaynardTao.BFT.ProgressionWeights": {
+      "raw_sha256": "03f433ea9c132e09ba67b841b515c1e1e6df6dcda4ae92d37c0945ff78c4689f",
+      "build_sha256": "03f433ea9c132e09ba67b841b515c1e1e6df6dcda4ae92d37c0945ff78c4689f"
+    },
+    "Util.MaynardTao.BFT.Result": {
+      "raw_sha256": "58b49be75e8271b95433bfe0333e8e42d712ef1cf8b4ba10ec317042a6176540",
+      "build_sha256": "58b49be75e8271b95433bfe0333e8e42d712ef1cf8b4ba10ec317042a6176540"
+    },
+    "Util.MaynardTao.BFT.S1": {
+      "raw_sha256": "45732c1d58b8885f0dcc8097555bdec1accb5b95c0ad8772b88d06e22840387f",
+      "build_sha256": "45732c1d58b8885f0dcc8097555bdec1accb5b95c0ad8772b88d06e22840387f"
+    },
+    "Util.MaynardTao.BFT.TupleIndex": {
+      "raw_sha256": "cc5e5276e274442d8fec7d9913334d974561963a7580095598134112ec2e5bdf",
+      "build_sha256": "cc5e5276e274442d8fec7d9913334d974561963a7580095598134112ec2e5bdf"
+    }
+  }
+}
