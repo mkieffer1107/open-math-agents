@@ -8,6 +8,8 @@ $$
 $$
 In particular, a forest of factor incidences gives a cover with at most $n$ sites. The three-input centered prime triangle [attains the bound](Small/SmallSizes.md) with $\beta=1$ and cost four.
 
+The [constructive implementation](incidence_cover.py) returns selected sites and the cycle-rank bound for any finite input set and positive interval start. It also checks integer divisibility and the claimed site count. The implementation was tested on 6,465 intervals.
+
 **Corollary.** If each input involves at most two primes that occur in other inputs, then $\tau(A,I)\le2n$. All exponents are arbitrary, and each input may have any number of additional private prime factors. The leading constant two is sharp even within the subclass of semiprimes, by the [exact semiprime formula](AllSizes.md). Thus the conjectured leading constant in Erdős–Surányi holds for this entire class. [The unrestricted question](https://www.erdosproblems.com/708)
 
 ## Matching the powers of each prime
