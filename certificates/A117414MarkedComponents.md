@@ -54,11 +54,18 @@ $$
 =\sum_{j=0}^{n}\binom{2n}{2j}E_{2n-2j}(u-1)^j.
 $$
 
-To compare with the OEIS triangle, put $B_n=(2n)!/2^n$ and $F(z)=\sum_{n\ge0}z^n/B_n$. André's classical generating function gives $\sum_{m\ge0} E_{2m}t^{2m}/(2m)!=1/\cos t$. Consequently $\sum_{m\ge0}E_{2m}z^m/B_m=1/F(-z)$. Since $B_n/(B_j B_{n-j})=\binom{2n}{2j}$, the row formula gives
+To compare with the OEIS triangle, put $B_n=(2n)!/2^n$ and introduce two formal series,
+
+$$
+F(z)=\sum_{n\ge0}\frac{z^n}{B_n},\qquad
+U(z)=\sum_{m\ge0}\frac{E_{2m}z^m}{B_m}.
+$$
+
+Since $B_n/(B_j B_{n-j})=\binom{2n}{2j}$, summing the row formula over $n$ gives
 
 $$
 \sum_{n\ge0}\frac{z^n}{B_n}\sum_{k=0}^n C_{n,k}u^k
-=\frac{F((u-1)z)}{F(-z)}.
+=U(z)F((u-1)z).
 $$
 
-This is the bivariate generating function defining the entries in Critzer's formula for A117414, which proves the theorem. [OEIS A117414](https://oeis.org/A117414) · [Richard P. Stanley, *A Survey of Alternating Permutations*, Theorem 1.1](https://math.mit.edu/~rstan/papers/altperm.pdf)
+Set $u=0$. Every nonempty alternating word has a first component, and the empty word contributes one. The left side is therefore $1$, so $U(z)F(-z)=1$. Substitution gives $F((u-1)z)/F(-z)$ for the bivariate series. This is the defining series for A117414, which proves the proposed interpretation in every row. [OEIS A117414](https://oeis.org/A117414)
