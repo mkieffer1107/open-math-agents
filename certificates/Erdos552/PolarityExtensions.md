@@ -2,7 +2,13 @@
 
 Let $P$ be a projective plane of order $q$ with a polarity $v\mapsto v^\perp$. Its simple polarity graph has the points as vertices and joins distinct points $v,w$ when $w\in v^\perp$. Consider a graph $G$ obtained by retaining all the original vertices, deleting any collection of original edges, and adjoining $s\ge1$ new vertices with arbitrary incident edges. Assume that $G$ is $C_4$-free and has minimum degree at least $q$.
 
-**Theorem.** If a new vertex has $h$ old neighbors, then
+**Quadratic obstruction.** For $q\ge4$, every such extension satisfies
+
+$$ \boxed{\displaystyle s\ge \frac{(q-4)^2}{4}-\frac{10}{3}.} $$
+
+In particular every family of these extensions with growing plane order satisfies $\liminf s/q^2\ge1/4$. Plane orders $9,11,13$ require at least $3,9,17$ added vertices, respectively. The proof below also gives a sharper single-vertex obstruction at $q=8$.
+
+**A bound for one new neighborhood.** If a new vertex has $h$ old neighbors, then
 
 $$ h(h-7)\ \le\ 3\left(s-1+\binom{s}{2}\right). $$
 
@@ -45,42 +51,38 @@ An order-nine plane has 91 points. The second row therefore excludes the 93-vert
 
 ## A bound coupling all the new vertices
 
-Let $X$ be the set of new vertices. For $x\in X$ let $h_x$ and $t_x$ be its numbers of old and new neighbors, respectively. A joint bound is
+Let $X$ be the set of new vertices. For each $x\in X$, write $L_x$ for its old neighborhood and write $h_x,t_x$ for its numbers of old and new neighbors, respectively. We claim
 
-$$ \sum_{x\in X} h_x(h_x-7)\ \le\ 9\left(\binom{s}{2}-\sum_{x\in X}\binom{t_x}{2}\right). $$
+$$ \sum_{x\in X} h_x(h_x-7)\ \le\ 6\left(\binom{s}{2}-\sum_{x\in X}\binom{t_x}{2}\right). $$
 
-To prove this, let $L_x$ be the old neighborhood of $x$. For each old $v$ let $E_v$ be the set of original incidences lost at $v$, identified with their other old endpoints, and put $K_v=|E_v|\le1+j_v$. Define $e_{vx}=|E_v\cap L_x|$ and $m_{vx}=|v^\perp\cap L_x|$. At most one neighbor in $L_x$ survives, so $m_{vx}\le 1+e_{vx}$. The sets $E_v\cap L_x$, with $v$ fixed and $x$ varying, share at most one point pairwise. A pair of distinct old points could otherwise be joined to the same two new vertices. Thus
+For each old vertex $v$ let $E_v$ be the set of old points corresponding to original incidences lost at $v$, including the absolute loop when present. Set $K_v=|E_v|\le1+j_v$, $e_{vx}=|E_v\cap L_x|$ and $m_{vx}=|v^\perp\cap L_x|$. At most one neighbor in $L_x$ survives, so $m_{vx}\le1+e_{vx}$. For fixed $v$, an unordered pair of distinct points of $E_v$ can occur in at most one $L_x$, since two old points cannot both neighbor the same two new vertices. Thus
 
-$$ \sum_{x\in X}\binom{e_{vx}}2\le\binom{K_v}2. $$
+$$ \sum_{x\in X}e_{vx}(e_{vx}-1)\le K_v(K_v-1). $$
 
-For $e=e_{vx}\le2$ one has $2\binom{m_{vx}}2\le 3e$. For $e\ge3$ the excess over $3e$ is at most $e(e-2)$. When $K=K_v\ge3$ and $3\le e\le K$,
+Every pair of points of $L_x$ lies on a unique polar line. Furthermore, each lost incidence ending at $u$ contributes to $e_{vx}$ at exactly the $j_u$ new neighbors of $u$. Polarity exchanges the endpoints of each lost incidence, giving $\sum_{v,x}e_{vx}=\sum_u j_u K_u$. We can therefore sum $m_{vx}(m_{vx}-1)\le e_{vx}(e_{vx}-1)+2e_{vx}$ to obtain
 
-$$ e(e-2)\le 2\frac{K-2}{K-1}\binom e2 . $$
+$$
+\begin{aligned}
+\sum_x h_x(h_x-1)
+&\le \sum_v\bigl(K_v(K_v-1)+2j_vK_v\bigr)\\
+&\le 3\sum_v j_v(j_v+1)
+ = 6B+6\sum_x h_x,
+\qquad B=\sum_v\binom{j_v}{2}.
+\end{aligned}
+$$
 
-The pair bound shows that the total excess at $v$ is at most $K(K-2)$. Since $K\le j_v+1$ and $j_v\ge2$ here, this is at most $3\binom{j_v}{2}$ by $(j_v-1)(j_v-2)\ge0$. For $K\le2$ the excess is zero. Summing over $v$, and using the unique polar line through each pair in $L_x$, gives
+Each pair of new vertices has at most one common neighbor among all the old and new vertices together. Hence $B+\sum_x\binom{t_x}{2}\le\binom{s}{2}$, proving the joint bound.
 
-$$ \sum_x h_x(h_x-1)\le3\sum_{v,x} e_{vx} + 3B,\qquad B=\sum_v\binom{j_v}{2}. $$
+## The quadratic obstruction
 
-Each lost incidence ending at $u$ is counted $j_u$ times. Polarity exchanges its two endpoints, so $\sum_{v,x}e_{vx}=\sum_u j_u K_u\le\sum_u j_u(1+j_u)=2\sum_x h_x+2B$. A pair of new vertices has at most one common neighbor among all the old and new vertices together, which gives $B+\sum_x\binom{t_x}{2}\le\binom{s}{2}$. These two observations give the joint bound.
+Write $b$ and $a$ for the means of $h_x$ and $t_x$ over the new vertices. The joint bound and the mean-square inequality give
 
-**Six extension orders at $q=11$.** Suppose $1\le s\le6$. Then $h_x\ge11-t_x\ge6$. The function $h(h-7)$ is increasing there. Substituting the lower bound on each $h_x$ and writing $a$ for the average of the $t_x$ gives, by the mean-square inequality,
+$$ (b-7/2)^2+3(a-1/2)^2\le 3(s-1)+13. $$
 
-$$ 44-\frac{39}{2}a+\frac{11}{2}a^2 \ \le\ \frac{9}{2}(s-1)\ \le\ \frac{45}{2}. $$
+The new vertices have mean degree $a+b\ge q\ge4$. Weighted Cauchy–Schwarz gives
 
-The left side has minimum $44-1521/88=2351/88>45/2$. This contradiction excludes every extension with one through six new vertices. In particular an order-eleven polarity graph cannot be expanded by these operations to any of the proposed graphs for $n=123$ through $128$. An independently known graph at $n=127$ belongs to a different construction. [Published $n=127$ certificate](https://github.com/jleguina/open-math-agents/blob/20aac5653aec618e7112b72413fc40564d75a44b/notes/Erdos552/certs/cert_n127_N138.txt)
+$$ (q-4)^2\le ((b-7/2)+(a-1/2))^2\le \frac43\left((b-7/2)^2+3(a-1/2)^2\right). $$
 
-## A quadratic lower bound on the number of added vertices
+Combining and rearranging proves $s\ge(q-4)^2/4-10/3$. In particular one cannot expand an order-eleven polarity graph by these operations to any of the proposed graphs for $n=123$ through $130$, including the gap at $n=128$. An independently known graph at $n=127$ comes from a different construction. [Published $n=127$ certificate](https://github.com/jleguina/open-math-agents/blob/20aac5653aec618e7112b72413fc40564d75a44b/notes/Erdos552/certs/cert_n127_N138.txt)
 
-For every $q\ge4$ these extensions obey
-
-$$ \boxed{\displaystyle s\ge \frac{2}{11}(q-4)^2-\frac{71}{36}.} $$
-
-In particular every family of such extensions of growing plane order satisfies $\liminf s/q^2\ge2/11$. To see this, write $b$ and $a$ for the means of $h_x$ and $t_x$ over the new vertices. The joint inequality and the mean-square inequality give
-
-$$ (b-7/2)^2+\frac92(a-1/2)^2\le \frac92(s-1)+\frac{107}{8}. $$
-
-The new vertices have mean degree $a+b\ge q\ge4$. Weighted Cauchy–Schwarz therefore gives
-
-$$ (q-4)^2\le ((b-7/2)+(a-1/2))^2\le \frac{11}{9}\left((b-7/2)^2+\frac92(a-1/2)^2\right). $$
-
-Combining and rearranging proves the claim. For plane orders $9,11,13$ this forces at least $3,7,13$ added vertices, respectively.
+A related one-vertex result bounds the net edge gain when a diameter-two graph is modified by deleting old edges and attaching a single vertex. Equation (4) of Lemma 2.3 gives a net gain of at most two edges. The quadratic obstruction above uses the minimum degree and counts the neighborhoods of all new vertices together. [*Four-cycles one edge above the extremal threshold*, Lemma 2.3](https://hub.valency.io/works/W_f7998n5n)
