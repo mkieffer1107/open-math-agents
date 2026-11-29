@@ -18,6 +18,10 @@ The same extremum holds when the inputs are products of two elements of a pairwi
 
 An independent elementary proof and explicit matching intervals and covers are available for the first ten values. The larger construction supplies, for example, an 11-input instance of cost 15 and a 20-input instance of cost 30. [First ten examples](Small/SmallSizes.md) · [11 inputs](example-11.json) · [20 inputs](example-20.json) · [Construction and verifier](witness.py)
 
+The unrestricted values at three, four and five inputs were already known. Erdős and Surányi obtained the three-input value, and Tripodo proved the matching unrestricted upper bounds at four and five. The explicit small examples here attain those values with semiprimes. [Tripodo, *Sharp finite cases of the Erdős–Surányi interval-product problem*](https://hexagonmath.org/pdf/2611.00694v1)
+
+The exact formula extends to inputs with [arbitrary private factors and one shared base](PrivateFactors.md). For completely arbitrary input integers, the [incidence-graph theorem](IncidenceRank.md) bounds each individual instance by its number of inputs plus the cycle rank of its prime incidence graph. The [Lean proof packet](Lean/README.md) verifies the interval-cover construction and an explicit 43-input lower bound.
+
 ## Why forests bound the cost
 
 The [interval argument and two-group construction](../Erdos708SemiprimeCover.md) contain the details needed here. Represent each product of distinct basis elements by an edge. Place a loop for each input square. A vertex is small if its square is at most $\max A$. Large vertices form an independent set. Take any forest of ordinary edges. It saves one interval site per edge, plus one per loop vertex, plus one for each other small vertex for which at least two incident ordinary edges lie outside the forest. The argument works even if different edges choose the same interval multiple. Let $S$ denote the largest saving from this rule. The interval cost is at most $2n-S$. Put $f(x)=(x+3/2)^2/6$.
