@@ -29,3 +29,7 @@ $$
 $$
 
 For the corollary, work by connected component. A component with one input has bound one. In a component with $n_i\ge2$ inputs there is at least one shared prime. Each private prime contributes equally to $E$ and $v$, so the component bound is its number of shared incidences minus its number of shared primes plus one. This is at most $2n_i$ under the hypothesis. Summation proves the claim. More generally, the same argument directly proves the $2n$ bound for every instance with $\beta\le n$.
+
+## Combining primes with nested factors
+
+More generally partition all support primes into blocks $C$ such that, for each block, the integers $d_C(a)=\prod_{p\in C}p^{v_p(a)}$ for $a\in A$ form a divisibility chain. Replace the prime vertices by these blocks and retain the incidences with $d_C(a)>1$. The bound $n+\beta$ holds for the cycle rank of this smaller graph as well. Indeed each token now requires a multiple of $d_C(a)$. Its possible sites are nested by the chain condition, and the number of tokens requiring a multiple of a given chain element $d>1$ is at most $\lfloor M/d\rfloor$, by counting their distinct original inputs. The forest counting argument applies unchanged, and disjoint prime supports allow the block contributions to multiply. For example, if all inputs are powers of the same composite integer, one block suffices and the bound gives $n$.
