@@ -1,0 +1,918 @@
+{
+  "source_sha256": {
+    "Erdos470DeficiencySixShellCheck.cpp": "6cab427e32c8126babb19b3d2082dfc051d3cea1723e928b419cb4e26a797336",
+    "Erdos470DeficiencySixShellAudit.py": "320cf534aefa406c400d138c03ff39648da7c7c5e3e5593edbeec3d5d506afcf"
+  },
+  "seed_cases": {
+    "315": {
+      "first_primes": [
+        631,
+        641,
+        643,
+        647,
+        653,
+        659,
+        661,
+        673,
+        677,
+        683,
+        691,
+        701
+      ],
+      "total_six_prime_prefixes": 414517,
+      "small_excess_hits_squarefree": 0,
+      "small_excess_hits_repeated": 0,
+      "terminal_prime_hits": 0,
+      "rows": [
+        {
+          "shard": 0,
+          "prefixes": [
+            0,
+            1,
+            15,
+            150,
+            1278,
+            11971,
+            0
+          ],
+          "six_prime_prefixes": 153473
+        },
+        {
+          "shard": 1,
+          "prefixes": [
+            0,
+            1,
+            14,
+            128,
+            999,
+            8393,
+            0
+          ],
+          "six_prime_prefixes": 98630
+        },
+        {
+          "shard": 2,
+          "prefixes": [
+            0,
+            1,
+            13,
+            110,
+            799,
+            6153,
+            0
+          ],
+          "six_prime_prefixes": 66924
+        },
+        {
+          "shard": 3,
+          "prefixes": [
+            0,
+            1,
+            12,
+            92,
+            625,
+            4314,
+            0
+          ],
+          "six_prime_prefixes": 42576
+        },
+        {
+          "shard": 4,
+          "prefixes": [
+            0,
+            1,
+            10,
+            73,
+            464,
+            2882,
+            0
+          ],
+          "six_prime_prefixes": 25285
+        },
+        {
+          "shard": 5,
+          "prefixes": [
+            0,
+            1,
+            9,
+            58,
+            333,
+            1861,
+            0
+          ],
+          "six_prime_prefixes": 14214
+        },
+        {
+          "shard": 6,
+          "prefixes": [
+            0,
+            1,
+            8,
+            45,
+            236,
+            1190,
+            0
+          ],
+          "six_prime_prefixes": 7743
+        },
+        {
+          "shard": 7,
+          "prefixes": [
+            0,
+            1,
+            7,
+            33,
+            144,
+            644,
+            0
+          ],
+          "six_prime_prefixes": 3406
+        },
+        {
+          "shard": 8,
+          "prefixes": [
+            0,
+            1,
+            5,
+            22,
+            87,
+            347,
+            0
+          ],
+          "six_prime_prefixes": 1533
+        },
+        {
+          "shard": 9,
+          "prefixes": [
+            0,
+            1,
+            4,
+            14,
+            45,
+            154,
+            0
+          ],
+          "six_prime_prefixes": 564
+        },
+        {
+          "shard": 10,
+          "prefixes": [
+            0,
+            1,
+            3,
+            7,
+            18,
+            48,
+            0
+          ],
+          "six_prime_prefixes": 150
+        },
+        {
+          "shard": 11,
+          "prefixes": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            9,
+            0
+          ],
+          "six_prime_prefixes": 19
+        },
+        {
+          "shard": 12,
+          "prefixes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "six_prime_prefixes": 0
+        },
+        {
+          "shard": 13,
+          "prefixes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "six_prime_prefixes": 0
+        },
+        {
+          "shard": 14,
+          "prefixes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "six_prime_prefixes": 0
+        },
+        {
+          "shard": 15,
+          "prefixes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "six_prime_prefixes": 0
+        }
+      ]
+    },
+    "1155": {
+      "first_primes": [
+        2309,
+        2311,
+        2333,
+        2339,
+        2341,
+        2347,
+        2351,
+        2357,
+        2371,
+        2377,
+        2381,
+        2383,
+        2389,
+        2393,
+        2399,
+        2411,
+        2417,
+        2423,
+        2437,
+        2441,
+        2447,
+        2459,
+        2467,
+        2473,
+        2477,
+        2503,
+        2521,
+        2531,
+        2539,
+        2543,
+        2549,
+        2551,
+        2557,
+        2579,
+        2591,
+        2593,
+        2609,
+        2617,
+        2621,
+        2633,
+        2647,
+        2657,
+        2659,
+        2663,
+        2671,
+        2677
+      ],
+      "total_six_prime_prefixes": 619787732,
+      "small_excess_hits_squarefree": 0,
+      "small_excess_hits_repeated": 0,
+      "terminal_prime_hits": 0,
+      "rows": [
+        {
+          "shard": 0,
+          "prefixes": [
+            0,
+            1,
+            57,
+            2024,
+            61345,
+            1899706,
+            0
+          ],
+          "six_prime_prefixes": 77853905
+        },
+        {
+          "shard": 1,
+          "prefixes": [
+            0,
+            1,
+            56,
+            1949,
+            57946,
+            1757784,
+            0
+          ],
+          "six_prime_prefixes": 70240872
+        },
+        {
+          "shard": 2,
+          "prefixes": [
+            0,
+            1,
+            54,
+            1837,
+            52964,
+            1558761,
+            0
+          ],
+          "six_prime_prefixes": 59932751
+        },
+        {
+          "shard": 3,
+          "prefixes": [
+            0,
+            1,
+            53,
+            1758,
+            49615,
+            1427207,
+            0
+          ],
+          "six_prime_prefixes": 53395413
+        },
+        {
+          "shard": 4,
+          "prefixes": [
+            0,
+            1,
+            52,
+            1688,
+            46698,
+            1315237,
+            0
+          ],
+          "six_prime_prefixes": 47972013
+        },
+        {
+          "shard": 5,
+          "prefixes": [
+            0,
+            1,
+            51,
+            1613,
+            43595,
+            1199088,
+            0
+          ],
+          "six_prime_prefixes": 42496115
+        },
+        {
+          "shard": 6,
+          "prefixes": [
+            0,
+            1,
+            50,
+            1542,
+            40757,
+            1095419,
+            0
+          ],
+          "six_prime_prefixes": 37751576
+        },
+        {
+          "shard": 7,
+          "prefixes": [
+            0,
+            1,
+            49,
+            1470,
+            37917,
+            993960,
+            0
+          ],
+          "six_prime_prefixes": 33242168
+        },
+        {
+          "shard": 8,
+          "prefixes": [
+            0,
+            1,
+            48,
+            1383,
+            34736,
+            883767,
+            0
+          ],
+          "six_prime_prefixes": 28533155
+        },
+        {
+          "shard": 9,
+          "prefixes": [
+            0,
+            1,
+            46,
+            1318,
+            32196,
+            798642,
+            0
+          ],
+          "six_prime_prefixes": 25018976
+        },
+        {
+          "shard": 10,
+          "prefixes": [
+            0,
+            1,
+            45,
+            1255,
+            29885,
+            723033,
+            0
+          ],
+          "six_prime_prefixes": 21993038
+        },
+        {
+          "shard": 11,
+          "prefixes": [
+            0,
+            1,
+            44,
+            1194,
+            27795,
+            655595,
+            0
+          ],
+          "six_prime_prefixes": 19369425
+        },
+        {
+          "shard": 12,
+          "prefixes": [
+            0,
+            1,
+            43,
+            1134,
+            25596,
+            586854,
+            0
+          ],
+          "six_prime_prefixes": 16776144
+        },
+        {
+          "shard": 13,
+          "prefixes": [
+            0,
+            1,
+            42,
+            1073,
+            23603,
+            526084,
+            0
+          ],
+          "six_prime_prefixes": 14556625
+        },
+        {
+          "shard": 14,
+          "prefixes": [
+            0,
+            1,
+            41,
+            1011,
+            21611,
+            467413,
+            0
+          ],
+          "six_prime_prefixes": 12488664
+        },
+        {
+          "shard": 15,
+          "prefixes": [
+            0,
+            1,
+            39,
+            948,
+            19501,
+            407283,
+            0
+          ],
+          "six_prime_prefixes": 10460581
+        },
+        {
+          "shard": 16,
+          "prefixes": [
+            0,
+            1,
+            38,
+            892,
+            17760,
+            359167,
+            0
+          ],
+          "six_prime_prefixes": 8898081
+        },
+        {
+          "shard": 17,
+          "prefixes": [
+            0,
+            1,
+            37,
+            835,
+            16134,
+            315337,
+            0
+          ],
+          "six_prime_prefixes": 7524813
+        },
+        {
+          "shard": 18,
+          "prefixes": [
+            0,
+            1,
+            36,
+            774,
+            14331,
+            269400,
+            0
+          ],
+          "six_prime_prefixes": 6155020
+        },
+        {
+          "shard": 19,
+          "prefixes": [
+            0,
+            1,
+            35,
+            725,
+            12985,
+            235744,
+            0
+          ],
+          "six_prime_prefixes": 5187388
+        },
+        {
+          "shard": 20,
+          "prefixes": [
+            0,
+            1,
+            33,
+            678,
+            11660,
+            203894,
+            0
+          ],
+          "six_prime_prefixes": 4305838
+        },
+        {
+          "shard": 21,
+          "prefixes": [
+            0,
+            1,
+            32,
+            623,
+            10265,
+            172045,
+            0
+          ],
+          "six_prime_prefixes": 3467627
+        },
+        {
+          "shard": 22,
+          "prefixes": [
+            0,
+            1,
+            31,
+            572,
+            9081,
+            146083,
+            0
+          ],
+          "six_prime_prefixes": 2814348
+        },
+        {
+          "shard": 23,
+          "prefixes": [
+            0,
+            1,
+            30,
+            530,
+            8042,
+            123918,
+            0
+          ],
+          "six_prime_prefixes": 2280501
+        },
+        {
+          "shard": 24,
+          "prefixes": [
+            0,
+            1,
+            29,
+            492,
+            7100,
+            104906,
+            0
+          ],
+          "six_prime_prefixes": 1841392
+        },
+        {
+          "shard": 25,
+          "prefixes": [
+            0,
+            1,
+            27,
+            434,
+            5874,
+            81299,
+            0
+          ],
+          "six_prime_prefixes": 1337059
+        },
+        {
+          "shard": 26,
+          "prefixes": [
+            0,
+            1,
+            25,
+            391,
+            4950,
+            64381,
+            0
+          ],
+          "six_prime_prefixes": 999767
+        },
+        {
+          "shard": 27,
+          "prefixes": [
+            0,
+            1,
+            24,
+            350,
+            4247,
+            52159,
+            0
+          ],
+          "six_prime_prefixes": 769181
+        },
+        {
+          "shard": 28,
+          "prefixes": [
+            0,
+            1,
+            22,
+            315,
+            3630,
+            42180,
+            0
+          ],
+          "six_prime_prefixes": 590254
+        },
+        {
+          "shard": 29,
+          "prefixes": [
+            0,
+            1,
+            21,
+            286,
+            3124,
+            34300,
+            0
+          ],
+          "six_prime_prefixes": 455352
+        },
+        {
+          "shard": 30,
+          "prefixes": [
+            0,
+            1,
+            20,
+            257,
+            2648,
+            27239,
+            0
+          ],
+          "six_prime_prefixes": 340997
+        },
+        {
+          "shard": 31,
+          "prefixes": [
+            0,
+            1,
+            19,
+            232,
+            2252,
+            21711,
+            0
+          ],
+          "six_prime_prefixes": 255368
+        },
+        {
+          "shard": 32,
+          "prefixes": [
+            0,
+            1,
+            18,
+            203,
+            1867,
+            16651,
+            0
+          ],
+          "six_prime_prefixes": 181311
+        },
+        {
+          "shard": 33,
+          "prefixes": [
+            0,
+            1,
+            16,
+            166,
+            1419,
+            11522,
+            0
+          ],
+          "six_prime_prefixes": 112802
+        },
+        {
+          "shard": 34,
+          "prefixes": [
+            0,
+            1,
+            15,
+            140,
+            1108,
+            8290,
+            0
+          ],
+          "six_prime_prefixes": 73575
+        },
+        {
+          "shard": 35,
+          "prefixes": [
+            0,
+            1,
+            14,
+            121,
+            889,
+            6182,
+            0
+          ],
+          "six_prime_prefixes": 49959
+        },
+        {
+          "shard": 36,
+          "prefixes": [
+            0,
+            1,
+            12,
+            94,
+            638,
+            4074,
+            0
+          ],
+          "six_prime_prefixes": 29052
+        },
+        {
+          "shard": 37,
+          "prefixes": [
+            0,
+            1,
+            11,
+            76,
+            466,
+            2723,
+            0
+          ],
+          "six_prime_prefixes": 17471
+        },
+        {
+          "shard": 38,
+          "prefixes": [
+            0,
+            1,
+            10,
+            61,
+            335,
+            1784,
+            0
+          ],
+          "six_prime_prefixes": 10282
+        },
+        {
+          "shard": 39,
+          "prefixes": [
+            0,
+            1,
+            8,
+            45,
+            216,
+            1013,
+            0
+          ],
+          "six_prime_prefixes": 5152
+        },
+        {
+          "shard": 40,
+          "prefixes": [
+            0,
+            1,
+            7,
+            31,
+            123,
+            509,
+            0
+          ],
+          "six_prime_prefixes": 2263
+        },
+        {
+          "shard": 41,
+          "prefixes": [
+            0,
+            1,
+            5,
+            20,
+            69,
+            243,
+            0
+          ],
+          "six_prime_prefixes": 948
+        },
+        {
+          "shard": 42,
+          "prefixes": [
+            0,
+            1,
+            4,
+            13,
+            37,
+            113,
+            0
+          ],
+          "six_prime_prefixes": 384
+        },
+        {
+          "shard": 43,
+          "prefixes": [
+            0,
+            1,
+            3,
+            7,
+            16,
+            37,
+            0
+          ],
+          "six_prime_prefixes": 110
+        },
+        {
+          "shard": 44,
+          "prefixes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            7,
+            0
+          ],
+          "six_prime_prefixes": 15
+        },
+        {
+          "shard": 45,
+          "prefixes": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "six_prime_prefixes": 1
+        },
+        {
+          "shard": 46,
+          "prefixes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "six_prime_prefixes": 0
+        },
+        {
+          "shard": 47,
+          "prefixes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "six_prime_prefixes": 0
+        }
+      ]
+    }
+  }
+}
