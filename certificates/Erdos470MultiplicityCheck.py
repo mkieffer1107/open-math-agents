@@ -12,6 +12,11 @@ from Erdos470SquarefreeCheck import Run, possible_prime
 
 
 class PatternRun(Run):
+    def __init__(self, tag, least_prime=3, prefix=()):
+        super().__init__(tag)
+        self.least_prime = least_prime
+        self.prefix = prefix
+
     def visit_pattern(self, primes, m, s, divisors, exponents):
         # Every proper divisor of a minimal odd weird number is deficient.
         assert s < 2*m and exponents
@@ -40,9 +45,18 @@ class PatternRun(Run):
                 self.leftovers.append((primes, q, e, 'unresolved'))
             return
         k = len(exponents)
-        p = max(primes[-1][0]+2 if primes else 3, s//(2*m-s)+1) | 1
+        lower = max(primes[-1][0]+2 if primes else self.least_prime,
+                    s//(2*m-s)+1)
+        if len(primes) < len(self.prefix):
+            p = self.prefix[len(primes)]
+            if p < lower:
+                return
+            upper = p
+        else:
+            p = lower | 1
+            upper = None
         e = exponents[0]
-        while s*p**k > 2*m*(p-1)**k:
+        while (upper is None or p <= upper) and s*p**k > 2*m*(p-1)**k:
             if possible_prime(p):
                 pe = p**e
                 ns = s*((p*pe-1)//(p-1))
@@ -56,13 +70,22 @@ class PatternRun(Run):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('exponents', type=int, nargs='+')
+    selection = parser.add_mutually_exclusive_group()
+    selection.add_argument('--least-prime', type=int, default=3)
+    selection.add_argument('--prefix', type=int, nargs='+', default=())
     args = parser.parse_args()
     es = tuple(args.exponents)
     if len(es) < 2 or min(es) < 1:
         parser.error('Supply at least two positive exponents')
-    run = PatternRun('pattern')
+    if args.least_prime < 3:
+        parser.error('The lower bound on the least prime must be at least 3')
+    if (len(args.prefix) > len(es)-2 or any(p < 3 or p%2 == 0 for p in args.prefix)
+            or any(a >= b for a,b in zip(args.prefix,args.prefix[1:]))):
+        parser.error('Supply a strictly increasing odd prefix leaving at least two bases')
+    run = PatternRun('pattern', args.least_prime, tuple(args.prefix))
     run.visit_pattern([], 1, 1, [1], es)
     print(json.dumps(dict(exponents=es, counts=dict(run.stats),
+                          least_prime=args.least_prime, prefix=args.prefix,
                           unresolved=run.leftovers)))
     if run.leftovers:
         raise SystemExit(1)

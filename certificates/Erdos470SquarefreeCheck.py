@@ -11,7 +11,7 @@ q(d+y)=z with y,z subset sums of divisors of m: take the complement
 of z among those divisors and add q times the subset for y.
 """
 import argparse
-from functools import cache
+from functools import lru_cache
 from math import gcd
 import json
 from collections import Counter
@@ -67,7 +67,7 @@ def subset_intervals(divisors):
     return reached
 
 
-@cache
+@lru_cache(maxsize=131072)
 def possible_prime(q):
     """One-sided filter. Every genuine prime passes, even if composites also pass."""
     if q<2: return False
@@ -76,7 +76,7 @@ def possible_prime(q):
     return all(pow(a,q-1,q)==1 for a in (2,3,5,7))
 
 
-@cache
+@lru_cache(maxsize=131072)
 def lucas_prime(q):
     """Verify Lucas certificates. Candidate factors are untrusted."""
     if q<2: return False
@@ -91,7 +91,7 @@ def lucas_prime(q):
     return True
 
 
-@cache
+@lru_cache(maxsize=16384)
 def verified_factor(value):
     factors=tuple(factor_candidates(value))
     assert value>0 and prod(p**e for p,e in factors)==value
@@ -240,18 +240,26 @@ class Run:
                     mask=(1<<b0)-1
                     for f in divisors:
                         if f<b0: bits=(bits | (bits<<f)) & mask
-                    for excess in range(1,b0):
+                    # The excess is divisible by gcd(s, m) and is 2 mod 4.
+                    # Both factors of the two-prime identity contain this
+                    # odd gcd, so factor the smaller normalized integer.
+                    g = gcd(s,m)
+                    reduced_s, reduced_d = s//g, d//g
+                    self.stats['excess_residue_positions'] += (b0+1)//4
+                    for excess in range(2*g,b0,4*g):
                         if (bits>>excess)&1: continue
-                        if (excess+2*m)%4: continue
-                        value=s*(s+d)-d*excess
+                        value = reduced_s*(reduced_s+reduced_d)-reduced_d*(excess//g)
                         self.stats['excess_factorizations']+=1
                         fs=verified_factor(value)
                         choices=[1]
                         for prime,e in fs:
                             choices=[u*prime**i for u in choices for i in range(e+1)]
                         for f in choices:
-                            if f*f>=value or (f+s)%d or (value//f+s)%d: continue
-                            p,q=(f+s)//d,(value//f+s)//d
+                            if (f*f >= value or (f+reduced_s)%reduced_d
+                                    or (value//f+reduced_s)%reduced_d):
+                                continue
+                            p = (f+reduced_s)//reduced_d
+                            q = (value//f+reduced_s)//reduced_d
                             if any(l<=p<=h for l,h in covered) and possible_prime(p) and possible_prime(q):
                                 self.stats['weird_witnesses']+=1
                                 self.leftovers.append((primes,p,q,excess,'odd weird'))

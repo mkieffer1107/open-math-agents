@@ -17,15 +17,32 @@ The standalone verifier completed the entire tree in 10,271 regions, with 2,386 
 
 ## Restrictions on all six-prime cases
 
-Every hypothetical odd weird number with exactly six distinct prime factors is divisible by at least one of **15, 231, 273, 357**. To see this, if the first prime were at least 5, its abundancy would be less than the product of $p/(p-1)$ over $5,7,11,13,17,19$, which is less than 2. If the first were 3 and the second at least 13, the product for $3,13,17,19,23,29$ would again be less than 2. The preceding proof rules out a second prime of 11. The second prime is consequently 5 or 7.
+Every hypothetical odd weird number with exactly six distinct prime factors is divisible by at least one of **15, 231, 273**. If the first prime were at least 5, its abundancy would be less than the product of $p/(p-1)$ over $5,7,11,13,17,19$, which is less than 2. If the first were 3 and the second at least 13, the product for $3,13,17,19,23,29$ would again be less than 2. The preceding proof rules out a second prime of 11. The second prime is consequently 5 or 7.
 
-If the second prime is 7 and the third is at least 31, the limiting abundancy is at most $(3/2)(7/6)(31/30)^4<2$, since $7\cdot31^4=6{,}464{,}647<6{,}480{,}000=8\cdot30^4$. For the remaining upper three possibilities the same exponent-region verifier completed the following checks. Thus when the second prime is 7, the third is 11, 13, or 17. All these statements allow arbitrary exponents.
+If the second prime is 7 and the third is at least 31, the limiting abundancy is at most $(3/2)(7/6)(31/30)^4<2$, since $7\cdot31^4=6{,}464{,}647<6{,}480{,}000=8\cdot30^4$. The exponent-region verifier excludes all four intervening possibilities. Thus when the second prime is 7, the third is 11 or 13. All these statements allow arbitrary exponents.
 
 | First three bases | Regions checked | Pseudoperfect minima | Unresolved |
 | --- | ---: | ---: | ---: |
+| 3, 7, 17 | 71,278 | 16,593 | 0 |
 | 3, 7, 19 | 30,001 | 6,888 | 0 |
 | 3, 7, 23 | 382 | 77 | 0 |
 | 3, 7, 29 | 2 | 0 | 0 |
+
+When the two smallest primes are 3 and 5, the third is at most 37. If it is at least 59, the four remaining primes are bounded below by 59, 61, 67 and 71 in order. Their limiting Euler factors, together with those of 3 and 5, give an abundancy ratio below 2 because
+
+$$
+15\cdot59\cdot61\cdot67\cdot71=256{,}806{,}645
+<257{,}241{,}600=16\cdot58\cdot60\cdot66\cdot70.
+$$
+
+The same verifier excludes the four possible third primes strictly between 37 and 59.
+
+| First three bases | Regions checked | Pseudoperfect minima | Unresolved |
+| --- | ---: | ---: | ---: |
+| 3, 5, 41 | 64,200 | 15,014 | 0 |
+| 3, 5, 43 | 24,450 | 5,524 | 0 |
+| 3, 5, 47 | 4,657 | 930 | 0 |
+| 3, 5, 53 | 669 | 122 | 0 |
 
 ## Reproduction
 
@@ -33,5 +50,6 @@ The following command uses only Python's standard library. Its candidate-base fi
 
 ~~~sh
 python3 Erdos470SixPrimeCheck.py 11
-for p in 19 23 29; do python3 Erdos470SixPrimeCheck.py 7 "$p" || exit 1; done
+for p in 17 19 23 29; do python3 Erdos470SixPrimeCheck.py 7 "$p" || exit 1; done
+for p in 41 43 47 53; do python3 Erdos470SixPrimeCheck.py 5 "$p" || exit 1; done
 ~~~
