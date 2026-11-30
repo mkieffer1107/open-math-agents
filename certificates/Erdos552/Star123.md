@@ -4,6 +4,8 @@
 
 The [upper-bound proof](HexagonLift.md) rules out a four-cycle-free graph of minimum degree 12 on 135 vertices. The [edge certificate](star123-134.edges) gives the lower bound. It has 134 vertices, 786 edges, minimum degree 11, and at most one common neighbor per pair. Its complement has maximum degree 122, which excludes $K_{1,123}$.
 
+Lean 4.33.1 checked the explicit coloring on 134 vertices. The theorem excludes a red four-cycle and a blue 123-leaf star using the three standard axioms `propext`, `Classical.choice` and `Quot.sound`. Its finite comparisons reduce in the Lean kernel. [Explicit Lean lower-bound proof](Star123.lean)
+
 ## Construction
 
 The [135-row incidence matrix](star123-135-incidence.txt) is symmetric. Each row contains twelve ones. Divide the indices into consecutive triples. Two distinct rows of the same triple have disjoint supports, and two rows from different triples meet in exactly one position. In particular, interpreting off-diagonal ones as edges gives a graph with no four-cycle. Each diagonal one marks an absolute point, which has eleven neighbors after its loop is removed. The other vertices have twelve neighbors.
