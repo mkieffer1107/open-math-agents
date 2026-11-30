@@ -84,8 +84,9 @@ def has_excess(entries,n,s):
 
 
 class Exclusion:
-    def __init__(self,third):
+    def __init__(self,third,support=6):
         self.third=third
+        self.support=support
         self.counts=Counter()
         self.largest=0
         self.unresolved=[]
@@ -105,7 +106,7 @@ class Exclusion:
             return
         num=prod(p if variable else z for (p,_,variable),z in zip(entries,sigma))
         den=prod(p-1 if variable else pe for (p,_,variable),pe in zip(entries,prime_powers))
-        left=6-len(entries)
+        left=self.support-len(entries)
         wild=[i for i,(_,_,variable) in enumerate(entries) if variable]
         def divide_exponent():
             # Maximal missing relative Euler factor, with a different tie-break

@@ -8,6 +8,8 @@ A weird number is abundant and has no subset of its proper divisors summing to i
 
 There are exactly two abundant odd integers coprime to 3 with nine prime factors counted with multiplicity. For the proof, let $r$ be the number of distinct primes, let $P_r$ consist of the first $r$ primes starting at 5, and write $A(P)=\prod_{p\in P}(p+1)/p$. If $r\leq6$, the abundancy ratio is less than $\prod_{p\in P_6}p/(p-1)<2$.
 
+Whalen and Miller had found the smaller of the two integers. Iannucci proved that it is the least odd abundant number coprime to 3. [Iannucci, *On the smallest abundant number not divisible by the first k primes*, Table 1](https://projecteuclid.org/journals/bulletin-of-the-belgian-mathematical-society-simon-stevin/volume-12/issue-1/On-the-smallest-abundant-number-not-divisible-by-the-first/10.36045/bbms/1113318127.pdf)
+
 For $r=7$, either one prime has exponent three or two have exponent two. Increasing an exponent from one to three multiplies its ratio by $1+p^{-2}$. Increasing it from one to two multiplies the ratio by $1+1/(p(p+1))$. Both multipliers decrease in $p$. The two possible upper bounds are therefore $A(P_7)(26/25)$ and $A(P_7)(31/30)(57/56)$, both below 2.
 
 For $r=8$ there is a unique repeated prime. If it exceeds 5, the ratio is at most $A(P_8)(57/56)<2$. If the support differs from $P_8$, the largest prime is at least 31, because $P_8$ contains every eligible prime up to 29. This gives the bound $A((P_8\setminus\{29\})\cup\{31\})(31/30)<2$. The sole remaining case is $P_8$ with 5 repeated. For $r=9$, any support other than $P_9$ has largest prime at least 37 and gives the bound $A((P_9\setminus\{31\})\cup\{37\})<2$.

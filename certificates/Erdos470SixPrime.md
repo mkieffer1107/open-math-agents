@@ -1,6 +1,8 @@
-# A six-prime exclusion for odd weird numbers
+# Exclusions for odd weird numbers with six or seven prime divisors
 
 **If the two smallest prime factors of an odd integer with exactly six distinct prime factors are 3 and 11, that integer cannot be weird.** This holds for arbitrary positive exponents on all six primes.
+
+**Every odd weird number with at most seven distinct prime factors is divisible by 3.** The seven-prime verification also allows arbitrary positive exponents.
 
 Liddy and Riedl established the lower bound of six distinct primes for an odd weird number. Their enumerations and Dickson's earlier finiteness theorem motivate working with a fixed number of prime factors. The present exclusion does not impose a bound on the integer itself. [Liddy, *An algorithm to determine all odd primitive abundant numbers with d prime divisors*](https://ideaexchange.uakron.edu/honors_research_projects/728/)
 
@@ -28,6 +30,8 @@ If the second prime is 7 and the third is at least 31, the limiting abundancy is
 | 3, 7, 23 | 382 | 77 | 0 |
 | 3, 7, 29 | 2 | 0 | 0 |
 
+If the smallest primes are $(3,7,11)$, the exponent of 3 must be at least 9. If they are $(3,7,13)$, the exponent of 3 must be at least 5. These two restrictions come from fixing each smaller exponent of 3 in the verifier and allowing arbitrary exponents on the other five primes.
+
 When the two smallest primes are 3 and 5, the third is at most 37. If it is at least 59, the four remaining primes are bounded below by 59, 61, 67 and 71 in order. Their limiting Euler factors, together with those of 3 and 5, give an abundancy ratio below 2 because
 
 $$
@@ -44,6 +48,10 @@ The same verifier excludes the four possible third primes strictly between 37 an
 | 3, 5, 47 | 4,657 | 930 | 0 |
 | 3, 5, 53 | 669 | 122 | 0 |
 
+## Seven distinct prime factors without 3
+
+If $3$ does not divide an odd integer with seven distinct prime factors, its least five primes are at least $5,7,11,13,17$ in order. If it omits any prime from $5,7,11,13,17,19$, the sixth and seventh primes are at least 23 and 29. The limiting Euler product for $5,7,11,13,17,23,29$ is below 2. Thus any abundant integer in this class has $5,7,11,13,17,19$ as its first six primes. Start the exponent-region verifier with these six fixed bases, each with exponent at least one, and leave the seventh base and all exponents unrestricted. The verifier terminated after checking 999 regions, including 229 pseudoperfect minima and 272 terminal deficiency bounds, with zero unresolved cases.
+
 ## Reproduction
 
 The following command uses only Python's standard library. Its candidate-base filter admits every prime by Fermat's little theorem. Accepting an additional composite in that filter merely creates an extra branch and cannot invalidate a completed negative search. The program exits unsuccessfully if it encounters an unresolved case. [Standalone verifier](Erdos470SixPrimeCheck.py)
@@ -52,4 +60,23 @@ The following command uses only Python's standard library. Its candidate-base fi
 python3 Erdos470SixPrimeCheck.py 11
 for p in 17 19 23 29; do python3 Erdos470SixPrimeCheck.py 7 "$p" || exit 1; done
 for p in 41 43 47 53; do python3 Erdos470SixPrimeCheck.py 5 "$p" || exit 1; done
+for e in 1 2 3 4 5 6 7 8; do
+  python3 Erdos470SixPrimeCheck.py 7 11 --three-exact "$e" || exit 1
+done
+for e in 1 2 3 4; do python3 Erdos470SixPrimeCheck.py 7 13 --three-exact "$e" || exit 1; done
+~~~
+
+The seven-prime result can be reproduced from the same file.
+
+~~~python
+from math import prod
+from Erdos470SixPrimeCheck import Exclusion
+
+core = (5, 7, 11, 13, 17, 19)
+upper_without_19 = core[:-1] + (23, 29)
+assert prod(upper_without_19) < 2 * prod(p - 1 for p in upper_without_19)
+check = Exclusion(None, support=7)
+check.visit([(p, 1, True) for p in core])
+assert not check.unresolved
+print(check.counts)
 ~~~
