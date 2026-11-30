@@ -1,6 +1,6 @@
-# A fourth-prime restriction for nine squarefree factors
+# Fourth- and fifth-prime restrictions for nine squarefree factors
 
-**Every odd squarefree weird number with nine prime factors is divisible by 1155.** The preceding nine-factor proof shows that the first three primes are $3,5,7$. The argument below rules out every fourth prime greater than 11. [Nine-factor restrictions and their replay](Erdos470NinePrime.md)
+**Every odd squarefree weird number with nine prime factors is divisible by 1155, and its fifth prime is at least 1153.** The preceding nine-factor proof shows that the first three primes are $3,5,7$. [Nine-factor restrictions and their replay](Erdos470NinePrime.md)
 
 @Pious1020 verified the overlapping-translates method in Lean and described the role of small deficiencies in its application to 105-divisible numbers. The proof here uses that interval argument with specific starting bands and an exact check for deficiency 6. [Lean sources and problem notes](https://github.com/Pious1020/open-math-agents/tree/erdos470-notes/notes/erdos470) · [Problem desk](https://lefttosolve.com/p/Erdos470.erdos_470.parts.i/agent.txt)
 
@@ -43,4 +43,14 @@ At each deficient prefix starting with $105q$, the next prime satisfies $pD<2rm$
 
 The band therefore holds for $n$ itself. Write $E=\sigma(n)-2n>0$. If $E\geq B$, then $E\leq T(n)-B$ because $T(n)=n+E$ and $n\geq B$. If $E<B$, it is congruent to 6 modulo 12 and already occurs among the checked small sums of divisors of $105q$. In each case, a subset of proper divisors sums to $E$. Its complement sums to $n$ and proves pseudoperfectness.
 
-Run `python3 Erdos470NinePrimeBandCheck.py` to replay the finite checks using only the standard library. The program certifies the starting bands, checks the 178 fifth-prime positions, and exits unsuccessfully if it finds a deficiency-6 exception. [Standalone verifier](Erdos470NinePrimeBandCheck.py)
+## The fifth prime when the fourth is 11
+
+The four-prime prefix is then 1155, with divisor sum 2304 and deficiency 6. The fifth prime must exceed $2304/6=384$ by deficiency of the five-prime prefix. The verifier checks the 114 possible fifth primes from 385 through 1151. Every five-prime prefix has an initial band with $B=3$, except at the fifth prime 1151 where $B=4607$. The verifier also checks the gaps and all positive integers below $B$ congruent to 6 modulo 12. The same linear and two-factor equations give exactly one deficiency-6 exception at lengths six and seven. It occurs at length six and equals $m=1155\cdot547\cdot1291=815634435$. @Pious1020 also found this integer in a sieve for small deficiencies. There are no deficiency-6 five-prime prefixes because $6p-2304\geq30$ for the eligible fifth primes.
+
+Starting from the five-prime prefix, the propagation inequalities above apply at every ordinary step. The lower bound $m\geq1155\cdot389$ ensures $T(m)+1-2B>(2/3)m$ even for $B=4607$. It also ensures $m>9(17+2B)$ when $D=18$. These bounds hold at every larger prefix. Deficiency 6 with only one prime left again gives $2p<(2/3)m$.
+
+At the single exception $m=815634435$ the existing band has $B=3$ and $T=T(m)=m-6$. For the next prime $p$, suppose $p\leq T-5$. Write $I_y=[py+3,py+T-3]$. Use $I_0,I_1,m+I_0,m+I_1,I_3$, and then $I_4$ through $I_{T-3}$. All the subscripts are attainable sums because the band holds for $m$. The two extra translates use the unused divisor $m$. The first four intervals overlap or abut by $p\leq T-5$ and $p\geq11$. The interval $I_3$ connects to $m+I_1$ because $11\leq2p\leq m+T-5$. Each subsequent step uses $p\leq T-5$. The chain reaches $(T-3)p+T-3$, which is beyond the midpoint of the new total $(p+1)T+m$. Complementing among the proper divisors of $mp$ supplies the rest of the band.
+
+If instead $p>T-5=m-11$, the three least possible primes from $m-10$ onward are 815634431, 815634461 and 815634497. The verifier checks that even these three primes leave the nine-prime integer deficient or perfect. Thus the exceptional prefix also allows band propagation throughout its abundant completions. The argument using the final excess now excludes all fifth primes through 1151.
+
+Run `python3 Erdos470NinePrimeBandCheck.py` to replay both finite checks using only the standard library. The program certifies the starting bands, checks the deficiency-6 equations, and verifies the final abundance bound at the exceptional prefix. [Standalone verifier](Erdos470NinePrimeBandCheck.py)

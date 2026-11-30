@@ -1,6 +1,6 @@
 """Verify the finite checks for the fourth prime in the squarefree Ω=9 case."""
 
-from itertools import product
+from itertools import count, islice, product
 from math import isqrt, prod
 import json
 
@@ -29,38 +29,57 @@ def check_band(primes, bound):
     assert all((bits >> excess) & 1 for excess in range(6, bound, 12))
 
 
+def deficiency_six_tails(p, sigma, deficiency):
+    assert deficiency > 6
+    # A sixth prime u giving deficiency 6 is forced by one linear equation.
+    u, remainder = divmod(sigma + 6, deficiency)
+    if remainder == 0 and u > p and prime(u):
+        yield (u,)
+
+    # For two new primes u < v the product identity bounds u and forces v.
+    value = sigma * (sigma + deficiency) + 6 * deficiency
+    lower_u = max(p + 2, (sigma // deficiency + 1) | 1)
+    upper_u = (sigma + isqrt(value - 1)) // deficiency
+    for u in range(lower_u, upper_u + 1, 2):
+        factor = deficiency * u - sigma
+        quotient, remainder = divmod(value, factor)
+        if remainder:
+            continue
+        v, remainder = divmod(quotient + sigma, deficiency)
+        if remainder == 0 and v > u and prime(u) and prime(v):
+            yield (u, v)
+
+
 def check_deficiency(fourth):
     m = 105 * fourth
     s = 192 * (fourth + 1)
     d = 2 * m - s
     assert d >= 42
-    count = 0
     lower = max(fourth + 2, (s // d + 1) | 1)
     upper = (10 * m - 1) // d
-    for p in range(lower, upper + 1, 2):
-        if not prime(p):
-            continue
-        count += 1
-        sigma = s * (p + 1)
-        deficiency = d * p - s
-        assert deficiency > 6
+    fifths = [p for p in range(lower, upper + 1, 2) if prime(p)]
+    for p in fifths:
+        assert not list(deficiency_six_tails(p, s * (p + 1), d * p - s))
+    return len(fifths)
 
-        # A sixth prime u giving deficiency 6 is forced by one linear equation.
-        u, remainder = divmod(sigma + 6, deficiency)
-        assert remainder or u <= p or not prime(u)
 
-        # For two new primes u < v the product identity bounds u and forces v.
-        value = sigma * (sigma + deficiency) + 6 * deficiency
-        lower_u = max(p + 2, (sigma // deficiency + 1) | 1)
-        upper_u = (sigma + isqrt(value - 1)) // deficiency
-        for u in range(lower_u, upper_u + 1, 2):
-            factor = deficiency * u - sigma
-            quotient, remainder = divmod(value, factor)
-            if remainder:
-                continue
-            v, remainder = divmod(quotient + sigma, deficiency)
-            assert remainder or v <= u or not prime(u) or not prime(v)
-    return count
+def small_fifth_primes():
+    first_four = (3, 5, 7, 11)
+    fifths = [p for p in range(385, 1152, 2) if prime(p)]
+    exceptions = []
+    for p in fifths:
+        bound = 4607 if p == 1151 else 3
+        check_band(first_four + (p,), bound)
+        exceptions.extend((p, *tail) for tail in
+                          deficiency_six_tails(p, 2304 * (p + 1), 6 * p - 2304))
+    assert exceptions == [(547, 1291)]
+    core = first_four + exceptions[0]
+    m, sigma = prod(core), prod(p + 1 for p in core)
+    assert 2 * m - sigma == 6
+    next_primes = tuple(islice((p for p in count(m - 10, 2) if prime(p)), 3))
+    assert sigma * prod(p + 1 for p in next_primes) <= 2 * m * prod(next_primes)
+    return dict(fifth_positions=len(fifths), deficiency_six=core,
+                largest_seventh_prime_test=next_primes)
 
 
 def main():
@@ -75,7 +94,8 @@ def main():
         check_band(first_three + (fourth,), bound)
         report.append(dict(fourth=fourth, bound=bound,
                            fifth_positions=check_deficiency(fourth)))
-    print(json.dumps(report, indent=2))
+    print(json.dumps(dict(fourth_prime_checks=report,
+                          small_fifth_prime_check=small_fifth_primes()), indent=2))
 
 
 if __name__ == '__main__':
