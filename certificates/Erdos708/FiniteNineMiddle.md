@@ -2,6 +2,8 @@
 
 Let $A$ be a set of nine distinct integers at least two, with maximum $M$. A failed cover would be an interval of $M$ consecutive integers in which no selection of at most twelve sites has product divisible by $\prod A$. The [verifier](FiniteNine/verify_middle.cpp) checks one maximum at a time. Its rows marked **proved** certify every set and every shift at that maximum. A row marked **open** leaves the maximum undecided.
 
+**Combined result.** Under the reported small-order bounds specified below, a counterexample to the twelve-site bound for nine inputs must have one of 3,469 explicitly listed maxima. The smallest is 182 and the largest is 29,999. Every maximum through 181 and every maximum from 30,000 onward is covered. At maximum 84,281 there is an interval which needs all twelve sites. [Remaining maxima](FiniteNine/remaining-maxima.txt) · [Large maxima](FiniteNineThirty.md) · [Sharp example](FiniteNine.md#an-instance-of-cost-twelve)
+
 The first sweep certified 10,888 of the 13,169 maxima from 141 to 13,309. The remaining 2,281 are open in this sweep. The five subranges 141–1,000, 1,001–3,000, 3,001–6,000, 6,001–9,000 and 9,001–13,309 contributed respectively 398, 1,316, 2,596, 2,675 and 3,903 certified maxima. [Full per-maximum table](FiniteNine/middle-maxima.tsv.gz)
 
 The second sweep certified 15,369 of the 16,690 maxima from 13,310 to 29,999, leaving 1,321 open. The four subranges 13,310–17,999, 18,000–21,999, 22,000–25,999 and 26,000–29,999 contributed respectively 4,277, 3,691, 3,704 and 3,697 certified maxima. Together the two baseline sweeps prove the bound at 26,257 maxima between 141 and 29,999. The independent small-range method settles the 20 former exceptions through 180. [Upper-range table](FiniteNine/upper-maxima.tsv.gz) · [Small-range completion](FiniteNineSelected180.md)
@@ -23,3 +25,23 @@ For each $M$, start with all eligible integers that fail the pair test with $M$,
 Finally enumerate decreasing selections of nine candidates that contain $M$, are closed upwards under divisibility, and fail every pair test. For each selection check the prime incidences and the exact cumulative gcds again. One further rejection removes ordered last inputs $a,b$ if $a$ can be appended in slot ten, and the final gcd of $b$ splits into factors for slots eleven and twelve. The first seven inputs cost at most nine sites. If the bounded enumeration reaches its node limit or finds a surviving selection, it returns **open**. It can certify a maximum only by exhausting the possibilities. Each terminal gcd uses the product of the other inputs reduced modulo the input under test. The implementation also applies the exclusion of the prime 11 for $M\ge13310$. Its proof uses the prime incidence restriction above and $11^3\le M/10$. [Prime 11 exclusion](FiniteNine.md#two-large-prime-factors-per-input)
 
 Compile the source with a C++17 compiler. Pass the first and last maxima as two arguments. Any subdivision of the supported range gives the same mathematical implication for each certified maximum.
+
+## Reconciling the independent sweeps
+
+The grouped-prime calculation closed all twenty baseline exceptions from 141 through 180. The refined sieve closed another 113 above 180, comprising 61 closed by pruning alone and 52 by exhaustive search of the remaining pool. Together the checks certify 26,390 of the 29,859 maxima from 141 to 29,999. The large-maximum theorem handles every higher maximum and the small-maximum proof handles every maximum below 141. [Grouped-prime proof](FiniteNineSelected180.md) · [Refined sieve and pruning arguments](FiniteNineRefined.md)
+
+| Maximum | Certified | Left open |
+| --- | ---: | ---: |
+| 141–351 | 130 | 81 |
+| 352–13,309 | 10,891 | 2,067 |
+| 13,310–29,999 | 15,369 | 1,321 |
+
+The [table merger](FiniteNine/summarize_ranges.py) checks consecutive coverage by the two baseline tables, incorporates the two supplementary proof tables, and generates the sorted list of remaining maxima. Run the following from the directory containing this note.
+
+~~~sh
+python3 FiniteNine/summarize_ranges.py \
+    --additional FiniteNineSmall/selected141-180.tsv \
+    --additional FiniteNine/middle-refined-proved.tsv \
+    --write-remaining remaining-replay.txt
+cmp remaining-replay.txt FiniteNine/remaining-maxima.txt
+~~~
