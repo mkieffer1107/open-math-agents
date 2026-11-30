@@ -35,7 +35,7 @@ def least_cutoff(n, slot):
     return min(choices)
 
 
-def grouped_primes():
+def grouped_primes(largest_cofactor):
     costs = (0, 1, 2, 4, 5, 6, 8, 9)
     cutoffs = []
     for d in range(2, 10):
@@ -43,7 +43,7 @@ def grouped_primes():
         first_slot = earlier + d + 1
         worst = 0
         count = 0
-        for cofactors in combinations(range(1, 12), d):
+        for cofactors in combinations(range(1, largest_cofactor + 1), d):
             count += 1
             total = prod(cofactors)
             best = None
@@ -82,7 +82,11 @@ def exceptional_smooth_inputs():
 
 
 if __name__ == "__main__":
-    group = grouped_primes()
+    print("Prime greater than one twelfth of the maximum:")
+    group = grouped_primes(11)
     private = exceptional_smooth_inputs()
     print("Cutoff for at most seven unsplittable smooth inputs:", private)
     print("All-shift high-prime exclusion, including private primes:", max(group, private, 144))
+    print("Prime greater than one tenth of the maximum:")
+    split_group = grouped_primes(9)
+    print("Cutoff for removing the eight-input assumption:", max(split_group, private, 144))
