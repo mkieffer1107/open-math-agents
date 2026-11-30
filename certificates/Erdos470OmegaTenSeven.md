@@ -36,6 +36,6 @@ At every successful propagation the final positive excess either lies in the ban
 
 ## Reproduction
 
-The portable verifier completed all 84 patterns with zero unresolved candidates. The three seed arguments covered 3,226 prefixes, and the final-pair band test covered another 375. These cuts use only the exact band checks above. The other prime ranges use the same deficient-prefix, last-prime, and two-prime rules as the exclusion through multiplicity nine. [Audited counts](Erdos470OmegaTenSevenCounts.json)
+The portable verifier and an independent traversal each completed all 84 patterns with zero unresolved candidates. The portable run used the three seed arguments for 3,226 prefixes and the final-pair band test for another 375. The independent traversal used exact Euler factors at the least possible odd bases, FLINT primality and half-open subset-sum intervals. The other prime ranges use the same deficient-prefix, last-prime, and two-prime rules as the exclusion through multiplicity nine. [Audited counts](Erdos470OmegaTenSevenCounts.json)
 
 Put the [checker](Erdos470OmegaTenSevenCheck.py) alongside the three Python dependencies of the nine-factor proof. Run `python3 Erdos470OmegaTenSevenCheck.py` to replay all patterns, or pass `--case INDEX` for one pattern.

@@ -20,5 +20,22 @@
     "excess_factorizations": 449
   },
   "unresolved": [],
-  "checker_sha256": "4a08f4ee29ace82b99c9a78741ac4ced9d2b9e502161d13c7fd25b1332d47695"
+  "checker_sha256": "4a08f4ee29ace82b99c9a78741ac4ced9d2b9e502161d13c7fd25b1332d47695",
+  "independent_checks": 84,
+  "independent_counts": {
+    "band_prefixes": 3200,
+    "cores": 492238,
+    "integer_candidates": 50798919744,
+    "cores_needing_y": 210639,
+    "unchecked_integer_positions": 209544,
+    "fixed_q_certificates": 25388,
+    "final_pair_bands": 375,
+    "pair_cores": 32940,
+    "two_prime_covered_positions": 128257079,
+    "excess_residue_positions": 106438,
+    "two_prime_separate_positions": 499901,
+    "excess_factorizations": 449,
+    "repeated_final_abundant": 51789
+  },
+  "independent_checker_sha256": "20ee22d849a7e359ca37a712f1b5a0c3c61f42e69a312493277cbef691e6d690"
 }
