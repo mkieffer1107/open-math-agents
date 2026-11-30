@@ -1,0 +1,88 @@
+{
+  "checks": [
+    {
+      "counters": {
+        "A": 448,
+        "B": 0,
+        "C": 0,
+        "canonA": 5,
+        "canonB": 0,
+        "canonC": 0,
+        "hosts": 0,
+        "intrinsic": 0,
+        "shift_tests": 0
+      },
+      "matching_rows": 0,
+      "ranks": 4243,
+      "search": "puncture-642"
+    },
+    {
+      "counters": {
+        "A": 448,
+        "B": 90,
+        "C": 48,
+        "canonA": 5,
+        "canonB": 30,
+        "canonC": 16,
+        "hosts": 0,
+        "intrinsic": 16,
+        "shift_tests": 75
+      },
+      "matching_rows": 0,
+      "ranks": 4243,
+      "search": "puncture-633"
+    },
+    {
+      "counters": {
+        "A": 315,
+        "B": 180,
+        "C": 216,
+        "canonA": 9,
+        "canonB": 36,
+        "canonC": 108,
+        "hosts": 0,
+        "intrinsic": 0,
+        "shift_tests": 0
+      },
+      "matching_rows": 0,
+      "ranks": 531,
+      "search": "puncture-552"
+    },
+    {
+      "counters": {
+        "canonA": 0,
+        "canonB": 15,
+        "canonC": 0,
+        "more": 0,
+        "one": 0,
+        "sidonA": 0,
+        "sidonB": 776,
+        "sidonC": 0,
+        "two": 0,
+        "zero": 0
+      },
+      "matching_rows": 0,
+      "ranks": 129061,
+      "search": "layers-7"
+    },
+    {
+      "counters": {
+        "A": 1,
+        "canonA": 1,
+        "canonB": 200,
+        "canonC": 4456,
+        "hosts": 0,
+        "no_order3_coset": 0,
+        "rulers": 1,
+        "shift_tests": 15375,
+        "tested_extensions": 124,
+        "unique_pair_sums": 0
+      },
+      "matching_rows": 0,
+      "ranks": 1,
+      "search": "ruler-443-positive"
+    }
+  ],
+  "device": "NVIDIA L4",
+  "error_preserved_output": true
+}
