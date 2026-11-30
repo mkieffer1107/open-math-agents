@@ -51,5 +51,23 @@
     "11111112": 69,
     "11111121": 69
   },
-  "unresolved": []
+  "unresolved": [],
+  "portable_replay": {
+    "checked": 501,
+    "required": 501,
+    "counter_differences": []
+  },
+  "independent_prefix_replay": {
+    "checked": 257,
+    "required": 257,
+    "unresolved": []
+  },
+  "source_sha256": {
+    "Erdos470MultiplicityCheck.py": "43de7c4666e545c4b79fa910076daaa890f0d3e93760fb894df8276f3278c235",
+    "Erdos470NinePrimeBandCheck.py": "ef4accafb1681ea49a7c6bcd4eecb55e8f16dac40383457ca02a04a07a0a16d6",
+    "Erdos470OmegaNineCheck.py": "ffbed0bf9c093eea528a3f4f30ef7bd11fc66905365ee585339c71ec58fc9c49",
+    "Erdos470SixPrimeCheck.py": "e9d380733af5babd22c1ef406519208f68ec2dcb1af84bebf5a7f019068829a8",
+    "Erdos470SquarefreeCheck.py": "fe4b3a12063122d18fddbd408e84e505314c93b93709c16fc8684e3d0307a52a",
+    "Erdos470OmegaNineIndependent.py": "78f73dc7adcd948be236ac4486ba05592db9fa7732a7cd0b9ff74cf76cd84298"
+  }
 }

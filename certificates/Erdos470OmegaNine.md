@@ -27,7 +27,7 @@ python3 Erdos470NinePrimeBandCheck.py
 python3 Erdos470OmegaNineCheck.py
 ~~~
 
-The second script accepts `--list` to list its cases and `--case INDEX` to replay any one of them. Its 501 cases cover 244 complete nonsquarefree patterns, 69 prefixes for each of the two trailing-square patterns, and 119 squarefree prefixes. The coverage audit matched every case to a completed receipt with zero unresolved candidates. The explicit arithmetic proof for the integers coprime to 3 supplies the remaining cases. [Audited counts](Erdos470OmegaNineCounts.json)
+The second script accepts `--list` to list its cases and `--case INDEX` to replay any one of them. Its 501 cases cover 244 complete nonsquarefree patterns, 69 prefixes for each of the two trailing-square patterns, and 119 squarefree prefixes. The coverage audit matched every case to a completed receipt with zero unresolved candidates. A complete portable replay matched every arithmetic counter. The explicit arithmetic proof for the integers coprime to 3 supplies the remaining cases. [Audited counts and source hashes](Erdos470OmegaNineCounts.json)
 
 A second traversal checked all 257 fixed-prefix cases using exact Euler factors at the least possible odd bases, FLINT primality, and half-open interval unions. It reused the proven final-prime and two-prime certificate formulas. With python-flint installed, run `Erdos470OmegaNineIndependent.py` once with each argument from 0 through 31 to reproduce this check. [Independent verifier](Erdos470OmegaNineIndependent.py)
 
