@@ -2,6 +2,7 @@
 #include <cstdint>
 #include <iostream>
 #include <stdexcept>
+#include <string>
 #include <vector>
 
 // Replay the finite witnesses by constructing every edge and checking every
@@ -17,7 +18,7 @@ int field_product(int a, int b, int size, int polynomial) {
     return result;
 }
 
-void verify(int size, int polynomial) {
+void verify(int size, int polynomial, int shard = 0, int shards = 1) {
     std::vector<std::vector<int>> product(size, std::vector<int>(size));
     std::vector<int> inverse(size);
     for (int a = 1; a < size; ++a) {
@@ -55,7 +56,12 @@ void verify(int size, int polynomial) {
         }
     }
 
-    const std::uint64_t pairs = std::uint64_t(order) * (order - 1) / 2;
+    std::vector<std::uint64_t> offset(order);
+    std::uint64_t pairs = 0;
+    for (int b = shard; b < order; b += shards) {
+        offset[b] = pairs;
+        pairs += b;
+    }
     std::vector<std::uint64_t> seen((pairs + 63) / 64);
     int minimum = order;
     std::uint64_t degree_sum = 0, two_paths = 0;
@@ -68,9 +74,9 @@ void verify(int size, int polynomial) {
             if (!std::binary_search(neighbors[b].begin(), neighbors[b].end(), v)) {
                 throw std::runtime_error("asymmetric adjacency");
             }
-            const std::uint64_t offset = std::uint64_t(b) * (b - 1) / 2;
+            if (b % shards != shard) continue;
             for (std::size_t i = 0; i < j; ++i) {
-                const std::uint64_t position = offset + row[i];
+                const std::uint64_t position = offset[b] + row[i];
                 const std::uint64_t bit = std::uint64_t(1) << (position % 64);
                 auto& word = seen[position / 64];
                 if (word & bit) throw std::runtime_error("a pair has two common neighbors");
@@ -83,13 +89,25 @@ void verify(int size, int polynomial) {
     if (minimum < size - 1 || order - 1 - minimum >= n) {
         throw std::runtime_error("complement contains the forbidden star");
     }
-    std::cout << "r=" << size << " leaves=" << n << " vertices=" << order
+    std::cout << "r=" << size << " shard=" << shard << "/" << shards
+              << " leaves=" << n << " vertices=" << order
               << " edges=" << degree_sum / 2 << " minimum_degree=" << minimum
               << " checked_neighbor_pairs=" << two_paths << '\n';
 }
 
-int main() {
-    verify(8, 0x0b);
-    verify(32, 0x25);
-    verify(128, 0x83);
+int main(int argc, char** argv) {
+    if (argc != 1 && argc != 2 && argc != 4) return 2;
+    const int selected = argc > 1 ? std::stoi(argv[1]) : 0;
+    const int shard = argc == 4 ? std::stoi(argv[2]) : 0;
+    const int shards = argc == 4 ? std::stoi(argv[3]) : 1;
+    if (shards < 1 || shard < 0 || shard >= shards) return 2;
+    const int polynomials[] = {0x0b, 0x13, 0x25, 0x43, 0x83, 0x11b};
+    bool ran = false;
+    for (int i = 0; i < 6; ++i) {
+        const int order = 8 << i;
+        if (argc > 1 && selected != order) continue;
+        verify(order, polynomials[i], shard, shards);
+        ran = true;
+    }
+    return ran ? 0 : 2;
 }
