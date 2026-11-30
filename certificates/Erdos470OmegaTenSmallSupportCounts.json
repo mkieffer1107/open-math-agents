@@ -1,0 +1,40 @@
+{
+  "patterns": 372,
+  "by_support": {
+    "3": 36,
+    "4": 84,
+    "5": 126,
+    "6": 126
+  },
+  "least_prime": 3,
+  "portable_checks": 372,
+  "independent_checks": 372,
+  "portable_counts": {
+    "repeated_final_abundant": 4880,
+    "cores": 31612,
+    "integer_candidates": 435131350,
+    "unchecked_integer_positions": 13712,
+    "cores_needing_y": 14131,
+    "fixed_q_certificates": 2099,
+    "pair_cores": 2195,
+    "two_prime_separate_positions": 47592,
+    "two_prime_covered_positions": 517740,
+    "excess_residue_positions": 2197,
+    "excess_factorizations": 59
+  },
+  "independent_counts": {
+    "cores": 31450,
+    "integer_candidates": 435131188,
+    "cores_needing_y": 14131,
+    "unchecked_integer_positions": 13712,
+    "fixed_q_certificates": 2099,
+    "pair_cores": 2084,
+    "two_prime_covered_positions": 517740,
+    "excess_residue_positions": 2197,
+    "two_prime_separate_positions": 47422,
+    "repeated_final_abundant": 4880,
+    "excess_factorizations": 59
+  },
+  "unresolved": [],
+  "checker_sha256": "9c41da5d66fa3923ed06da991af5c9fd1843a36b27a4e70d9103e9670966818b"
+}
