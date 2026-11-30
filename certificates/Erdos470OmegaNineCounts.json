@@ -1,0 +1,55 @@
+{
+  "direct_total": 244,
+  "required_direct": 244,
+  "direct_by_support": {
+    "3": 28,
+    "6": 56,
+    "7": 28,
+    "5": 70,
+    "4": 56,
+    "8": 6
+  },
+  "residual_by_pattern": {
+    "111111111": {
+      "checked": 101,
+      "counts": {
+        "pair_cores": 534484,
+        "two_prime_covered_positions": 466354014,
+        "excess_residue_positions": 137981969,
+        "two_prime_separate_positions": 3200919,
+        "cores": 390960,
+        "integer_candidates": 185479228,
+        "cores_needing_y": 7259,
+        "unchecked_integer_positions": 7258,
+        "fixed_q_certificates": 853,
+        "excess_factorizations": 366
+      }
+    },
+    "11111112": {
+      "checked": 69,
+      "counts": {
+        "repeated_final_abundant": 11414
+      }
+    },
+    "11111121": {
+      "checked": 69,
+      "counts": {
+        "cores": 91389,
+        "integer_candidates": 152159904,
+        "unchecked_integer_positions": 15414,
+        "cores_needing_y": 15462,
+        "fixed_q_certificates": 2075
+      }
+    }
+  },
+  "missing_direct": [],
+  "missing_residual": [],
+  "replay_cases": 501,
+  "early_squarefree_prefixes": 18,
+  "prefix_cases_by_exponents": {
+    "111111111": 119,
+    "11111112": 69,
+    "11111121": 69
+  },
+  "unresolved": []
+}
