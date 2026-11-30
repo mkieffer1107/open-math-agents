@@ -39,3 +39,13 @@ At every successful propagation the final positive excess either lies in the ban
 The portable verifier and an independent traversal each completed all 84 patterns with zero unresolved candidates. The portable run used the three seed arguments for 3,226 prefixes and the final-pair band test for another 375. The independent traversal used exact Euler factors at the least possible odd bases, FLINT primality and half-open subset-sum intervals. The other prime ranges use the same deficient-prefix, last-prime, and two-prime rules as the exclusion through multiplicity nine. [Audited counts](Erdos470OmegaTenSevenCounts.json)
 
 Put the [checker](Erdos470OmegaTenSevenCheck.py) alongside the three Python dependencies of the nine-factor proof. Run `python3 Erdos470OmegaTenSevenCheck.py` to replay all patterns, or pass `--case INDEX` for one pattern.
+
+To reproduce the independent check, install python-flint and keep the [traversal](Erdos470OmegaTenIndependent.py), the [case profiler](Erdos470OmegaTenSevenProfile.py) and the nine-factor sources together. Run the following in Bash in a fresh output directory containing the sources. The profile orders the 84 cases by estimated work. Each case writes its exponent pattern, counters and unresolved list.
+
+```bash
+set -e
+python3 Erdos470OmegaTenSevenProfile.py --bands
+for shard in {0..23}; do
+    python3 Erdos470OmegaTenIndependent.py "$shard" omega10-seven
+done
+```

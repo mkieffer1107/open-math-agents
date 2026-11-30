@@ -17,3 +17,5 @@ The check processed 48 cores with two final primes, 66 cores with one final prim
 Put [the checker](Erdos470OmegaTenCheck.py) alongside the three Python dependencies of the nine-factor proof. Run `python3 Erdos470OmegaTenCheck.py` to replay all 46 cases, or pass `--case INDEX` for one case. Each computation fails if it finds an unresolved branch.
 
 The portable replay repeated all 46 cases with identical counters. A second traversal also checked all 46 cases with exact Euler bounds and half-open subset-sum intervals. In that check the first prime was fixed at 5 because the limiting product for the ten smallest primes starting at 7 is below 2. [Audited counts](Erdos470OmegaTenCounts.json)
+
+The [independent traversal](Erdos470OmegaTenIndependent.py) uses python-flint and the nine-factor sources. In Bash, run `for shard in {0..22}; do python3 Erdos470OmegaTenIndependent.py "$shard" omega10; done` in a fresh output directory containing the sources. The 23 shards cover all 46 patterns.

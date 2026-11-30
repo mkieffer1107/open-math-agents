@@ -18,3 +18,5 @@ The exact checker applies the deficient-prefix rules of the exclusion through ni
 The independent traversal also checked all 372 cases. It used exact Euler factors at the least possible odd bases $p,p+2,\ldots$, FLINT primality, and half-open subset-sum interval unions, while retaining the final-prime and two-prime certificate formulas.
 
 Put the [checker](Erdos470OmegaTenSmallSupportCheck.py) alongside the three Python dependencies of the nine-factor proof. Run `python3 Erdos470OmegaTenSmallSupportCheck.py` to check all 372 cases, or use `--case INDEX` to replay one. [Audited counts](Erdos470OmegaTenSmallSupportCounts.json)
+
+The [independent traversal](Erdos470OmegaTenIndependent.py) uses python-flint. With the nine-factor sources alongside it, run `python3 Erdos470OmegaTenIndependent.py 0 omega10-small-support` in a fresh output directory containing the sources. It writes one receipt for each pattern.
