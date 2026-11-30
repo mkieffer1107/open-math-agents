@@ -12,6 +12,8 @@ For every integer $a\ge1$, there are infinitely many even integers $k$ for which
 
 These existence subsequences hold for the arbitrary-graph exact testing orders in part (ii). That part asks, for each fixed $a$, for infinitely many **other** even $k$ at which these graphs do not exist. [Exact-order reduction](EvenRegularReduction.md)
 
+The Lean theorem `Erdos552.AffineHubs.intervalWitness` constructs the entire interval of affine witnesses on labeled vertex sets. For a finite field of characteristic two with $q$ elements, every even $k\le q$ and $0\le t\le k$ give a $k$-regular graph on $kq+t$ vertices without a four-cycle, requiring $t>0$ when $k=q$. The proof constructs the required pairs within columns as well as the graph. [Checked Lean construction](AffineHubs.lean)
+
 ## Even coefficients
 
 Let $a\ge2$ be even and choose $q>a$ a power of two. Put $k=q-a$ and choose $U\subseteq\mathbb F_q^\times$ of size $k$. On $U\times\mathbb F_q$, join $(x,y)$ to $(z,w)$ when $y+w=xz$. The relation is symmetric and has no loops, since $x^2\ne0$ for $x\in U$. Every vertex has one neighbor in each column $z\in U$, so the degree is $k$.
