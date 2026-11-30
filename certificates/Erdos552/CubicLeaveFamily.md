@@ -129,6 +129,8 @@ For the lower bound use the standard characteristic-two polarity graph on the $k
 
 At $j=4$ this gives $R(C_4,K_{1,261124})=261636$ since $22^2<512<23^2$.
 
+Lean verifies the lower coloring over any given finite field of characteristic two with the required order. More generally, `witnessAfterRayDeletion` permits an arbitrary set on one nonzero coordinate ray, and `cubicColoringPowTwo` specializes the result to a field of order $2^e\ge4$. [Field-parametric Lean proofs](TrimmedAffine.lean)
+
 ## Relation to published bounds
 
 Boza's Theorem 4 proves $R(C_4,K_{1,m^2+3})\le m^2+m+4$ for $m\ge8$ congruent to two modulo six. This accounts for $k\equiv3\pmod6$ in the odd-degree case. The even degrees in the theorem and the other odd residues require the spectral estimate. [Boza, *Exact Values and Bounds for Ramsey Numbers of $C_4$ Versus a Star Graph*](https://arxiv.org/pdf/2409.12770)

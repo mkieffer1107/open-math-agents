@@ -202,16 +202,13 @@ theorem witness [Fintype F] (q : ℕ) (fieldSize : Fintype.card F = q) (q4 : 4 �
       simp [K, CharTwo.add_cancel_right, CharTwo.add_self_eq_zero]
   exact witnessOfFour K sizeK closed q fieldSize
 
-/-- The two-color Ramsey witness. The star-degree counting argument follows
-the project proof of the star criterion by @ivillar. -/
-theorem coloring [Fintype F] (q : ℕ) (fieldSize : Fintype.card F = q) (q4 : 4 ≤ q) :
-    ∃ G : SimpleGraph (Fin (q*q-q+2)), ¬(cycleGraph 4).IsContained G ∧
-      ¬(completeBipartiteGraph (Fin 1) (Fin ((q-1)*(q-1)+2))).IsContained Gᶜ := by
+/-- The star-degree counting argument follows the project proof of the star
+criterion by @ivillar. -/
+theorem noComplementStarOfMinDegree {n d N : ℕ} (G : SimpleGraph (Fin N))
+    (order : N ≤ n + d) (hdeg : ∀ [DecidableRel G.Adj] (v : Fin N), d ≤ G.degree v) :
+    ¬(completeBipartiteGraph (Fin 1) (Fin n)).IsContained Gᶜ := by
   classical
-  obtain ⟨G, hc, hdeg⟩ := witness (F := F) q fieldSize q4
-  refine ⟨G, hc, ?_⟩
   rintro ⟨f⟩
-  let n := (q-1)*(q-1)+2
   let v := f (Sum.inl 0)
   have sub : (univ.image (fun i : Fin n => f (Sum.inr i))) ⊆ Gᶜ.neighborFinset v := by
     intro w hw
@@ -224,13 +221,129 @@ theorem coloring [Fintype F] (q : ℕ) (fieldSize : Fintype.card F = q) (q4 : 4 
     fun _ _ e => Sum.inr_injective (f.injective e)
   have leaves := card_le_card sub
   rw [card_image_of_injective _ inj, card_univ, Fintype.card_fin, card_neighborFinset_eq_degree] at leaves
-  have d := hdeg v
+  have degree := hdeg v
   have other := G.degree_compl (v := v)
   have lt := G.degree_lt_card_verts v
   rw [Fintype.card_fin] at other lt
-  have order : n + (q-1) = q*q-q+2 := by
-    obtain ⟨k, hk⟩ : ∃ k, q = k+1 := ⟨q-1, by omega⟩
-    simp [n, hk, Nat.add_mul, Nat.mul_add] <;> omega
   omega
+
+/-- The two-color Ramsey witness at the degree-two leave order. -/
+theorem coloring [Fintype F] (q : ℕ) (fieldSize : Fintype.card F = q) (q4 : 4 ≤ q) :
+    ∃ G : SimpleGraph (Fin (q*q-q+2)), ¬(cycleGraph 4).IsContained G ∧
+      ¬(completeBipartiteGraph (Fin 1) (Fin ((q-1)*(q-1)+2))).IsContained Gᶜ := by
+  obtain ⟨G, hc, hdeg⟩ := witness (F := F) q fieldSize q4
+  have order : q*q-q+2 ≤ (q-1)*(q-1)+2 + (q-1) := by
+    obtain ⟨k, hk⟩ : ∃ k, q = k+1 := ⟨q-1, by omega⟩
+    simp [hk, Nat.add_mul, Nat.mul_add]
+    omega
+  exact ⟨G, hc, noComplementStarOfMinDegree G order hdeg⟩
+
+/-- Deleting any prescribed set of nonzero points on the ray through `(1,0)`
+costs at most one neighbor at every surviving point. -/
+theorem witnessAfterRayDeletion [Fintype F] (R : Finset F) (noZero : 0 ∉ R)
+    (q : ℕ) (fieldSize : Fintype.card F = q) :
+    ∃ G : SimpleGraph (Fin (q*q-1-R.card)), ¬(cycleGraph 4).IsContained G ∧
+      ∀ [DecidableRel G.Adj] (v : Fin (q*q-1-R.card)), q-1 ≤ G.degree v := by
+  classical
+  let deleted := R ×ˢ ({0} : Finset F)
+  let U := (univ : Finset (F × F)).erase (0,0)
+  let T := U \ deleted
+  have deletedInU : deleted ⊆ U := by
+    intro z hz
+    apply mem_erase.mpr
+    refine ⟨?_, mem_univ _⟩
+    intro h
+    subst z
+    simp [deleted, noZero] at hz
+  have cardT : T.card = q*q-1-R.card := by
+    change ((univ.erase ((0,0) : F × F)) \ deleted).card = _
+    rw [card_sdiff_of_subset deletedInU, card_erase_of_mem (mem_univ _), card_univ,
+      Fintype.card_prod, fieldSize]
+    simp [deleted]
+  let equiv := T.equivFinOfCardEq cardT
+  let pt : Fin (q*q-1-R.card) → F × F := fun i => (equiv.symm i).val
+  have inj : Function.Injective pt := fun _ _ h => equiv.symm.injective (Subtype.ext h)
+  refine ⟨graph pt, noFourCycle pt inj, ?_⟩
+  intro _ v
+  let x := pt v
+  have hx : x ∈ T := (equiv.symm v).property
+  have notZero : x ≠ (0,0) := (mem_erase.mp (mem_sdiff.mp hx).1).1
+  let H := univ.filter (fun z : F × F => det x z = 1)
+  have hH : q ≤ H.card := fieldSize ▸ fullNeighbors x notZero
+  have lost (z : F × F) (hz : z ∈ H \ T) : z.2 = 0 ∧ -x.2 * z.1 = 1 := by
+    obtain ⟨edge, out⟩ := mem_sdiff.mp hz
+    have eq := (mem_filter.mp edge).2
+    have notOrigin : z ≠ (0,0) := by
+      rintro rfl
+      simp [det] at eq
+    have cut : z ∈ deleted := by
+      by_contra h
+      exact out (mem_sdiff.mpr ⟨mem_erase.mpr ⟨notOrigin, mem_univ _⟩, h⟩)
+    have second : z.2 = 0 := mem_singleton.mp (mem_product.mp cut).2
+    exact ⟨second, by simpa [det, second] using eq⟩
+  have few : (H \ T).card ≤ 1 := by
+    apply card_le_one_iff.mpr
+    intro z w hz hw
+    obtain ⟨hz₂, ez⟩ := lost z hz
+    obtain ⟨hw₂, ew⟩ := lost w hw
+    have nonzero : -x.2 ≠ 0 := by
+      intro h
+      rw [h, zero_mul] at ez
+      exact zero_ne_one ez
+    exact Prod.ext (mul_left_cancel₀ nonzero (ez.trans ew.symm)) (hz₂.trans hw₂.symm)
+  have cover : H ∩ T ⊆ ((graph pt).neighborFinset v).image pt := by
+    intro z hz
+    obtain ⟨he, ht⟩ := mem_inter.mp hz
+    let i := equiv ⟨z, ht⟩
+    have hi : pt i = z := by simp [pt, i]
+    refine mem_image.mpr ⟨i, ((graph pt).mem_neighborFinset v i).mpr ?_, hi⟩
+    change det (pt v) (pt i) = 1
+    rw [hi]
+    exact (mem_filter.mp he).2
+  have bound := card_le_card cover
+  rw [card_image_of_injective _ inj, card_neighborFinset_eq_degree] at bound
+  have split := card_sdiff_add_card_inter H T
+  omega
+
+/-- The lower coloring after an arbitrary deletion of ray points. -/
+theorem coloringAfterRayDeletion [Fintype F] (R : Finset F) (noZero : 0 ∉ R)
+    (q n : ℕ) (fieldSize : Fintype.card F = q) (order : q*q-1-R.card ≤ n+(q-1)) :
+    ∃ G : SimpleGraph (Fin (q*q-1-R.card)), ¬(cycleGraph 4).IsContained G ∧
+      ¬(completeBipartiteGraph (Fin 1) (Fin n)).IsContained Gᶜ := by
+  obtain ⟨G, hc, hdeg⟩ := witnessAfterRayDeletion R noZero q fieldSize
+  exact ⟨G, hc, noComplementStarOfMinDegree G order hdeg⟩
+
+/-- Delete `q-4` ray points to obtain the lower coloring at the cubic-leave
+star size. -/
+theorem cubicColoring [Fintype F] (q : ℕ) (fieldSize : Fintype.card F = q) (q4 : 4 ≤ q) :
+    ∃ G : SimpleGraph (Fin (q*q-q+3)), ¬(cycleGraph 4).IsContained G ∧
+      ¬(completeBipartiteGraph (Fin 1) (Fin ((q-1)*(q-1)+3))).IsContained Gᶜ := by
+  classical
+  have room : q-4 ≤ ((univ : Finset F).erase 0).card := by
+    rw [card_erase_of_mem (mem_univ _), card_univ, fieldSize]
+    omega
+  obtain ⟨R, inside, size⟩ := exists_subset_card_eq room
+  have noZero : 0 ∉ R := fun h => (mem_erase.mp (inside h)).1 rfl
+  have cardOrder : q*q-1-R.card = q*q-q+3 := by
+    rw [size]
+    have qq : q ≤ q*q := by simpa using Nat.mul_le_mul_left q (show 1 ≤ q by omega)
+    omega
+  have leavesOrder : q*q-1-R.card ≤ (q-1)*(q-1)+3+(q-1) := by
+    rw [cardOrder]
+    obtain ⟨k, hk⟩ : ∃ k, q = k+1 := ⟨q-1, by omega⟩
+    simp [hk, Nat.add_mul, Nat.mul_add]
+    omega
+  have coloring := coloringAfterRayDeletion R noZero q ((q-1)*(q-1)+3) fieldSize leavesOrder
+  rw [cardOrder] at coloring
+  exact coloring
+
+/-- The cubic-leave lower coloring over a field of power-of-two order. -/
+theorem cubicColoringPowTwo [Fintype F] (e : ℕ) (fieldSize : Fintype.card F = 2^e)
+    (he : 2 ≤ e) :
+    let q := 2^e
+    ∃ G : SimpleGraph (Fin (q*q-q+3)), ¬(cycleGraph 4).IsContained G ∧
+      ¬(completeBipartiteGraph (Fin 1) (Fin ((q-1)*(q-1)+3))).IsContained Gᶜ := by
+  exact cubicColoring (F := F) (2^e) fieldSize
+    (by simpa using Nat.pow_le_pow_right (by decide : 0 < 2) he)
 
 end Erdos552.TrimmedAffine
