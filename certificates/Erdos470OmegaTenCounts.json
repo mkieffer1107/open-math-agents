@@ -1,0 +1,22 @@
+{
+  "patterns": 46,
+  "by_support": {
+    "8": 36,
+    "9": 9,
+    "10": 1
+  },
+  "counts": {
+    "pair_cores": 48,
+    "two_prime_separate_positions": 379,
+    "cores": 66,
+    "integer_candidates": 3255,
+    "unchecked_integer_positions": 15,
+    "cores_needing_y": 15,
+    "fixed_q_certificates": 4,
+    "repeated_final_abundant": 1
+  },
+  "portable_replay": 46,
+  "independent_replay": 46,
+  "unresolved": [],
+  "checker_sha256": "b7e11de69b6bff8b21b5bfb286d153b828e7293996bc910fbefc02d27391dc89"
+}
