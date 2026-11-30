@@ -111,6 +111,8 @@ At 147 leaves the existing 159-vertex witness has 982 edges and minimum degree 1
 
 A separate bit-mask check counted 779 pairs with zero common red neighbors and 5,549 with one in the 113-vertex coloring. In the 159-vertex coloring those counts are 1,395 and 11,166. They account for all pairs in both graphs. Run `python3 verify_star103_147.py` alongside the edge certificates to reproduce the counts. [Independent checker](verify_star103_147.py)
 
+Lean verified both lower-bound colorings directly from their adjacency masks. The theorems `Erdos552.StarPairs.coloring103` and `Erdos552.StarPairs.coloring147` exclude a red four-cycle and the corresponding blue star in the same graph. The kernel checked the finite tables and both proofs with the standard axioms of propositional extensionality, choice and quotients. [Lean proofs](StarPairs.lean)
+
 The obstruction concerns the orders $k^2-k+4$. The asymptotic part of Erdős Problem 552 asks for unbounded deficits, which would require control beyond these orders.
 
 ## An infinite family of exact values
