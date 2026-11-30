@@ -1,0 +1,24 @@
+{
+  "patterns": 84,
+  "least_prime": 3,
+  "portable_checks": 84,
+  "original_penultimate_bound": 125400857,
+  "reduced_penultimate_bound": 4491687,
+  "counts": {
+    "band_prefixes": 3226,
+    "repeated_final_abundant": 51789,
+    "final_pair_bands": 375,
+    "pair_cores": 33478,
+    "two_prime_covered_positions": 128257079,
+    "excess_residue_positions": 106438,
+    "two_prime_separate_positions": 500700,
+    "cores": 492938,
+    "integer_candidates": 50798920444,
+    "unchecked_integer_positions": 209544,
+    "cores_needing_y": 210639,
+    "fixed_q_certificates": 25388,
+    "excess_factorizations": 449
+  },
+  "unresolved": [],
+  "checker_sha256": "4a08f4ee29ace82b99c9a78741ac4ced9d2b9e502161d13c7fd25b1332d47695"
+}
